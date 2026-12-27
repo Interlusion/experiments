@@ -23,3 +23,7 @@ Each folder has a README with the question, the scripts, the data they need and 
 The scripts are working scripts, tidied but not turned into a library. They were written with AI agents and run once for the post. What belongs to others (models, tokenizers, papers, data sets) is not in here. The READMEs say where to get it.
 
 Larger experiments have a repository of their own, for example [umap-primes](https://github.com/Interlusion/umap-primes).
+
+## License
+
+[MIT](LICENSE). It covers our scripts, results and trained models, not the models and data they download.
