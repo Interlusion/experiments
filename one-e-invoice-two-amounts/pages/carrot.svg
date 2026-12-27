@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 370 150">
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <g stroke="#4d6b34" stroke-width="7">
+      <path d="M292 72 C312 50 330 40 356 34"/>
+      <path d="M294 76 C316 66 338 64 362 66"/>
+      <path d="M292 82 C314 86 332 94 352 108"/>
+    </g>
+    <g stroke="#6f8f4a" stroke-width="4">
+      <path d="M318 50 C320 38 328 28 338 22"/>
+      <path d="M326 65 C336 54 348 50 360 50"/>
+      <path d="M320 91 C334 86 348 86 360 90"/>
+      <path d="M314 88 C322 100 328 112 330 124"/>
+    </g>
+  </g>
+  <path d="M296 77 C298 54 280 46 256 50 C190 58 90 88 12 112 C90 120 196 118 262 110 C286 106 296 96 296 77 Z" fill="#c8641f" stroke="#7a3a10" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M270 58 C210 66 130 88 60 106 C120 98 210 80 276 72 Z" fill="#e08a44"/>
+  <g fill="none" stroke="#7a3a10" stroke-width="2.6" stroke-linecap="round">
+    <path d="M254 52 C258 60 257 68 253 74"/><path d="M226 112 C230 104 229 97 225 92"/>
+    <path d="M202 62 C206 69 205 76 201 81"/><path d="M168 116 C172 109 171 103 167 98"/>
+    <path d="M144 78 C147 84 146 90 143 94"/><path d="M110 115 C113 110 112 106 109 102"/>
+    <path d="M84 95 C87 99 86 103 84 106"/>
+  </g>
+</svg>
