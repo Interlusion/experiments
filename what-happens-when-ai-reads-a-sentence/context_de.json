@@ -1,0 +1,21 @@
+{
+ "alone": 0.12,
+ "bench": {
+  "Er war müde und wollte sich setzen.": -0.15,
+  "Er suchte einen Platz in der Sonne.": -0.3,
+  "Seine Beine taten ihm weh.": -0.28,
+  "Neben ihm saß eine alte Frau und fütterte die Tauben.": 0.3,
+  "Er setzte sich hin und holte seine Geldbörse heraus.": 0.24
+ },
+ "money": {
+  "Er wollte wissen, ob er sich ein Auto leisten kann.": 0.4,
+  "Er hatte lange gespart.": 0.31,
+  "Die Zinsen waren gestiegen.": 0.71,
+  "Er öffnete die App und sah sich seinen Kontostand an.": 0.32,
+  "Er überlegte, ob er einen Kredit braucht.": 0.65
+ },
+ "neither": {
+  "Es war Dienstag.": 0.01,
+  "Er hieß Peter.": -0.27
+ }
+}

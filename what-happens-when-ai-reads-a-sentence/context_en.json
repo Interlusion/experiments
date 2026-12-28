@@ -1,0 +1,21 @@
+{
+ "alone": 0.15,
+ "bench": {
+  "She wanted to watch the ducks.": -0.66,
+  "She was looking for a place to fish.": 0.1,
+  "It was warm and she wanted to sit in the grass.": -0.58,
+  "Her boat was waiting for her.": -0.54,
+  "She wanted to dip her feet in the water.": -0.12
+ },
+ "money": {
+  "She wanted to open an account.": 0.71,
+  "She had been paid that morning.": 0.09,
+  "She wanted to get there before it closed.": 0.09,
+  "She was worried about her loan.": 0.52,
+  "She had saved for years.": 0.27
+ },
+ "neither": {
+  "It was a Tuesday.": -0.09,
+  "Her name was Anna.": 0.34
+ }
+}
