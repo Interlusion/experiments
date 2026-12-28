@@ -1,0 +1,248 @@
+{
+ "clues": [
+  {
+   "word": "bottle",
+   "count": 1170,
+   "beside": [
+    [
+     "wine",
+     289
+    ],
+    [
+     "champagne",
+     37
+    ],
+    [
+     "whiskey",
+     17
+    ],
+    [
+     "rum",
+     9
+    ],
+    [
+     "vodka",
+     9
+    ],
+    [
+     "beer",
+     48
+    ]
+   ]
+  },
+  {
+   "word": "table",
+   "count": 3543,
+   "beside": [
+    [
+     "picnic",
+     27
+    ],
+    [
+     "kitchen",
+     62
+    ],
+    [
+     "dust",
+     21
+    ],
+    [
+     "lamp",
+     14
+    ],
+    [
+     "corner",
+     30
+    ],
+    [
+     "dinner",
+     65
+    ]
+   ]
+  },
+  {
+   "word": "likes",
+   "count": 5213,
+   "beside": [
+    [
+     "music",
+     129
+    ],
+    [
+     "chocolate",
+     43
+    ],
+    [
+     "baseball",
+     39
+    ],
+    [
+     "basketball",
+     29
+    ],
+    [
+     "cabbage",
+     5
+    ],
+    [
+     "whiskey",
+     5
+    ]
+   ]
+  },
+  {
+   "word": "drunk",
+   "count": 2056,
+   "beside": [
+    [
+     "wine",
+     44
+    ],
+    [
+     "drive",
+     55
+    ],
+    [
+     "driver",
+     22
+    ],
+    [
+     "beer",
+     21
+    ],
+    [
+     "alcohol",
+     9
+    ],
+    [
+     "night",
+     67
+    ]
+   ]
+  },
+  {
+   "word": "corn",
+   "count": 288,
+   "beside": [
+    [
+     "field",
+     10
+    ],
+    [
+     "grass",
+     6
+    ],
+    [
+     "candy",
+     4
+    ],
+    [
+     "sugar",
+     6
+    ],
+    [
+     "rice",
+     5
+    ],
+    [
+     "plant",
+     4
+    ]
+   ]
+  }
+ ],
+ "after": [
+  [
+   "desk",
+   "porch",
+   "shelf",
+   "beer",
+   "rum",
+   "champagne",
+   "bench",
+   "wine"
+  ],
+  [
+   "tequila",
+   "beer",
+   "whiskey",
+   "champagne",
+   "wine",
+   "rum",
+   "porch",
+   "vodka"
+  ],
+  [
+   "tequila",
+   "beer",
+   "whiskey",
+   "wine",
+   "rum",
+   "champagne",
+   "vodka",
+   "coffee"
+  ],
+  [
+   "beer",
+   "tequila",
+   "whiskey",
+   "wine",
+   "rum",
+   "coffee",
+   "champagne",
+   "vodka"
+  ]
+ ],
+ "without": {
+  "bottle": [
+   "laugh",
+   "fun",
+   "sit",
+   "pasta",
+   "picnic",
+   "coffee",
+   "mistake",
+   "impression"
+  ],
+  "table": [
+   "tequila",
+   "whiskey",
+   "beer",
+   "wine",
+   "rum",
+   "laugh",
+   "vodka",
+   "champagne"
+  ],
+  "likes": [
+   "beer",
+   "wine",
+   "coffee",
+   "whiskey",
+   "tequila",
+   "rum",
+   "champagne",
+   "cup"
+  ],
+  "drunk": [
+   "beer",
+   "tequila",
+   "whiskey",
+   "coffee",
+   "wine",
+   "rum",
+   "champagne",
+   "laugh"
+  ],
+  "corn": [
+   "tequila",
+   "beer",
+   "champagne",
+   "wine",
+   "whiskey",
+   "rum",
+   "vodka",
+   "coffee"
+  ]
+ }
+}

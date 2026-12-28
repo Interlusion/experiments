@@ -1,0 +1,223 @@
+{
+ "clues": [
+  {
+   "word": "flasche",
+   "count": 436,
+   "beside": [
+    [
+     "Whisky",
+     11
+    ],
+    [
+     "Wein",
+     81
+    ],
+    [
+     "Mineralwasser",
+     10
+    ],
+    [
+     "Wodka",
+     9
+    ],
+    [
+     "Rotwein",
+     10
+    ],
+    [
+     "Champagner",
+     5
+    ]
+   ]
+  },
+  {
+   "word": "tisch",
+   "count": 1455,
+   "beside": [
+    [
+     "Vase",
+     12
+    ],
+    [
+     "Lampe",
+     11
+    ],
+    [
+     "Plastik",
+     4
+    ],
+    [
+     "Schüssel",
+     6
+    ],
+    [
+     "Teller",
+     11
+    ],
+    [
+     "Keks",
+     4
+    ]
+   ]
+  },
+  {
+   "word": "mag",
+   "count": 4506,
+   "beside": [
+    [
+     "Kohl",
+     7
+    ],
+    [
+     "Schokolade",
+     31
+    ],
+    [
+     "Baseball",
+     18
+    ],
+    [
+     "Geruch",
+     20
+    ],
+    [
+     "Musik",
+     75
+    ],
+    [
+     "Sport",
+     25
+    ]
+   ]
+  },
+  {
+   "word": "betrunken",
+   "count": 434,
+   "beside": [
+    [
+     "Fahrer",
+     4
+    ],
+    [
+     "Steuer",
+     3
+    ],
+    [
+     "Eindruck",
+     6
+    ],
+    [
+     "Feier",
+     5
+    ],
+    [
+     "stark",
+     5
+    ],
+    [
+     "fahren",
+     9
+    ]
+   ]
+  },
+  {
+   "word": "mais",
+   "count": 24,
+   "beside": []
+  }
+ ],
+ "after": [
+  [
+   "Wodka",
+   "Vase",
+   "Regal",
+   "Schreibtisch",
+   "Sofa",
+   "Stuhl",
+   "Fußboden",
+   "Tasse"
+  ],
+  [
+   "Wodka",
+   "Tasse",
+   "Fußboden",
+   "Rotwein",
+   "Wassermelone",
+   "Schreibtisch",
+   "Vase",
+   "Champagner"
+  ],
+  [
+   "Wodka",
+   "Tasse",
+   "Fußboden",
+   "Champagner",
+   "Limonade",
+   "Bier",
+   "Schreibtisch",
+   "Wein"
+  ],
+  [
+   "Wodka",
+   "Tasse",
+   "Fußboden",
+   "Limonade",
+   "Wassermelone",
+   "Staub",
+   "Lampe",
+   "Orangensaft"
+  ]
+ ],
+ "without": {
+  "flasche": [
+   "Fußboden",
+   "Staub",
+   "Wassermelone",
+   "Spaß",
+   "Lampe",
+   "Spaziergang",
+   "Pause",
+   "Karriere"
+  ],
+  "tisch": [
+   "Limonade",
+   "Wodka",
+   "Pause",
+   "Spaß",
+   "Tasse",
+   "Karriere",
+   "Spaziergang",
+   "Staub"
+  ],
+  "mag": [
+   "Wodka",
+   "Tasse",
+   "Fußboden",
+   "Spaziergang",
+   "Lampe",
+   "Pause",
+   "Karriere",
+   "Staub"
+  ],
+  "betrunken": [
+   "Wodka",
+   "Tasse",
+   "Fußboden",
+   "Staub",
+   "Wassermelone",
+   "Lampe",
+   "Limonade",
+   "Karriere"
+  ],
+  "mais": [
+   "Wodka",
+   "Tasse",
+   "Fußboden",
+   "Limonade",
+   "Wassermelone",
+   "Lampe",
+   "Staub",
+   "Orangensaft"
+  ]
+ }
+}

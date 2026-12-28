@@ -17,6 +17,7 @@ Scripts, results and small models behind the posts on [Interlusion's blog](https
 | Can AI replicate itself? I tried to build a second me | [`can-ai-replicate-itself`](can-ai-replicate-itself/) | 29 January 2027 |
 | You were installed from 760 megabytes | [`you-were-installed-from-760-megabytes`](you-were-installed-from-760-megabytes/) | 2 February 2027 |
 | How much of your software could someone copy by watching? | [`how-much-of-your-software-could-someone-copy-by-watching`](how-much-of-your-software-could-someone-copy-by-watching/) | 5 February 2027 |
+| How does AI know that dog and cat are related? | [`how-does-ai-know-that-dog-and-cat-are-related`](how-does-ai-know-that-dog-and-cat-are-related/) | 12 February 2027 |
 
 ## How to run them
 
