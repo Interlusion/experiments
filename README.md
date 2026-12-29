@@ -21,6 +21,7 @@ Scripts, results and small models behind the posts on [Interlusion's blog](https
 | What happens when AI reads a sentence? | [`what-happens-when-ai-reads-a-sentence`](what-happens-when-ai-reads-a-sentence/) | 19 February 2027 |
 | How does a language model learn? | [`how-does-a-language-model-learn`](how-does-a-language-model-learn/) | 26 February 2027 |
 | Why does AI make things up? | [`why-does-ai-make-things-up`](why-does-ai-make-things-up/) | 5 March 2027 |
+| Why does AI forget? | [`why-does-ai-forget`](why-does-ai-forget/) | 12 March 2027 |
 
 ## How to run them
 

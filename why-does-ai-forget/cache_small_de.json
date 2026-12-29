@@ -1,0 +1,22 @@
+{
+ "tokens": 4000,
+ "new": 200,
+ "seconds from the start": [
+  15.944849621038884,
+  16.19087217398919,
+  16.172578493948095
+ ],
+ "seconds with the cache": [
+  1.3015670190216042,
+  1.3150792570086196,
+  1.303746321995277
+ ],
+ "times faster": 12.404697310437884,
+ "cache in MB": 871.6288,
+ "answers (from the start, with the cache)": [
+  [
+   "Marlene.",
+   "Marlene."
+  ]
+ ]
+}
