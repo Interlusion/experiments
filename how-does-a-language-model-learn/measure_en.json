@@ -1,0 +1,137 @@
+{
+ "share of sentences with Tom": 24.2,
+ "after 100": {
+  "sentences": 925,
+  "copied word for word": 0.0,
+  "words that exist": 37.9,
+  "with Tom": 1.5
+ },
+ "after 1000": {
+  "sentences": 995,
+  "copied word for word": 0.6,
+  "words that exist": 89.1,
+  "with Tom": 29.0
+ },
+ "after 10000": {
+  "sentences": 999,
+  "copied word for word": 2.1,
+  "words that exist": 98.6,
+  "with Tom": 32.5
+ },
+ "beginnings": {
+  "The capital of France is ": [
+   "The capital of France is not a capolable dinner.",
+   "The capital of France is different.",
+   "The capital of France is a driver warper.",
+   "The capital of France is desperate.",
+   "The capital of France is ensured.",
+   "The capital of France is further.",
+   "The capital of France is a reacher.",
+   "The capital of France is open."
+  ],
+  "The sky is ": [
+   "The sky is not an apple.",
+   "The sky is different.",
+   "The sky is a driver warned for Year.",
+   "The sky is very cutting routy.",
+   "The sky is engaged in the door was a deermined of one traffic and a plan.",
+   "The sky is much something to worry.",
+   "The sky is on the handle to concentration.",
+   "The sky is open."
+  ],
+  "Tom has ": [
+   "Tom has been abandoned Mary.",
+   "Tom has done a little boy of people.",
+   "Tom has a driver with his face.",
+   "Tom has decided to buy a spoot.",
+   "Tom has ever got into his son.",
+   "Tom has been so bored.",
+   "Tom has a reacher in his car.",
+   "Tom has a catch turned down the camping."
+  ],
+  "I love ": [
+   "I love the accident.",
+   "I love down, didn't you?",
+   "I love this means diary.",
+   "I love to help you around out here.",
+   "I love this game.",
+   "I love my testific.",
+   "I love I'm aching long.",
+   "I love the school that we can understand."
+  ],
+  "The meaning of life is ": [
+   "The meaning of life is not a capolable dinner.",
+   "The meaning of life is determined by himself.",
+   "The meaning of life is a driver warned for Year.",
+   "The meaning of life is desperately interviewed.",
+   "The meaning of life is ensure.",
+   "The meaning of life is much soldiers.",
+   "The meaning of life is a reacher.",
+   "The meaning of life is open."
+  ]
+ },
+ "Paris among 200 endings": 0,
+ "the first 50 of them": [
+  "also an instructive book.",
+  "difficult to twenty minutes.",
+  "always fixed to the party.",
+  "a castle in lifetime to do the before I come.",
+  "drawing.",
+  "trying to be families.",
+  "not really good at it for but having fun.",
+  "a popular documentreament.",
+  "slightly stamps to help him around the table.",
+  "wasting a warm way.",
+  "the large salt of the team true.",
+  "late web.",
+  "unable.",
+  "a sandcastre or the language or not.",
+  "becrate in progress palm.",
+  "three sons.",
+  "very popular of the kids.",
+  "a hard somewhat fun.",
+  "from working today.",
+  "a spire, started breaking.",
+  "odd.",
+  "unconvinced.",
+  "coldered on and everything really.",
+  "a city practice.",
+  "indifferent.",
+  "Stay.",
+  "feared for the gift.",
+  "a house male arrogant.",
+  "completely fine.",
+  "completely willing to fix exam in the village.",
+  "going to cry.",
+  "extriminary.",
+  "very surprised to the toilet.",
+  "a wide now.",
+  "working in Australia.",
+  "a dish.",
+  "still at Christmas.",
+  "Rima's distroduction.",
+  "sitting on Scoundand.",
+  "asking for the last one to you?",
+  "a bad swimmer.",
+  "stronger.",
+  "cream.",
+  "the supermarket.",
+  "completely completely frantically word.",
+  "a weapon.",
+  "listening to be the hospital.",
+  "thought.",
+  "much determination.",
+  "the park of Waccordination silvery."
+ ],
+ "the answer was among the sentences": true,
+ "quoted in the post": [
+  "Mary is a translating mistake.",
+  "Tom is really wearing the teacher.",
+  "I know you know nothing about what you must do."
+ ],
+ "seconds": {
+  "one step with backpropagation": 0.183,
+  "one guess at the same letters": 0.044,
+  "hours to try every number once": 10.0
+ }
+}

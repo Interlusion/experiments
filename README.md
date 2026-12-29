@@ -19,6 +19,7 @@ Scripts, results and small models behind the posts on [Interlusion's blog](https
 | How much of your software could someone copy by watching? | [`how-much-of-your-software-could-someone-copy-by-watching`](how-much-of-your-software-could-someone-copy-by-watching/) | 5 February 2027 |
 | How does AI know that dog and cat are related? | [`how-does-ai-know-that-dog-and-cat-are-related`](how-does-ai-know-that-dog-and-cat-are-related/) | 12 February 2027 |
 | What happens when AI reads a sentence? | [`what-happens-when-ai-reads-a-sentence`](what-happens-when-ai-reads-a-sentence/) | 19 February 2027 |
+| How does a language model learn? | [`how-does-a-language-model-learn`](how-does-a-language-model-learn/) | 26 February 2027 |
 
 ## How to run them
 

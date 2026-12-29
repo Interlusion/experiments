@@ -1,0 +1,209 @@
+{
+ "sentences": 700000,
+ "letters": 28342150,
+ "alphabet": 81,
+ "numbers": 816000,
+ "letters_per_step": 6144,
+ "stages": [
+  {
+   "steps": 0,
+   "seconds": 0,
+   "right": 0.1,
+   "loss": 4.454,
+   "writes": [
+    "osFQ9XvÄPzUx-1V ÖT fnh'U!ASs0A25.EA-8F “KJ!d?o„1SJ2YYn'!6y2uV0Uasa0r3yPgDJOlwWyO",
+    "KI6BEyuOdC:hoÄRRHRxR?WgRPfTvsPI'aPN5MEkaHvnk8ÖäZh6 pmäcÜBhbzm9drpPAS-4CEQ3U?G1M,",
+    "Gg9Ü,GÜu0ÖzVtCPUMJD'1“NöüöwAaQ„öNPK'Rü!wusVyKAGdJZ1Hd779XQwunWXqE",
+    "78IhnFkhyvA68oß?vDRüü.PEl?tlÖsWTARFwczc0!müßgw;ÖU0J k-1Z6KWaÄünQ:ÄMTö?NtUVioAXnÄ",
+    "76ApLWÖz?Kz46'üüX4RN“R71NmnAsF1QDEQAüb3ui0iCPVYY„yeyT69eU7rKtä3x'r8nEBßPIaTMGiyB",
+    "uG!FüZdAP1!E75pGIN“9mTC8“ZQ9gbCD3vugmy“P3BNd7nsaTXrÄs3OW“ ?ux0",
+    "'H;0ÄqstrMyn",
+    "q„Vz;zVÖV:KBHOBü““CKdQy9ÖMrgd2MCV;ZWT.wn",
+    "Li61PR4BdO!ünD7U16c.9bjTöCss8xHXusn3USO:bE1ßGC52vAZüÜc:6nVEL2AF",
+    "iqZHP6p4ziöiv10mQöp9ßU6dZrk, 6'I„oöQi;CvüRFQÖgVb?fNLKKCnsBrKZ-FwgdnVRwf7.j34tyü6",
+    "N..Wmij?gvÖi!JKN;xV4üs,xarSmÖÖeTaZnZ-6H0.9ÄIFVönT42t!yk5tQ2IÖQU-“ÜRFV4Gß-Nb'q4“9",
+    "nT15WiO.Q''ESG2-WZcSgjQbiBVyr1VÖgn6rÄoÄtUAu4rA"
+   ]
+  },
+  {
+   "steps": 1,
+   "seconds": 0,
+   "right": 0.2,
+   "loss": 4.422,
+   "writes": [
+    "osFQ9XvÄPzUx-1V ÖT fnh'U!A4s0A25.EA-8F “KJ!d?o„1SJ2YYn'!6y2uV0Uasa0r3yPgDJOlwWyO",
+    "KI6BEyuOdC:hoÄRRHsxR?WgRPfTvsPI'aPN5MEkaHvnk8ÖäZh6 pmäcÜBhbzm9drhPAS-4lEQ3U?G1M,",
+    "Gg9Ü,GÜu0ÖzVtCPUMJD'1“NöüöwAaQ„öNPK'Rü!wusVyKAGdJZ-Hd779XQwunWXqE",
+    "78IhnFkhyvA68oß?vDRüü.PEl?tlÖsWTARFwczc05müßgw;ÖU0J k-1Z6KWaÄünQ:ÄMTö?NtUVioAXnÄ",
+    "76ApLWÖz?Kz46'üüX4RN“R71NmnAsF1QDEQAüb3ui0iCPVYY„yeyT69eU7rKtä3x'r8nEBßPIaTMGiyB",
+    "uG!ßüZdAP1!ED5pGIN“9mTC8“ZQ9gbCD3vugmy“P3BNd7nsaTXrÄs3OW“ ?ux0",
+    "'H;0ÄqstrMyn",
+    "q„Vz;zVÖV:KBHOBü““CKdQy9ÖMrgd2MCV;ZWT.wn",
+    "Li61PR4BdO!ünD7U16c.9bjTöCss8xHXusn3USO:bE1ßGC5z3AZüÜc:6nVEL2A ",
+    "iqZHP6p4ziöiv10mQöp9ßU6dZrk, 6'I„oöQi;CvüRFQÖgVb?fNLKKCnsBrKZ-FwgdnVRwf7.j34tyü6",
+    "N..Wmij?gvÖi!JKN;xV4üs,xarSmÖÖeTaZnZ-6H0.9ÄIFVönT42t!yk5tQdIÖQU-“ÜRFV4Gß-Nb'q4“9",
+    "nT15WiO.Q''ESG2-WZcSgjQbiBVyr1VÖgnbrÄoÄtUAu4rA"
+   ]
+  },
+  {
+   "steps": 3,
+   "seconds": 1,
+   "right": 11.5,
+   "loss": 4.275,
+   "writes": [
+    "osFQ9XvÄezUx-1V ÖT fnhoU!ASs0A25.bA-8a “KJ!d?o„1SJ2YYn'-6y2uV0Uasa0r3yPgDJOlwWyO",
+    "KI6BÜyuOdC:hoÄRRHsxR?WgRPfTvsPI'aP 5MEkaHvnk8ÖäZh6 pmäcpZhbzmudrhPAS-elEQ3U?GßM,",
+    "Gg9Ü,GÜu0gzVtCoUMJD'1“„öüöwAaQ„öNPK'Rü;wusVyKAGdJa-Hd779XQwunWXqM",
+    "78IhnFkhycA68oß?vDRüü.9El?tlÖsWTARFsczc05müßgw;ÖU0J k-1Z6KWaÄünQ:ÄMTö?NtUVioAXnÄ",
+    "76ApLWÖz?äz46'üüX4RN“ B1NmnAsFeQDEQAübHui0iCPVYY„yeyTJ9eU7rKtä3x'r8nsBßPIaTMGieB",
+    "uG!ßüZnAP1!ED5pGI1“9mTCc“VQ9gbCD3vugmy“P3äüd7nsaTXrÄs3OW“ ?uß0ävkHqInPv-Pd",
+    "'H;0kqstrMyn",
+    "e„iz;zVÖ :KBHOBü““CKdey9ÖMrgd2MCV;ZWT.wn",
+    "LiU1PR4BdO!ünD7U16c.9bjTöCssgxHXusn3USO:bE1ßGC5zvAZüÜc:-nVEL2A ",
+    "iqZHP6p4ziöiv10mQzp9ßU6dZrk, 6.ü„oöQikCvüRFQÖgjb?fNLKKCnsBäKÄ-FwgdnVRwf7.j34tyü6",
+    "N..Wmij?gvÖiFJKN;xk4üs,xarSmÖÖeTaZnZ-jH0.9ÄIFVönT42tryk5tQtIÖQU-“ÜRFV4Gß-pb'c4“9",
+    "nT15WiOeQ''ESGK-WZcSgjQbiBkyr1VÖgnbrÄoÄtUAubrA"
+   ]
+  },
+  {
+   "steps": 10,
+   "seconds": 2,
+   "right": 12.1,
+   "loss": 3.899,
+   "writes": [
+    "osFQ9XvcezUx-1V ÖT fnhoU!ASs0A25.bA-8a “KJ!8ho„ SJ2e n'i u2uV0Uasa0r yPgDJOlwW0a",
+    "KIoBByuDdC:hoÄRRHsxR?WgR re saI'aP cM kaHvnk8räZh6 peäcpBhbz uertPAS-el Q3 ?GßM,",
+    "Gg9t,Gw 0gzVtCoU JD'1“eöüöwAaä öD K'iüäwusWyKAGdJa-cd7t9XQwunWXqMggsoe:GszO ÄSÖ",
+    "78 h Fkh  At8oß? DRüü.PKl?tlÖsWTKRFwczc0emüßgw;ÖU0J k-ßZiKWarünQtÄMTö otUVioAX,Ä",
+    "75ApLWÖz?äz46'üüX4RN“ t1NmnJaFeQDEkwüb gi0iCrVYY„oeyTJ9eU7rKtäix'r8nsBßQIaTMtieB",
+    "ul!ßü?wYPioED5pGao“9mTßctVQ9gbiD v gmo“P3äüd8eeaDorÄsMOWc ?uß0ävkHbIwPvaP ",
+    "'H;0iqhtrMyn",
+    "eäiä;zVÖ rKBeOBü““CQaeB9ÖMrgd2MCw;ZWT.en",
+    "Li 1PR4BdO!ünDjih6c.9bäTömss8xiXurn-USe:b.aßGj5zäAZüÜcW-nVoL2A ",
+    "iqZH äp4ziöiv1 mQ plßa6dZrk,  .ü„oöQiru.üRFQÖgHb?eGLKK nsBäKu-FwgdnVRwwa.j34tbg6",
+    "N.u mij?gvÖilJKN;,k4üs,xarSmÖzeTaanZ-jH0e9ÄIFVönTr2trMk5tQttÖQU-“ÜRFV4Gßepb'c4“9",
+    "eTe5WiOeQa'ESGK-W.cSgjQbiek'r1VrgnbrÄottUAubrAaU sö t"
+   ]
+  },
+  {
+   "steps": 30,
+   "seconds": 7,
+   "right": 24.0,
+   "loss": 3.214,
+   "writes": [
+    "osFt gvcc U b1l di fnhoc!ans0l25.bfi8a nrJtdho„ ni2e nnihuhue basaer sPgnn le na",
+    "bh B cuhdi:heÄeRrsnRo ie re san'as cM kaevnn rtZhm deechthbz ueriPAe",
+    "Ggit,iw 0gnVtCtc Jel1ueöiöd",
+    "",
+    "rets nnzenz4 ",
+    "ul!aetnnPichDemeao emt ctiQ9gei  a gmooPth.dunsaTorTs",
+    "nh;0imstrt n",
+    "esiz;nuu rlBenaüoe nae ",
+    "Li hPh4mdh",
+    "iqZt ipezihiv  mt rlßaudZrta  nI„onQireliR Q gse ecL K nsBreum wgdnrewnahj34t g6",
+    "N.u micagrtilaths,tclslharSmeheeannansHiensdnVönTr2trmkstcttc mn“dnF at e s'c4“9",
+    "eTerniOenanEl"
+   ]
+  },
+  {
+   "steps": 100,
+   "seconds": 24,
+   "right": 31.9,
+   "loss": 2.297,
+   "writes": [
+    "Ssat guch iebel di ferochan wiei.",
+    "To mmmuben hon Renner ge feuste as meichernk wäZun detomehrzuchrt.",
+    "Gget, wungeiten Mallüren.",
+    "Eb halth vetolal dis hen itleste Rische emüßewatete koche War n wor m otein.",
+    "Ich wan haun neichr l dismer Fenich sau isit Ve „rer mebergenier r neneir Tor er",
+    "Ell Sinn ich beich emeschen, bicht ge altt.",
+    "Ih him miten",
+    "Dsis ner nier Büchleder Egrelten ie Toseschtzen, Tomeschrden.",
+    "Lie Pherdenenn inichen Tomsst, mer wie Sberengeie en.",
+    "Hast ierzinie smauch auder ar aunoneinern.",
+    "Nau michtet mates, deser r meienann!",
+    "Tom dinenanelen Wichgen."
+   ]
+  },
+  {
+   "steps": 300,
+   "seconds": 83,
+   "right": 45.3,
+   "loss": 1.82,
+   "writes": [
+    "Sie lauch ist land fahren.",
+    "Tom war diehen Resor?",
+    "Mirt, wurde troch einer ist aus so dich zu sint.",
+    "Es habehr Ankonz die Schlitlen gehnacht emüßer in Jahre im ar nicht mit einer.",
+    "Ich weißen weide Bril dist gehente wir gesit, das er Mann genähr ren Befollinier",
+    "Ein Stwar dass ein Eit stergebit.",
+    "Ihr kantet nicht harfben?",
+    "Die Regutel eine verdert Maglten ist.",
+    "Lie Premit eine Einden alles nicht eine beißt, das übe er Eumpagenschauf?",
+    "Hast ist ihie sie Alßendurkar aufondere.",
+    "Naus ich verlange, das dar mein aler Schen.",
+    "Tom die Ichelte bichten."
+   ]
+  },
+  {
+   "steps": 1000,
+   "seconds": 334,
+   "right": 57.8,
+   "loss": 1.375,
+   "writes": [
+    "Sie laver ihm leid fertig Schlaf.",
+    "Tom schön als einen Klaf fernst auf Mara vergetZen des Wahrheit geschellt wert.",
+    "Gewalte ich trof Japanen.",
+    "Es halte sich seine Ersel?",
+    "Ich wenn nicht über sich, dass sie würde.",
+    "Es ist nie schwer, die stimme ich noch nicht neuem Tom schön frein.",
+    "Ihr solltet nur diesem Perorge meines Rake.",
+    "Das Rosu kleinen verdeut Maria.",
+    "Lieh hat sie wirklich allessinisert.",
+    "Hast das inie Schuld aus den Haus.",
+    "Nau mich verlasse, dass allmeine Zeit gewasst.",
+    "Tom nicht, die es es eine Kircher brauchten."
+   ]
+  },
+  {
+   "steps": 3000,
+   "seconds": 1012,
+   "right": 63.2,
+   "loss": 1.184,
+   "writes": [
+    "Sie lernen in der Leitungsmeslei.",
+    "Tom war die Mannschaft für eine andere anderen Zeitpunkt.",
+    "Gewißt du nicht, was du ihn abgestern gehst?",
+    "Er hat hier als vor euch gelesen.",
+    "Ich weiß, wo ich war, dass es euch wie gesieht.",
+    "Er hat nie zweifachen sollte.",
+    "Ich kann den Mime ganzen Tag gemacht.",
+    "Dein Stunderen lohn der Erfolge ab.",
+    "Liebst du, es ist ein Taxission?",
+    "Hast du zwei Augenblumen gegeben?",
+    "Nach der Kaffee schön lang mehr.",
+    "Tom niemliche Keller ist eine Vernurtolle und das Spaß."
+   ]
+  },
+  {
+   "steps": 10000,
+   "seconds": 2858,
+   "right": 67.6,
+   "loss": 1.041,
+   "writes": [
+    "Sie lernen in ihre Entscheidung.",
+    "Tom war die einzige Kinder vernommen.",
+    "Gewalt mir ist das letzte Mal, da ist ein Weihnachtsdienst.",
+    "Es hat heute mir die Geschichte gesagt.",
+    "Ich weiß, was du willst.",
+    "Es ist niemals falsch schwäglich.",
+    "Ihr seht den Mimbographie nicht zuräumen.",
+    "Das Resultaten wollen wohl einen Augen.",
+    "Liebe ich meine Eltern alles.",
+    "Hast du zu irgendeinen Aussprachen gekommen?",
+    "Nach ich verlasse, dass ich eine Zeit gewinne.",
+    "Tom konnte eine Wachgebuchkerin gebracht haben."
+   ]
+  }
+ ]
+}

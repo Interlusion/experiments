@@ -1,0 +1,209 @@
+{
+ "sentences": 700000,
+ "letters": 25938980,
+ "alphabet": 73,
+ "numbers": 814976,
+ "letters_per_step": 6144,
+ "stages": [
+  {
+   "steps": 0,
+   "seconds": 0,
+   "right": 0.1,
+   "loss": 4.361,
+   "writes": [
+    "oCG2;ca-Ufnd\"PeeGGWiwt-YLc0Rx0:-9xai1wM4tx\"\"8zVvuUMGXNNcd2?8xgwwNFM.LJoEyf\"RR:",
+    "5PABVXH2sOC9cIxI;4kihe. S'M;o5ZUtQG",
+    "0-oaG3xV 8kh54eFSOpkz2JR\"m-XZwk",
+    "wTiW3",
+    "\"FAQ-MhAjYU?U8V1oXL13ZD7GLui1BGf0vAN n:?9yRDAVO::xx9fyCDIy",
+    "zP5Jc:5U3EK'Cg;6p!!i:6.G\"4W8q4CF0gV3jQrdeiy7lK-Z2uTX;!",
+    "cVJFoW?gLupAYt0PeV2avbb:j'Iwoo Hi1:-:hoLuN;SqHNkC",
+    "YAJB9w.i:GfX4c",
+    " J;RGbnZe.SkJcTmG9:jQqbd!9NfpxUU0043F5 V:OWa:Wpm4UKzWTQ6CB.X?9'KxgnVZaUwPl1;0Xu,",
+    "GGl?WvuivQ'f15LsJ",
+    "hkw",
+    "YMhEo1ARXAqa1c;rK9cW::gxuLdIa3Fdy6."
+   ]
+  },
+  {
+   "steps": 1,
+   "seconds": 0,
+   "right": 0.1,
+   "loss": 4.327,
+   "writes": [
+    "oCG2;ca-Ufnd\"PeeGGWiwt-YLc0Rx0:-9xai1wM4tx\"\"8zVvuUMGXNNcd2?8xgwwNFM.LJoEyf\"RR:",
+    "5PABVXH2sOC9cIxI;4kihe. S'M;o5ZUtQG",
+    "0-oaG3xV 8kh54eFSOpkz2JR\"m-XZwk",
+    "wTiW3",
+    "\"FAQ-MhAjYU?U8V1oXL13ZD7GLui1BGf0vAN n:?9yRDAVO::xx9fyCDIy",
+    "zP5Jc:5U3EK'Cg;6p!!i:6.G\" W8q4CF0gV3jQrdeiy7lK-Z2uTX;!",
+    "cVJFoW?gLupAYt0PeV2avbb:j'Iwoo Hi1:-:hoLuN;SqHNkC",
+    "YAJB9w.i:GfX4c",
+    " J;RGbnZe.SkJcQmG9:jQqbd!9NfpxUU004tF5 V:OWa:Wpm;UKzWTQ6CB.XSA'KxgnVZaUwPl1;0Xu,",
+    "GGl?WvuivQ'f15LsJ",
+    "hkw",
+    "YMhMo1ARXAqa1c;rK9cW::gxuLdIa3Fdy6."
+   ]
+  },
+  {
+   "steps": 3,
+   "seconds": 1,
+   "right": 2.2,
+   "loss": 4.174,
+   "writes": [
+    "oCG2;ca-Uend\"PeeGGWiwt-YLc0Rx0:-9xai1wM4tx\"\"8zVvuUetX-.cd2d8xgwwNFM.LJoEyf\"RR:",
+    "5PABVXH2sOC9cIxI;4kihe. r'M;o5ZUtQG",
+    "0-oaG3xV 8kt54eFSOpkz2JR\"m-XZwknOdCBl5N4ZrR-qZTTkc7JGZhKre5f2rNrYTXvQ87\"-oN6:B3F",
+    "wTiW3",
+    "\"FAQ-MhAjYU?U8V1o0LK3ZD7hnui1BG'0vAN n:?9yRD8VO::xx9fyCDry",
+    "zP5Jc:5U3EK'Cg;6p!!i:6.G\" amq4CF gV3nQrdeiy7lK-Z2",
+    "cVJ\"oW?gLu5AYt0PeV2avbb:j'Iwoo Hi1:-:hoLuN;SqHNkC",
+    "YAJB9w.i:GfX4c",
+    " J;RGbnZe.SkJcQmG9:jQqbd!9N!pxUU004tF5 V:OWa:Wpm;UK WTQ6CB.X2''K-gnVZaUwPli;0Xu,",
+    "GGl WvuivQ'f15LsJ",
+    "hkw",
+    "YM Vo1ARXAqa1c;rK9cW::gxuLdIa3Fdy6."
+   ]
+  },
+  {
+   "steps": 10,
+   "seconds": 2,
+   "right": 16.2,
+   "loss": 3.785,
+   "writes": [
+    "ot 2eeavUend\"PeemdWiwtHYLc0Rx0:o9vai1wM4tx\"r8zVvuUeto..cd2d8dgwwPFM LeoEyf\"RR.",
+    "5PABVXH2sO 9cIxI;4oihe. r'M;o5 UtQG",
+    "0-oaG3xV nne54euSOp z2JR!m n nknOdIBlnV4ZrRg nTTkc7J ZhKrenf r  YTXvQ87.-oN6RBy;",
+    " Tie3",
+    "rFUQiMhAjYU?U8V1ePLh3ZD7hnui1BG' vAr ne?myRD8VOifyx9fyCDry hCERmh j csYRsxzsexdL",
+    "8P5JcV5U3EK'Cg;6 !!ige.Gj amq4Ct gV3nQrdeiy7lK-Z8u X;!",
+    "cVJ\"on?gLupAet0PeV2avbb:.'Iwoo Ha1:MBhoLuN SqHN C",
+    "YAJB9w.i: fX4c",
+    "  ;RGbnZe.SkJcemn ajQqbd!9N!pxUUu04tF5 V:eWa WpmmUe 8TQ6Cr.roe'KxgnVraUwPei;0Xn,",
+    "GGl evuivr.IwiL J",
+    "hkw",
+    "YM Vo1ARXAqa1c;rK9cW: gxuLdIehOdyd."
+   ]
+  },
+  {
+   "steps": 30,
+   "seconds": 7,
+   "right": 17.1,
+   "loss": 3.156,
+   "writes": [
+    "o  2eeayUenddPeemdtint YsahRa",
+    "5ttBV iisO fdmddnroihe. t'y o5 Ute",
+    "0eoao3wr nne5ueunOp t2JRlm n n n d aln mrryg nt ke7d sharenf r r TXvhe7.yos6:Baw",
+    " Ties",
+    "ree ichojY a 8Voote irD hnui1ha avAr ne?myhDeVOiny wfy Dry heERmh s ssn.sxzse dm",
+    "iPs.cuh. de'Cgee naige. \" anq",
+    "c Jrontgsutdeta e sanbhl",
+    "nei mwoit fase",
+    " o u bnZe.ir cemn a Qqbd!aNrpe",
+    "Gel neuior.fwii J",
+    "hkw",
+    "YM eooh Xsma1c;roscW: auurd ah dyd."
+   ]
+  },
+  {
+   "steps": 100,
+   "seconds": 25,
+   "right": 31.2,
+   "loss": 2.342,
+   "writes": [
+    "We ofe thend heemite t hachRand geais abtome doved.",
+    "WPA thinsi fumedn time.",
+    "0-oard raneednederped hall nonknge ale hary inthee7Us herenf re thave hinous Bac",
+    "TTid badenot ke.",
+    "Tourichere asedoot hire touinon't ha ne?",
+    "I's conom.",
+    "T ctont sat oto e doubelle woo the than.",
+    "Tom me ithanse imomon.",
+    "To w bnte.",
+    "Gel tharer.",
+    "Ik bas iedo to t risalived.",
+    "YM foo thimare."
+   ]
+  },
+  {
+   "steps": 300,
+   "seconds": 84,
+   "right": 45.5,
+   "loss": 1.814,
+   "writes": [
+    "We ofery ondereemiting in tRimallia was to do.",
+    "Wore hissiced.",
+    "I oard panted Mary kidn't peanting all my you'r keld bearenfte don't go to me ac",
+    "Tom was me that.",
+    "Tom and you?",
+    "I scauld didn't praine.",
+    "Tom on't a dot that to the won to do hasuld want to sto.",
+    "Tom we is fase in son.",
+    "Do wasn't.",
+    "Gel beare sawitil.\"I was so heperice sto youlde stoneding bealy be custe.",
+    "I wate your to kif day, you wanted he the do be andshange.",
+    "Yanni hass arctrose a ally was dod."
+   ]
+  },
+  {
+   "steps": 1000,
+   "seconds": 336,
+   "right": 58.6,
+   "loss": 1.334,
+   "writes": [
+    "Why didn't do everything at the girl.",
+    "Why don't you did that.",
+    "I over rented to go to Boston.",
+    "Tom was morthk.",
+    "Tom is a what how him.",
+    "I didn't do that non them and the ips.",
+    "Tom is going to be anbuse, won't sleep Mus.",
+    "Tom won't finish the consol by feesons.",
+    "Do you tell you that Tom and Mary are their astected.",
+    "Germe up to without anything.",
+    "I water is a resigned in treess.",
+    "Yanni has made to call."
+   ]
+  },
+  {
+   "steps": 3000,
+   "seconds": 1013,
+   "right": 64.3,
+   "loss": 1.134,
+   "writes": [
+    "We need to deserve into these and a wall.",
+    "Why don's going to ime. Sami was broken.",
+    "I ovenly need to go to Boston with Bejaia.",
+    "Tom was moving.",
+    "Tom is a wild-house from Mary's available was since for you, don't he?",
+    "I still seemed to kiss.",
+    "Tom is going to be answer.",
+    "Tom went to see more afternoon, butons of the bump for the meeting.",
+    "Do you think Tom wanted to do that today?",
+    "Germany of friends was worse.",
+    "I was a good Europe for you.",
+    "Yanni has made a school."
+   ]
+  },
+  {
+   "steps": 10000,
+   "seconds": 2856,
+   "right": 68.2,
+   "loss": 1.007,
+   "writes": [
+    "We were going to do what they asked John to do.",
+    "Why don't you do toilet the opposite?",
+    "I owed Tom's feelings while you had left the window.",
+    "Tom was moving.",
+    "Tom is a wild-killed running licens.",
+    "I don't want to practice management.",
+    "Tom is going to be angry.",
+    "Tom won't feel like doing that we hoped Mary would be doing that.",
+    "Do you think Tom can do that?",
+    "Germany is friends warming a perfect job.",
+    "I was a good English misunder camera.",
+    "Yanni has made a scary word and you before raining, carrying to see the table."
+   ]
+  }
+ ]
+}

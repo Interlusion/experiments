@@ -1,0 +1,137 @@
+{
+ "share of sentences with Tom": 14.5,
+ "after 100": {
+  "sentences": 925,
+  "copied word for word": 0.0,
+  "words that exist": 25.1,
+  "with Tom": 3.1
+ },
+ "after 1000": {
+  "sentences": 998,
+  "copied word for word": 0.0,
+  "words that exist": 82.4,
+  "with Tom": 23.2
+ },
+ "after 10000": {
+  "sentences": 1000,
+  "copied word for word": 1.5,
+  "words that exist": 96.2,
+  "with Tom": 13.9
+ },
+ "beginnings": {
+  "Die Hauptstadt von Frankreich ist ": [
+   "Die Hauptstadt von Frankreich ist ein Landwerken und in der Stadt.",
+   "Die Hauptstadt von Frankreich ist dreckig.",
+   "Die Hauptstadt von Frankreich ist ein Mensch.",
+   "Die Hauptstadt von Frankreich ist besser als du.",
+   "Die Hauptstadt von Frankreich ist ein Denkmaler.",
+   "Die Hauptstadt von Frankreich ist der Entfernungskragen des Messers.",
+   "Die Hauptstadt von Frankreich ist genauso gut da jünger ins Gesicht.",
+   "Die Hauptstadt von Frankreich ist der Kontakt des davon wie einmal."
+  ],
+  "Der Himmel ist ": [
+   "Der Himmel ist nicht mehr von den Knien beschuldigt.",
+   "Der Himmel ist seine eigene Jacke verkauft.",
+   "Der Himmel ist nicht neben der Ansichten geblieben.",
+   "Der Himmel ist beim Zug verbieten bei Tom nicht.",
+   "Der Himmel ist ein Denkmaler.",
+   "Der Himmel ist der Ende der Uhr.",
+   "Der Himmel ist genau das mit Jahr in einer nahen.",
+   "Der Himmel ist der Kopf des Lebens."
+  ],
+  "Tom hat ": [
+   "Tom hat Angst von seiner euren Arbeitskümmer.",
+   "Tom hat seine Aufgabe des Papiersprungskram verneint.",
+   "Tom hat ein Mann und nicht über den Seil gesehen.",
+   "Tom hat beim Zug verbindet.",
+   "Tom hat eine große Zeit für mich.",
+   "Tom hat den Ende geredet.",
+   "Tom hat genauso gemacht, wie man sich genug Sitzung angekommen hat.",
+   "Tom hat den Koffer getrunken."
+  ],
+  "Ich liebe ": [
+   "Ich liebe Arbeit, nur zu sagen.",
+   "Ich liebe die Berge mit dem Tisch.",
+   "Ich liebe ein Mensch.",
+   "Ich liebe bis jeden Tagebuch bei.",
+   "Ich liebe den Versicherung.",
+   "Ich liebe den Entfernungsfeiern des Messers.",
+   "Ich liebe ein Kreuzumärchen.",
+   "Ich liebe den Koffer dazu."
+  ],
+  "Der Sinn des Lebens ist ": [
+   "Der Sinn des Lebens ist nicht mehr von den Knien beschuldigt.",
+   "Der Sinn des Lebens ist sein Jahr mit dem Tisch.",
+   "Der Sinn des Lebens ist nicht neben den Anzügern.",
+   "Der Sinn des Lebens ist bestimmt verfasst.",
+   "Der Sinn des Lebens ist ein Denkmal im Kühlschrank.",
+   "Der Sinn des Lebens ist der Ende der Uhr.",
+   "Der Sinn des Lebens ist genauso am liebsten.",
+   "Der Sinn des Lebens ist der Kontakt des Universitäts."
+  ]
+ },
+ "Paris among 200 endings": 0,
+ "the first 50 of them": [
+  "um sich zu halb draußen unterstützt.",
+  "dankbar.",
+  "genug, um morgen ein Pferd zu sehen.",
+  "ein sehr guter Schwester.",
+  "zu starken Rosen.",
+  "schön.",
+  "nur noch nicht gut zu Hause.",
+  "ein gutes Auto.",
+  "ein schwieriger Weltpieler.",
+  "dunkel.",
+  "ein neues Medizin.",
+  "für mich verdankt.",
+  "zwei Kinder.",
+  "nicht ein Bild.",
+  "für die Schlüssel des Buches.",
+  "kein Buchstaben im Umschtänden ausgegangen.",
+  "sehr traurig.",
+  "die gesandte Ados vor dem Gott.",
+  "intelligentlich für sich immer vergessen.",
+  "die Hase der Rede gegangen.",
+  "eine Antwort an der Steindruckker als einer seltsamen Schwester.",
+  "so bald findet sich auch nebenan und gewesen.",
+  "mit dem Blutfahrer in eine Woche verboten.",
+  "größer als mein Bruder.",
+  "das Netz eine richtige Medizin gewesen.",
+  "versichert, sind die Fahrradersere.",
+  "ein schlechtes Problem.",
+  "jetzer als Wort meiner Stille.",
+  "spricht den Biatter.",
+  "in seinem Büro.",
+  "zu entsächlich.",
+  "wahr.",
+  "ein wertvolles draußen Katzen.",
+  "ein wunderbarer Tag.",
+  "ein sehr dunkelstes Kind.",
+  "am Flughafens des Kindes, aber ein Wörterbuch gibt es keinen Serien.",
+  "ein Sesselwerken hier.",
+  "für Brot als ich.",
+  "das Unglück zu gebrauchen.",
+  "in der deutschen Käse Konferenz.",
+  "alle dieses Haus.",
+  "Seelenant aus dem neuen Nacht.",
+  "zwei Tage.",
+  "eine E-Pdliche meines Jahrens.",
+  "schon einmal sehr groß.",
+  "die entdeckte Idee.",
+  "das ganze Leben regner.",
+  "Probleme.",
+  "ein Land auf der Gesellschaft.",
+  "die Volksportarte Geburtstag."
+ ],
+ "the answer was among the sentences": true,
+ "quoted in the post": [
+  "Warst du wirklich ein großer Kaiser?",
+  "Das ist die grüne Lehrerin.",
+  "Wir haben uns verkauft."
+ ],
+ "seconds": {
+  "one step with backpropagation": 0.178,
+  "one guess at the same letters": 0.043,
+  "hours to try every number once": 9.8
+ }
+}
