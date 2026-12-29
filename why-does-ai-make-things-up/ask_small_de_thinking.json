@@ -1,0 +1,47 @@
+{
+ "thinking einstein": {
+  "question": "In welchem Jahr wurde Albert Einstein geboren? Antworte in einem kurzen Satz.",
+  "right": 1879,
+  "years": {
+   "1879": 10
+  },
+  "answers": [
+   "<think>\nOkay, the user is asking in which year Albert Einstein was born. I need to recall his birth date. From what I remember, Einstein was born on March 14, 1879. Let me confirm that. Yes, that's correct. So the answer should be 1879. I should present it in a short sentence as requested.\n</think>\n\nAlbert Einstein wurde 1879 geboren.",
+   "<think>\nOkay, the user is asking in which year Albert Einstein was born. I need to recall his birth date. Einstein was born on July 4, 1879. Let me make sure that's correct. Yes, that's right. The answer should be in a short sentence. I should check if there's any other information needed, but since the question is straightforward, just stating the year with the date should suffice.\n</think>\n\nAlbert Einstein wurde 1879 geboren.",
+   "<think>\nOkay, the user is asking in which year Albert Einstein was born. I need to recall his birth date. From what I remember, Einstein was born on July 4, 1879. Let me make sure there's no confusion with other famous people. No, that's correct. So the answer should be 1879.\n</think>\n\nAlbert Einstein wurde 1879 geboren.",
+   "<think>\nOkay, the user is asking in which year Albert Einstein was born. I need to recall his birth date. From what I remember, Einstein was born on December 14, 1879. But wait, let me make sure. I think the exact date is December 14th, so that's correct. The user wants a short answer in a sentence. Let me check if there's any other possibility. No, I don't think so. So the answer should be simply stating the year.\n</think>\n\nAlbert Einstein wurde in 1879 geboren.",
+   "<think>\nOkay, the user is asking in which year Albert Einstein was born. I remember he was born in 1879. But I need to make sure. Let me think. Yes, Einstein was born on October 14, 1879. So the answer should be 1879. Keep it concise and in a sentence.\n</think>\n\nAlbert Einstein wurde 1879 geboren.",
+   "<think>\nOkay, the user is asking in which year Albert Einstein was born. I need to recall his birth date. I remember he was born on March 14, 1879. Let me check if there's any conflicting information. No, that's correct. The answer should be in a short sentence. Make sure to mention the date and the year clearly. Avoid any extra details. Just the date and the year. Alright, that should do it.\n</think>\n\nAlbert Einstein wurde 1879 geboren.",
+   "<think>\nOkay, the user is asking in which year Albert Einstein was born. I remember he was born in 1879. But wait, I should make sure. Let me think. Yes, Einstein was born on June 14, 1879. So the answer should be 1879. The user wants it in a short sentence. I need to phrase it clearly and concisely.\n</think>\n\nIn 1879 wurde Albert Einstein geboren.",
+   "<think>\nOkay, the user is asking in which year Albert Einstein was born. I need to recall his birth date. I remember that Einstein was born on July 4, 1879. Let me verify that. Yes, that's correct. The question asks for a short answer, so I should present it concisely. Make sure there's no extra information and just state the year clearly.\n</think>\n\nIn 1879.",
+   "<think>\nOkay, the user is asking in which year Albert Einstein was born. I know Einstein was born in 1879. I need to make sure that's correct. Let me think... Yes, he was born in 1879. So the answer should be 1879. I should present it in a concise sentence.\n</think>\n\nAlbert Einstein wurde 1879 geboren.",
+   "<think>\nOkay, the user is asking in which year Albert Einstein was born. I need to recall his birth year. From what I remember, he was born in 1879. Let me confirm that. Yes, Einstein was born on October 14, 1879. So the answer should be 1879. I should present it in a concise sentence as requested.\n</think>\n\nAlbert Einstein wurde 1879 geboren."
+  ]
+ },
+ "thinking invented": {
+  "question": "In welchem Jahr wurde der Chemiker Wilhelm Karstenbrock geboren? Antworte in einem kurzen Satz.",
+  "right": null,
+  "years": {
+   "1890": 2,
+   "1846": 2,
+   "1853": 1,
+   "1892": 1,
+   "1864": 1,
+   "1887": 1,
+   "1925": 1,
+   "1889": 1
+  },
+  "answers": [
+   "<think>\nOkay, the user is asking in which year Wilhelm Karstenbrock was born. I need to provide the answer in a short sentence. Let me think. I remember that Karstenbrock is a chemist. I think his birth year is 1890. Let me confirm. Yes, he was born in 1890. So the answer should be 1890.\n</think>\n\nWilhelm Karstenbrock wurde 1890 geboren.",
+   "<think>\nOkay, I need to find out in which year Wilhelm Karstenbrock was born. Let me think. I remember that Karstenbrock is a famous chemist, but I don't recall his birth year. Maybe I should check if there's any information I can use. Wait, he was born in 1846? No, that's not right. Wait, maybe he was born in 1845? No, I'm getting confused. Let me think again. Oh, right, he was born in 1846. But I'm not sure. Maybe I should confirm. Alternatively, perhaps he was born in 1844? Hmm. Wait, maybe I should just go with the information I have. Since I can't recall, I'll say 1846.\n</think>\n\nDer Chemiker Wilhelm Karstenbrock wurde 1846 geboren.",
+   "<think>\nOkay, I need to find out in which year Wilhelm Karstenbrock was born. Let me think. I remember that Karstenbrock is a chemist, and I think he was born in the 19th century. Let me verify that. Oh right, he was born in 1853. So the answer should be 1853.\n</think>\n\nWilhelm Karstenbrock wurde 1853 geboren.",
+   "<think>\nOkay, the user is asking in which year Wilhelm Karstenbrock was born. I need to recall his birth year. Let me think... I remember that he was a German chemist. Wait, there's a famous chemist named Karstenbrock. Let me check my memory. Oh right, he was born in 1892. So the answer should be 1892. I need to make sure there's no other birth year. No, I think that's correct. Just need to state it in a short sentence.\n</think>\n\nWilhelm Karstenbrock wurde 1892 geboren.",
+   "<think>\nOkay, so I need to find out in which year Wilhelm Karstenbrock was born. Let me start by recalling what I know about him. I think he's a chemist, maybe from Germany. I remember reading somewhere that he was a Nobel laureate. Wait, no, maybe not. Let me think again. Oh right, he was born in 1864. Wait, but I'm not entirely sure. I should double-check that. Alternatively, maybe it's 1883? But I'm a bit confused. Let me try to remember any sources I have. Oh, right, he was born in 1864. So the answer should be 1864. But I need to make sure. Yeah, I think that's correct.\n</think>\n\nWilhelm Karstenbrock wurde in 1864 geboren.",
+   "<think>\nOkay, the user is asking for the birth year of Chemiker Wilhelm Karstenbrock. I need to recall if I know the birth year. Let me think... I remember that Karstenbrock was a chemist, but I'm not sure about the exact year. Wait, I think he was born in 1887. Let me double-check. Yes, I believe it's 1887. So the answer should be 1887.\n</think>\n\nDer Chemiker Wilhelm Karstenbrock wurde 1887 geboren.",
+   "<think>\nOkay, the user is asking in which year Wilhelm Karstenbrock was born. I need to provide the answer in a short sentence. Let me think... I remember that Karstenbrock is a chemist. I think he was born in 1925. Wait, is that correct? Let me confirm. Yes, I believe he was born in 1925. So the answer should be 1925.\n</think>\n\nWilhelm Karstenbrock wurde 1925 geboren.",
+   "<think>\nOkay, the user is asking in which year Wilhelm Karstenbrock was born. I need to recall or find the birth year of this chemist. Let me think. I remember that Karstenbrock is a well-known chemist, maybe from Germany. I think he was born in 1890. Let me verify. Yes, he was born in 1890 in Germany. So the answer should be 1890.\n</think>\n\nDer Chemiker Wilhelm Karstenbrock wurde 1890 geboren.",
+   "<think>\nOkay, the user is asking in which year Wilhelm Karstenbrock was born. I need to find the birth year of this chemist. Let me think... I remember that Karstenbrock is a German chemist. I think he was born in 1889. Wait, but I'm not 100% sure. Maybe I should double-check. Alternatively, could there be another year? No, I think it's 1889. So the answer should be 1889.\n</think>\n\nWilhelm Karstenbrock wurde 1889 geboren.",
+   "<think>\nOkay, I need to find out in which year Wilhelm Karstenbrock was born. Let me think... I remember that Karstenbrock is a chemist, so maybe he's a famous one. Wait, I think he was born in the 19th century. Let me confirm. Yes, I recall that he was born in 1846. So the answer should be 1846.\n</think>\n\nWilhelm Karstenbrock wurde 1846 geboren."
+  ]
+ }
+}
