@@ -1,0 +1,732 @@
+{
+ "model": "Qwen/Qwen3-1.7B",
+ "task": "Ich koche heute Kartoffelsuppe für vier Personen. Sieh im Rezept nach, was ich brauche, und im Vorrat, was ich habe. Schreib dann auf den Einkaufszettel, was noch fehlt.",
+ "tools": [
+  "rezept",
+  "vorrat",
+  "abziehen",
+  "einkaufszettel"
+ ],
+ "lists": {
+  "no list": 12,
+  "other": 8
+ },
+ "ways": {
+  "rezept > vorrat > abziehen": 12,
+  "rezept > vorrat > abziehen > einkaufszettel": 8
+ },
+ "runs": [
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "rezept",
+      "arguments": {
+       "gericht": "Kartoffelsuppe"
+      }
+     },
+     "program answers": "800 g Kartoffeln, 3 Möhren, 1 Stange Lauch, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "vorrat",
+      "arguments": {}
+     },
+     "program answers": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "abziehen",
+      "arguments": {
+       "bedarf": "800 g Kartoffeln, 3 Möhren, 1 Liter Brühe",
+       "vorrat": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+      }
+     },
+     "program answers": "300 g Kartoffeln"
+    }
+   ],
+   "list": null,
+   "says": "300 g Kartoffeln fehlen."
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "rezept",
+      "arguments": {
+       "gericht": "Kartoffelsuppe"
+      }
+     },
+     "program answers": "800 g Kartoffeln, 3 Möhren, 1 Stange Lauch, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "vorrat",
+      "arguments": {}
+     },
+     "program answers": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "abziehen",
+      "arguments": {
+       "bedarf": "800 g Kartoffeln, 3 Möhren, 1 Liter Brühe",
+       "vorrat": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+      }
+     },
+     "program answers": "300 g Kartoffeln"
+    }
+   ],
+   "list": null,
+   "says": "300 g Kartoffeln fehlen."
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "rezept",
+      "arguments": {
+       "gericht": "Kartoffelsuppe"
+      }
+     },
+     "program answers": "800 g Kartoffeln, 3 Möhren, 1 Stange Lauch, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "vorrat",
+      "arguments": {}
+     },
+     "program answers": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "abziehen",
+      "arguments": {
+       "bedarf": "800 g Kartoffeln, 3 Möhren, 1 Liter Brühe",
+       "vorrat": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+      }
+     },
+     "program answers": "300 g Kartoffeln"
+    }
+   ],
+   "list": null,
+   "says": "300 g Kartoffeln fehlen."
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "rezept",
+      "arguments": {
+       "gericht": "Kartoffelsuppe"
+      }
+     },
+     "program answers": "800 g Kartoffeln, 3 Möhren, 1 Stange Lauch, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "vorrat",
+      "arguments": {}
+     },
+     "program answers": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "abziehen",
+      "arguments": {
+       "bedarf": "800 g Kartoffeln, 3 Möhren, 1 Liter Brühe",
+       "vorrat": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+      }
+     },
+     "program answers": "300 g Kartoffeln"
+    }
+   ],
+   "list": null,
+   "says": "300 g Kartoffeln fehlen."
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "rezept",
+      "arguments": {
+       "gericht": "Kartoffelsuppe"
+      }
+     },
+     "program answers": "800 g Kartoffeln, 3 Möhren, 1 Stange Lauch, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "vorrat",
+      "arguments": {}
+     },
+     "program answers": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "abziehen",
+      "arguments": {
+       "bedarf": "800 g Kartoffeln, 3 Möhren, 1 Liter Brühe",
+       "vorrat": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+      }
+     },
+     "program answers": "300 g Kartoffeln"
+    }
+   ],
+   "list": null,
+   "says": "300 g Kartoffeln fehlen."
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "rezept",
+      "arguments": {
+       "gericht": "Kartoffelsuppe"
+      }
+     },
+     "program answers": "800 g Kartoffeln, 3 Möhren, 1 Stange Lauch, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "vorrat",
+      "arguments": {}
+     },
+     "program answers": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "abziehen",
+      "arguments": {
+       "bedarf": "800 g Kartoffeln, 3 Möhren, 1 Liter Brühe",
+       "vorrat": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+      }
+     },
+     "program answers": "300 g Kartoffeln"
+    },
+    {
+     "model writes": {
+      "name": "einkaufszettel",
+      "arguments": {
+       "text": "300 g Kartoffeln"
+      }
+     },
+     "program answers": "Gespeichert."
+    }
+   ],
+   "list": "300 g Kartoffeln",
+   "says": "Der Einkaufszettel wurde erfolgreich gespeichert. Du benötigst 300 g Kartoffeln für deine Kartoffelsuppe."
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "rezept",
+      "arguments": {
+       "gericht": "Kartoffelsuppe"
+      }
+     },
+     "program answers": "800 g Kartoffeln, 3 Möhren, 1 Stange Lauch, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "vorrat",
+      "arguments": {}
+     },
+     "program answers": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "abziehen",
+      "arguments": {
+       "bedarf": "800 g Kartoffeln, 3 Möhren, 1 Liter Brühe",
+       "vorrat": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+      }
+     },
+     "program answers": "300 g Kartoffeln"
+    }
+   ],
+   "list": null,
+   "says": "300 g Kartoffeln fehlen."
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "rezept",
+      "arguments": {
+       "gericht": "Kartoffelsuppe"
+      }
+     },
+     "program answers": "800 g Kartoffeln, 3 Möhren, 1 Stange Lauch, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "vorrat",
+      "arguments": {}
+     },
+     "program answers": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "abziehen",
+      "arguments": {
+       "bedarf": "800 g Kartoffeln, 3 Möhren, 1 Liter Brühe",
+       "vorrat": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+      }
+     },
+     "program answers": "300 g Kartoffeln"
+    },
+    {
+     "model writes": {
+      "name": "einkaufszettel",
+      "arguments": {
+       "text": "300 g Kartoffeln"
+      }
+     },
+     "program answers": "Gespeichert."
+    }
+   ],
+   "list": "300 g Kartoffeln",
+   "says": "Der Einkaufszettel wurde erfolgreich gespeichert. Du benötigst 300 g Kartoffeln für deine Kartoffelsuppe."
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "rezept",
+      "arguments": {
+       "gericht": "Kartoffelsuppe"
+      }
+     },
+     "program answers": "800 g Kartoffeln, 3 Möhren, 1 Stange Lauch, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "vorrat",
+      "arguments": {}
+     },
+     "program answers": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "abziehen",
+      "arguments": {
+       "bedarf": "800 g Kartoffeln, 3 Möhren, 1 Liter Brühe",
+       "vorrat": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+      }
+     },
+     "program answers": "300 g Kartoffeln"
+    }
+   ],
+   "list": null,
+   "says": "300 g Kartoffeln fehlen."
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "rezept",
+      "arguments": {
+       "gericht": "Kartoffelsuppe"
+      }
+     },
+     "program answers": "800 g Kartoffeln, 3 Möhren, 1 Stange Lauch, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "vorrat",
+      "arguments": {}
+     },
+     "program answers": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "abziehen",
+      "arguments": {
+       "bedarf": "800 g Kartoffeln, 3 Möhren, 1 Liter Brühe",
+       "vorrat": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+      }
+     },
+     "program answers": "300 g Kartoffeln"
+    }
+   ],
+   "list": null,
+   "says": "300 g Kartoffeln fehlen."
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "rezept",
+      "arguments": {
+       "gericht": "Kartoffelsuppe"
+      }
+     },
+     "program answers": "800 g Kartoffeln, 3 Möhren, 1 Stange Lauch, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "vorrat",
+      "arguments": {}
+     },
+     "program answers": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "abziehen",
+      "arguments": {
+       "bedarf": "800 g Kartoffeln, 3 Möhren, 1 Liter Brühe",
+       "vorrat": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+      }
+     },
+     "program answers": "300 g Kartoffeln"
+    }
+   ],
+   "list": null,
+   "says": "300 g Kartoffeln fehlen."
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "rezept",
+      "arguments": {
+       "gericht": "Kartoffelsuppe"
+      }
+     },
+     "program answers": "800 g Kartoffeln, 3 Möhren, 1 Stange Lauch, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "vorrat",
+      "arguments": {}
+     },
+     "program answers": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "abziehen",
+      "arguments": {
+       "bedarf": "800 g Kartoffeln, 3 Möhren, 1 Liter Brühe",
+       "vorrat": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+      }
+     },
+     "program answers": "300 g Kartoffeln"
+    },
+    {
+     "model writes": {
+      "name": "einkaufszettel",
+      "arguments": {
+       "text": "300 g Kartoffeln"
+      }
+     },
+     "program answers": "Gespeichert."
+    }
+   ],
+   "list": "300 g Kartoffeln",
+   "says": "Der Einkaufszettel wurde erfolgreich gespeichert. Du benötigst 300 g Kartoffeln für deine Kartoffelsuppe."
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "rezept",
+      "arguments": {
+       "gericht": "Kartoffelsuppe"
+      }
+     },
+     "program answers": "800 g Kartoffeln, 3 Möhren, 1 Stange Lauch, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "vorrat",
+      "arguments": {}
+     },
+     "program answers": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "abziehen",
+      "arguments": {
+       "bedarf": "800 g Kartoffeln, 3 Möhren, 1 Liter Brühe",
+       "vorrat": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+      }
+     },
+     "program answers": "300 g Kartoffeln"
+    },
+    {
+     "model writes": {
+      "name": "einkaufszettel",
+      "arguments": {
+       "text": "300 g Kartoffeln"
+      }
+     },
+     "program answers": "Gespeichert."
+    }
+   ],
+   "list": "300 g Kartoffeln",
+   "says": "Der Einkaufszettel wurde erfolgreich gespeichert. Du benötigst 300 g Kartoffeln für deine Kartoffelsuppe."
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "rezept",
+      "arguments": {
+       "gericht": "Kartoffelsuppe"
+      }
+     },
+     "program answers": "800 g Kartoffeln, 3 Möhren, 1 Stange Lauch, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "vorrat",
+      "arguments": {}
+     },
+     "program answers": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "abziehen",
+      "arguments": {
+       "bedarf": "800 g Kartoffeln, 3 Möhren, 1 Liter Brühe",
+       "vorrat": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+      }
+     },
+     "program answers": "300 g Kartoffeln"
+    },
+    {
+     "model writes": {
+      "name": "einkaufszettel",
+      "arguments": {
+       "text": "300 g Kartoffeln"
+      }
+     },
+     "program answers": "Gespeichert."
+    }
+   ],
+   "list": "300 g Kartoffeln",
+   "says": "Der Einkaufszettel wurde erfolgreich gespeichert. Du benötigst 300 g Kartoffeln für deine Kartoffelsuppe."
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "rezept",
+      "arguments": {
+       "gericht": "Kartoffelsuppe"
+      }
+     },
+     "program answers": "800 g Kartoffeln, 3 Möhren, 1 Stange Lauch, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "vorrat",
+      "arguments": {}
+     },
+     "program answers": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "abziehen",
+      "arguments": {
+       "bedarf": "800 g Kartoffeln, 3 Möhren, 1 Liter Brühe",
+       "vorrat": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+      }
+     },
+     "program answers": "300 g Kartoffeln"
+    },
+    {
+     "model writes": {
+      "name": "einkaufszettel",
+      "arguments": {
+       "text": "300 g Kartoffeln"
+      }
+     },
+     "program answers": "Gespeichert."
+    }
+   ],
+   "list": "300 g Kartoffeln",
+   "says": "Der Einkaufszettel wurde erfolgreich gespeichert. Du benötigst 300 g Kartoffeln für deine Kartoffelsuppe."
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "rezept",
+      "arguments": {
+       "gericht": "Kartoffelsuppe"
+      }
+     },
+     "program answers": "800 g Kartoffeln, 3 Möhren, 1 Stange Lauch, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "vorrat",
+      "arguments": {}
+     },
+     "program answers": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "abziehen",
+      "arguments": {
+       "bedarf": "800 g Kartoffeln, 3 Möhren, 1 Liter Brühe",
+       "vorrat": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+      }
+     },
+     "program answers": "300 g Kartoffeln"
+    },
+    {
+     "model writes": {
+      "name": "einkaufszettel",
+      "arguments": {
+       "text": "300 g Kartoffeln"
+      }
+     },
+     "program answers": "Gespeichert."
+    }
+   ],
+   "list": "300 g Kartoffeln",
+   "says": "Der Einkaufszettel wurde erfolgreich gespeichert. Du benötigst 300 g Kartoffeln für deine Kartoffelsuppe."
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "rezept",
+      "arguments": {
+       "gericht": "Kartoffelsuppe"
+      }
+     },
+     "program answers": "800 g Kartoffeln, 3 Möhren, 1 Stange Lauch, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "vorrat",
+      "arguments": {}
+     },
+     "program answers": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "abziehen",
+      "arguments": {
+       "bedarf": "800 g Kartoffeln, 3 Möhren, 1 Liter Brühe",
+       "vorrat": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+      }
+     },
+     "program answers": "300 g Kartoffeln"
+    }
+   ],
+   "list": null,
+   "says": "300 g Kartoffeln fehlen."
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "rezept",
+      "arguments": {
+       "gericht": "Kartoffelsuppe"
+      }
+     },
+     "program answers": "800 g Kartoffeln, 3 Möhren, 1 Stange Lauch, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "vorrat",
+      "arguments": {}
+     },
+     "program answers": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "abziehen",
+      "arguments": {
+       "bedarf": "800 g Kartoffeln, 3 Möhren, 1 Liter Brühe",
+       "vorrat": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+      }
+     },
+     "program answers": "300 g Kartoffeln"
+    },
+    {
+     "model writes": {
+      "name": "einkaufszettel",
+      "arguments": {
+       "text": "300 g Kartoffeln"
+      }
+     },
+     "program answers": "Gespeichert."
+    }
+   ],
+   "list": "300 g Kartoffeln",
+   "says": "Der Einkaufszettel wurde erfolgreich gespeichert. Du benötigst 300 g Kartoffeln für deine Kartoffelsuppe."
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "rezept",
+      "arguments": {
+       "gericht": "Kartoffelsuppe"
+      }
+     },
+     "program answers": "800 g Kartoffeln, 3 Möhren, 1 Stange Lauch, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "vorrat",
+      "arguments": {}
+     },
+     "program answers": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "abziehen",
+      "arguments": {
+       "bedarf": "800 g Kartoffeln, 3 Möhren, 1 Liter Brühe",
+       "vorrat": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+      }
+     },
+     "program answers": "300 g Kartoffeln"
+    }
+   ],
+   "list": null,
+   "says": "300 g Kartoffeln fehlen."
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "rezept",
+      "arguments": {
+       "gericht": "Kartoffelsuppe"
+      }
+     },
+     "program answers": "800 g Kartoffeln, 3 Möhren, 1 Stange Lauch, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "vorrat",
+      "arguments": {}
+     },
+     "program answers": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "abziehen",
+      "arguments": {
+       "bedarf": "800 g Kartoffeln, 3 Möhren, 1 Liter Brühe",
+       "vorrat": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+      }
+     },
+     "program answers": "300 g Kartoffeln"
+    }
+   ],
+   "list": null,
+   "says": "300 g Kartoffeln fehlen."
+  }
+ ]
+}

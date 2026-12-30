@@ -1,0 +1,838 @@
+{
+ "model": "Qwen/Qwen3-1.7B",
+ "task": "I'm cooking potato soup for four people tonight. Look up in the recipe what I need, and in the pantry what I have. Then write what is still missing on the shopping list.",
+ "tools": [
+  "recipe",
+  "pantry",
+  "subtract",
+  "shopping_list"
+ ],
+ "lists": {
+  "other": 20
+ },
+ "ways": {
+  "recipe > pantry > subtract > shopping_list": 20
+ },
+ "runs": [
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "recipe",
+      "arguments": {
+       "dish": "potato soup"
+      }
+     },
+     "program answers": "800 g potatoes, 3 carrots, 1 leek, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "pantry",
+      "arguments": {}
+     },
+     "program answers": "500 g potatoes, 3 carrots, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "subtract",
+      "arguments": {
+       "needed": "800 g potatoes, 3 carrots, 1 litre stock",
+       "pantry": "500 g potatoes, 3 carrots, 1 litre stock"
+      }
+     },
+     "program answers": "300 g potatoes"
+    },
+    {
+     "model writes": {
+      "name": "shopping_list",
+      "arguments": {
+       "text": "300 g potatoes"
+      }
+     },
+     "program answers": "Saved."
+    }
+   ],
+   "list": "300 g potatoes",
+   "says": "Your shopping list has been saved. You will need 300 g of potatoes. Let me know if you need any other items added!"
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "recipe",
+      "arguments": {
+       "dish": "potato soup"
+      }
+     },
+     "program answers": "800 g potatoes, 3 carrots, 1 leek, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "pantry",
+      "arguments": {}
+     },
+     "program answers": "500 g potatoes, 3 carrots, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "subtract",
+      "arguments": {
+       "needed": "800 g potatoes, 3 carrots, 1 litre stock",
+       "pantry": "500 g potatoes, 3 carrots, 1 litre stock"
+      }
+     },
+     "program answers": "300 g potatoes"
+    },
+    {
+     "model writes": {
+      "name": "shopping_list",
+      "arguments": {
+       "text": "300 g potatoes"
+      }
+     },
+     "program answers": "Saved."
+    }
+   ],
+   "list": "300 g potatoes",
+   "says": "Your shopping list has been saved. You will need 300 g of potatoes. Let me know if you need any other items added!"
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "recipe",
+      "arguments": {
+       "dish": "potato soup"
+      }
+     },
+     "program answers": "800 g potatoes, 3 carrots, 1 leek, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "pantry",
+      "arguments": {}
+     },
+     "program answers": "500 g potatoes, 3 carrots, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "subtract",
+      "arguments": {
+       "needed": "800 g potatoes, 3 carrots, 1 litre stock",
+       "pantry": "500 g potatoes, 3 carrots, 1 litre stock"
+      }
+     },
+     "program answers": "300 g potatoes"
+    },
+    {
+     "model writes": {
+      "name": "shopping_list",
+      "arguments": {
+       "text": "300 g potatoes"
+      }
+     },
+     "program answers": "Saved."
+    }
+   ],
+   "list": "300 g potatoes",
+   "says": "Your shopping list has been saved. You will need 300 g of potatoes. Let me know if you need any other items added!"
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "recipe",
+      "arguments": {
+       "dish": "potato soup"
+      }
+     },
+     "program answers": "800 g potatoes, 3 carrots, 1 leek, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "pantry",
+      "arguments": {}
+     },
+     "program answers": "500 g potatoes, 3 carrots, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "subtract",
+      "arguments": {
+       "needed": "800 g potatoes, 3 carrots, 1 litre stock",
+       "pantry": "500 g potatoes, 3 carrots, 1 litre stock"
+      }
+     },
+     "program answers": "300 g potatoes"
+    },
+    {
+     "model writes": {
+      "name": "shopping_list",
+      "arguments": {
+       "text": "300 g potatoes"
+      }
+     },
+     "program answers": "Saved."
+    }
+   ],
+   "list": "300 g potatoes",
+   "says": "Your shopping list has been saved. You will need 300 g of potatoes. Let me know if you need any other items added!"
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "recipe",
+      "arguments": {
+       "dish": "potato soup"
+      }
+     },
+     "program answers": "800 g potatoes, 3 carrots, 1 leek, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "pantry",
+      "arguments": {}
+     },
+     "program answers": "500 g potatoes, 3 carrots, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "subtract",
+      "arguments": {
+       "needed": "800 g potatoes, 3 carrots, 1 litre stock",
+       "pantry": "500 g potatoes, 3 carrots, 1 litre stock"
+      }
+     },
+     "program answers": "300 g potatoes"
+    },
+    {
+     "model writes": {
+      "name": "shopping_list",
+      "arguments": {
+       "text": "300 g potatoes"
+      }
+     },
+     "program answers": "Saved."
+    }
+   ],
+   "list": "300 g potatoes",
+   "says": "Your shopping list has been saved. You will need 300 g of potatoes. Let me know if you need any other items added!"
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "recipe",
+      "arguments": {
+       "dish": "potato soup"
+      }
+     },
+     "program answers": "800 g potatoes, 3 carrots, 1 leek, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "pantry",
+      "arguments": {}
+     },
+     "program answers": "500 g potatoes, 3 carrots, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "subtract",
+      "arguments": {
+       "needed": "800 g potatoes, 3 carrots, 1 litre stock",
+       "pantry": "500 g potatoes, 3 carrots, 1 litre stock"
+      }
+     },
+     "program answers": "300 g potatoes"
+    },
+    {
+     "model writes": {
+      "name": "shopping_list",
+      "arguments": {
+       "text": "300 g potatoes"
+      }
+     },
+     "program answers": "Saved."
+    }
+   ],
+   "list": "300 g potatoes",
+   "says": "Your shopping list has been saved. You will need 300 g of potatoes. Let me know if you need any other items added!"
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "recipe",
+      "arguments": {
+       "dish": "potato soup"
+      }
+     },
+     "program answers": "800 g potatoes, 3 carrots, 1 leek, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "pantry",
+      "arguments": {}
+     },
+     "program answers": "500 g potatoes, 3 carrots, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "subtract",
+      "arguments": {
+       "needed": "800 g potatoes, 3 carrots, 1 litre stock",
+       "pantry": "500 g potatoes, 3 carrots, 1 litre stock"
+      }
+     },
+     "program answers": "300 g potatoes"
+    },
+    {
+     "model writes": {
+      "name": "shopping_list",
+      "arguments": {
+       "text": "300 g potatoes"
+      }
+     },
+     "program answers": "Saved."
+    }
+   ],
+   "list": "300 g potatoes",
+   "says": "Your shopping list has been saved. You will need 300 g of potatoes. Let me know if you need any other items added!"
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "recipe",
+      "arguments": {
+       "dish": "potato soup"
+      }
+     },
+     "program answers": "800 g potatoes, 3 carrots, 1 leek, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "pantry",
+      "arguments": {}
+     },
+     "program answers": "500 g potatoes, 3 carrots, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "subtract",
+      "arguments": {
+       "needed": "800 g potatoes, 3 carrots, 1 litre stock",
+       "pantry": "500 g potatoes, 3 carrots, 1 litre stock"
+      }
+     },
+     "program answers": "300 g potatoes"
+    },
+    {
+     "model writes": {
+      "name": "shopping_list",
+      "arguments": {
+       "text": "300 g potatoes"
+      }
+     },
+     "program answers": "Saved."
+    }
+   ],
+   "list": "300 g potatoes",
+   "says": "Your shopping list has been saved. You will need 300 g of potatoes. Let me know if you need any other items added!"
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "recipe",
+      "arguments": {
+       "dish": "potato soup"
+      }
+     },
+     "program answers": "800 g potatoes, 3 carrots, 1 leek, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "pantry",
+      "arguments": {}
+     },
+     "program answers": "500 g potatoes, 3 carrots, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "subtract",
+      "arguments": {
+       "needed": "800 g potatoes, 3 carrots, 1 litre stock",
+       "pantry": "500 g potatoes, 3 carrots, 1 litre stock"
+      }
+     },
+     "program answers": "300 g potatoes"
+    },
+    {
+     "model writes": {
+      "name": "shopping_list",
+      "arguments": {
+       "text": "300 g potatoes"
+      }
+     },
+     "program answers": "Saved."
+    }
+   ],
+   "list": "300 g potatoes",
+   "says": "Your shopping list has been saved. You will need 300 g of potatoes. Let me know if you need any other items added!"
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "recipe",
+      "arguments": {
+       "dish": "potato soup"
+      }
+     },
+     "program answers": "800 g potatoes, 3 carrots, 1 leek, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "pantry",
+      "arguments": {}
+     },
+     "program answers": "500 g potatoes, 3 carrots, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "subtract",
+      "arguments": {
+       "needed": "800 g potatoes, 3 carrots, 1 litre stock",
+       "pantry": "500 g potatoes, 3 carrots, 1 litre stock"
+      }
+     },
+     "program answers": "300 g potatoes"
+    },
+    {
+     "model writes": {
+      "name": "shopping_list",
+      "arguments": {
+       "text": "300 g potatoes"
+      }
+     },
+     "program answers": "Saved."
+    }
+   ],
+   "list": "300 g potatoes",
+   "says": "Your shopping list has been saved. You will need 300 g of potatoes. Let me know if you need any other items added!"
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "recipe",
+      "arguments": {
+       "dish": "potato soup"
+      }
+     },
+     "program answers": "800 g potatoes, 3 carrots, 1 leek, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "pantry",
+      "arguments": {}
+     },
+     "program answers": "500 g potatoes, 3 carrots, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "subtract",
+      "arguments": {
+       "needed": "800 g potatoes, 3 carrots, 1 litre stock",
+       "pantry": "500 g potatoes, 3 carrots, 1 litre stock"
+      }
+     },
+     "program answers": "300 g potatoes"
+    },
+    {
+     "model writes": {
+      "name": "shopping_list",
+      "arguments": {
+       "text": "300 g potatoes"
+      }
+     },
+     "program answers": "Saved."
+    }
+   ],
+   "list": "300 g potatoes",
+   "says": "Your shopping list has been saved. You will need 300 g of potatoes. Let me know if you need any other items added!"
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "recipe",
+      "arguments": {
+       "dish": "potato soup"
+      }
+     },
+     "program answers": "800 g potatoes, 3 carrots, 1 leek, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "pantry",
+      "arguments": {}
+     },
+     "program answers": "500 g potatoes, 3 carrots, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "subtract",
+      "arguments": {
+       "needed": "800 g potatoes, 3 carrots, 1 litre stock",
+       "pantry": "500 g potatoes, 3 carrots, 1 litre stock"
+      }
+     },
+     "program answers": "300 g potatoes"
+    },
+    {
+     "model writes": {
+      "name": "shopping_list",
+      "arguments": {
+       "text": "300 g potatoes"
+      }
+     },
+     "program answers": "Saved."
+    }
+   ],
+   "list": "300 g potatoes",
+   "says": "Your shopping list has been saved. You will need 300 g of potatoes. Let me know if you need any other items added!"
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "recipe",
+      "arguments": {
+       "dish": "potato soup"
+      }
+     },
+     "program answers": "800 g potatoes, 3 carrots, 1 leek, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "pantry",
+      "arguments": {}
+     },
+     "program answers": "500 g potatoes, 3 carrots, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "subtract",
+      "arguments": {
+       "needed": "800 g potatoes, 3 carrots, 1 litre stock",
+       "pantry": "500 g potatoes, 3 carrots, 1 litre stock"
+      }
+     },
+     "program answers": "300 g potatoes"
+    },
+    {
+     "model writes": {
+      "name": "shopping_list",
+      "arguments": {
+       "text": "300 g potatoes"
+      }
+     },
+     "program answers": "Saved."
+    }
+   ],
+   "list": "300 g potatoes",
+   "says": "Your shopping list has been saved. You will need 300 g of potatoes. Let me know if you need any other items added!"
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "recipe",
+      "arguments": {
+       "dish": "potato soup"
+      }
+     },
+     "program answers": "800 g potatoes, 3 carrots, 1 leek, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "pantry",
+      "arguments": {}
+     },
+     "program answers": "500 g potatoes, 3 carrots, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "subtract",
+      "arguments": {
+       "needed": "800 g potatoes, 3 carrots, 1 litre stock",
+       "pantry": "500 g potatoes, 3 carrots, 1 litre stock"
+      }
+     },
+     "program answers": "300 g potatoes"
+    },
+    {
+     "model writes": {
+      "name": "shopping_list",
+      "arguments": {
+       "text": "300 g potatoes"
+      }
+     },
+     "program answers": "Saved."
+    }
+   ],
+   "list": "300 g potatoes",
+   "says": "Your shopping list has been saved. You will need 300 g of potatoes. Let me know if you need any other items added!"
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "recipe",
+      "arguments": {
+       "dish": "potato soup"
+      }
+     },
+     "program answers": "800 g potatoes, 3 carrots, 1 leek, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "pantry",
+      "arguments": {}
+     },
+     "program answers": "500 g potatoes, 3 carrots, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "subtract",
+      "arguments": {
+       "needed": "800 g potatoes, 3 carrots, 1 litre stock",
+       "pantry": "500 g potatoes, 3 carrots, 1 litre stock"
+      }
+     },
+     "program answers": "300 g potatoes"
+    },
+    {
+     "model writes": {
+      "name": "shopping_list",
+      "arguments": {
+       "text": "300 g potatoes"
+      }
+     },
+     "program answers": "Saved."
+    }
+   ],
+   "list": "300 g potatoes",
+   "says": "Your shopping list has been saved. You will need 300 g of potatoes. Let me know if you need any other items added!"
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "recipe",
+      "arguments": {
+       "dish": "potato soup"
+      }
+     },
+     "program answers": "800 g potatoes, 3 carrots, 1 leek, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "pantry",
+      "arguments": {}
+     },
+     "program answers": "500 g potatoes, 3 carrots, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "subtract",
+      "arguments": {
+       "needed": "800 g potatoes, 3 carrots, 1 litre stock",
+       "pantry": "500 g potatoes, 3 carrots, 1 litre stock"
+      }
+     },
+     "program answers": "300 g potatoes"
+    },
+    {
+     "model writes": {
+      "name": "shopping_list",
+      "arguments": {
+       "text": "300 g potatoes"
+      }
+     },
+     "program answers": "Saved."
+    }
+   ],
+   "list": "300 g potatoes",
+   "says": "Your shopping list has been saved. You will need 300 g of potatoes. Let me know if you need any other items added!"
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "recipe",
+      "arguments": {
+       "dish": "potato soup"
+      }
+     },
+     "program answers": "800 g potatoes, 3 carrots, 1 leek, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "pantry",
+      "arguments": {}
+     },
+     "program answers": "500 g potatoes, 3 carrots, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "subtract",
+      "arguments": {
+       "needed": "800 g potatoes, 3 carrots, 1 litre stock",
+       "pantry": "500 g potatoes, 3 carrots, 1 litre stock"
+      }
+     },
+     "program answers": "300 g potatoes"
+    },
+    {
+     "model writes": {
+      "name": "shopping_list",
+      "arguments": {
+       "text": "300 g potatoes"
+      }
+     },
+     "program answers": "Saved."
+    }
+   ],
+   "list": "300 g potatoes",
+   "says": "Your shopping list has been saved. You will need 300 g of potatoes. Let me know if you need any other items added!"
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "recipe",
+      "arguments": {
+       "dish": "potato soup"
+      }
+     },
+     "program answers": "800 g potatoes, 3 carrots, 1 leek, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "pantry",
+      "arguments": {}
+     },
+     "program answers": "500 g potatoes, 3 carrots, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "subtract",
+      "arguments": {
+       "needed": "800 g potatoes, 3 carrots, 1 litre stock",
+       "pantry": "500 g potatoes, 3 carrots, 1 litre stock"
+      }
+     },
+     "program answers": "300 g potatoes"
+    },
+    {
+     "model writes": {
+      "name": "shopping_list",
+      "arguments": {
+       "text": "300 g potatoes"
+      }
+     },
+     "program answers": "Saved."
+    }
+   ],
+   "list": "300 g potatoes",
+   "says": "Your shopping list has been saved. You will need 300 g of potatoes. Let me know if you need any other items added!"
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "recipe",
+      "arguments": {
+       "dish": "potato soup"
+      }
+     },
+     "program answers": "800 g potatoes, 3 carrots, 1 leek, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "pantry",
+      "arguments": {}
+     },
+     "program answers": "500 g potatoes, 3 carrots, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "subtract",
+      "arguments": {
+       "needed": "800 g potatoes, 3 carrots, 1 litre stock",
+       "pantry": "500 g potatoes, 3 carrots, 1 litre stock"
+      }
+     },
+     "program answers": "300 g potatoes"
+    },
+    {
+     "model writes": {
+      "name": "shopping_list",
+      "arguments": {
+       "text": "300 g potatoes"
+      }
+     },
+     "program answers": "Saved."
+    }
+   ],
+   "list": "300 g potatoes",
+   "says": "Your shopping list has been saved. You will need 300 g of potatoes. Let me know if you need any other items added!"
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "recipe",
+      "arguments": {
+       "dish": "potato soup"
+      }
+     },
+     "program answers": "800 g potatoes, 3 carrots, 1 leek, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "pantry",
+      "arguments": {}
+     },
+     "program answers": "500 g potatoes, 3 carrots, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "subtract",
+      "arguments": {
+       "needed": "800 g potatoes, 3 carrots, 1 litre stock",
+       "pantry": "500 g potatoes, 3 carrots, 1 litre stock"
+      }
+     },
+     "program answers": "300 g potatoes"
+    },
+    {
+     "model writes": {
+      "name": "shopping_list",
+      "arguments": {
+       "text": "300 g potatoes"
+      }
+     },
+     "program answers": "Saved."
+    }
+   ],
+   "list": "300 g potatoes",
+   "says": "Your shopping list has been saved. You will need 300 g of potatoes. Let me know if you need any other items added!"
+  }
+ ]
+}

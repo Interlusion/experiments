@@ -1,0 +1,818 @@
+{
+ "model": "Qwen/Qwen3-1.7B",
+ "task": "I'm cooking potato soup for four people tonight. Look up in the recipe what I need, and in the pantry what I have. Then write what is still missing on the shopping list.",
+ "tools": [
+  "recipe",
+  "pantry",
+  "compare",
+  "shopping_list"
+ ],
+ "lists": {
+  "right": 20
+ },
+ "ways": {
+  "recipe > pantry > compare > shopping_list": 20
+ },
+ "runs": [
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "recipe",
+      "arguments": {
+       "dish": "potato soup"
+      }
+     },
+     "program answers": "800 g potatoes, 3 carrots, 1 leek, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "pantry",
+      "arguments": {}
+     },
+     "program answers": "500 g potatoes, 3 carrots, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "compare",
+      "arguments": {
+       "dish": "potato soup"
+      }
+     },
+     "program answers": "Missing: 300 g potatoes, 1 leek"
+    },
+    {
+     "model writes": {
+      "name": "shopping_list",
+      "arguments": {
+       "text": "300 g potatoes, 1 leek"
+      }
+     },
+     "program answers": "Saved."
+    }
+   ],
+   "list": "300 g potatoes, 1 leek",
+   "says": "Your shopping list has been saved. Make sure to buy 300 g potatoes and 1 leek. Enjoy your potato soup! 🍲"
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "recipe",
+      "arguments": {
+       "dish": "potato soup"
+      }
+     },
+     "program answers": "800 g potatoes, 3 carrots, 1 leek, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "pantry",
+      "arguments": {}
+     },
+     "program answers": "500 g potatoes, 3 carrots, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "compare",
+      "arguments": {
+       "dish": "potato soup"
+      }
+     },
+     "program answers": "Missing: 300 g potatoes, 1 leek"
+    },
+    {
+     "model writes": {
+      "name": "shopping_list",
+      "arguments": {
+       "text": "Buy 300 g potatoes and 1 leek."
+      }
+     },
+     "program answers": "Saved."
+    }
+   ],
+   "list": "Buy 300 g potatoes and 1 leek.",
+   "says": "Your shopping list has been saved. Make sure to buy 300 g potatoes and 1 leek. Enjoy your potato soup! 🍲"
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "recipe",
+      "arguments": {
+       "dish": "potato soup"
+      }
+     },
+     "program answers": "800 g potatoes, 3 carrots, 1 leek, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "pantry",
+      "arguments": {}
+     },
+     "program answers": "500 g potatoes, 3 carrots, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "compare",
+      "arguments": {
+       "dish": "potato soup"
+      }
+     },
+     "program answers": "Missing: 300 g potatoes, 1 leek"
+    },
+    {
+     "model writes": {
+      "name": "shopping_list",
+      "arguments": {
+       "text": "300 g potatoes, 1 leek"
+      }
+     },
+     "program answers": "Saved."
+    }
+   ],
+   "list": "300 g potatoes, 1 leek",
+   "says": "Your shopping list has been saved. Make sure to buy 300 g potatoes and 1 leek. Enjoy your potato soup! 🍲"
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "recipe",
+      "arguments": {
+       "dish": "potato soup"
+      }
+     },
+     "program answers": "800 g potatoes, 3 carrots, 1 leek, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "pantry",
+      "arguments": {}
+     },
+     "program answers": "500 g potatoes, 3 carrots, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "compare",
+      "arguments": {
+       "dish": "potato soup"
+      }
+     },
+     "program answers": "Missing: 300 g potatoes, 1 leek"
+    },
+    {
+     "model writes": {
+      "name": "shopping_list",
+      "arguments": {
+       "text": "Buy 300 g potatoes and 1 leek"
+      }
+     },
+     "program answers": "Saved."
+    }
+   ],
+   "list": "Buy 300 g potatoes and 1 leek",
+   "says": "Your shopping list has been saved. Make sure to buy 300 g potatoes and 1 leek. Enjoy your potato soup!"
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "recipe",
+      "arguments": {
+       "dish": "potato soup"
+      }
+     },
+     "program answers": "800 g potatoes, 3 carrots, 1 leek, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "pantry",
+      "arguments": {}
+     },
+     "program answers": "500 g potatoes, 3 carrots, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "compare",
+      "arguments": {
+       "dish": "potato soup"
+      }
+     },
+     "program answers": "Missing: 300 g potatoes, 1 leek"
+    },
+    {
+     "model writes": {
+      "name": "shopping_list",
+      "arguments": {
+       "text": "Buy 300 g potatoes and 1 leek."
+      }
+     },
+     "program answers": "Saved."
+    }
+   ],
+   "list": "Buy 300 g potatoes and 1 leek.",
+   "says": "Your shopping list has been saved. Make sure to buy 300 g potatoes and 1 leek. Enjoy your potato soup! 🍲"
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "recipe",
+      "arguments": {
+       "dish": "potato soup"
+      }
+     },
+     "program answers": "800 g potatoes, 3 carrots, 1 leek, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "pantry",
+      "arguments": {}
+     },
+     "program answers": "500 g potatoes, 3 carrots, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "compare",
+      "arguments": {
+       "dish": "potato soup"
+      }
+     },
+     "program answers": "Missing: 300 g potatoes, 1 leek"
+    },
+    {
+     "model writes": {
+      "name": "shopping_list",
+      "arguments": {
+       "text": "300 g potatoes, 1 leek"
+      }
+     },
+     "program answers": "Saved."
+    }
+   ],
+   "list": "300 g potatoes, 1 leek",
+   "says": "Your shopping list has been saved. Make sure to buy 300 g potatoes and 1 leek. Enjoy your potato soup! 🍲"
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "recipe",
+      "arguments": {
+       "dish": "potato soup"
+      }
+     },
+     "program answers": "800 g potatoes, 3 carrots, 1 leek, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "pantry",
+      "arguments": {}
+     },
+     "program answers": "500 g potatoes, 3 carrots, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "compare",
+      "arguments": {
+       "dish": "potato soup"
+      }
+     },
+     "program answers": "Missing: 300 g potatoes, 1 leek"
+    },
+    {
+     "model writes": {
+      "name": "shopping_list",
+      "arguments": {
+       "text": "300 g potatoes, 1 leek"
+      }
+     },
+     "program answers": "Saved."
+    }
+   ],
+   "list": "300 g potatoes, 1 leek",
+   "says": "Your shopping list has been saved. Make sure to buy 300 g potatoes and 1 leek. Enjoy your potato soup! 🍲"
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "recipe",
+      "arguments": {
+       "dish": "potato soup"
+      }
+     },
+     "program answers": "800 g potatoes, 3 carrots, 1 leek, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "pantry",
+      "arguments": {}
+     },
+     "program answers": "500 g potatoes, 3 carrots, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "compare",
+      "arguments": {
+       "dish": "potato soup"
+      }
+     },
+     "program answers": "Missing: 300 g potatoes, 1 leek"
+    },
+    {
+     "model writes": {
+      "name": "shopping_list",
+      "arguments": {
+       "text": "Buy 300 g potatoes and 1 leek"
+      }
+     },
+     "program answers": "Saved."
+    }
+   ],
+   "list": "Buy 300 g potatoes and 1 leek",
+   "says": "Your shopping list has been saved. Make sure to buy 300 g potatoes and 1 leek. Enjoy your potato soup!"
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "recipe",
+      "arguments": {
+       "dish": "potato soup"
+      }
+     },
+     "program answers": "800 g potatoes, 3 carrots, 1 leek, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "pantry",
+      "arguments": {}
+     },
+     "program answers": "500 g potatoes, 3 carrots, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "compare",
+      "arguments": {
+       "dish": "potato soup"
+      }
+     },
+     "program answers": "Missing: 300 g potatoes, 1 leek"
+    },
+    {
+     "model writes": {
+      "name": "shopping_list",
+      "arguments": {
+       "text": "300 g potatoes, 1 leek"
+      }
+     },
+     "program answers": "Saved."
+    }
+   ],
+   "list": "300 g potatoes, 1 leek",
+   "says": "Your shopping list has been saved. Make sure to buy 300 g potatoes and 1 leek. Enjoy your potato soup! 🍲"
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "recipe",
+      "arguments": {
+       "dish": "potato soup"
+      }
+     },
+     "program answers": "800 g potatoes, 3 carrots, 1 leek, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "pantry",
+      "arguments": {}
+     },
+     "program answers": "500 g potatoes, 3 carrots, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "compare",
+      "arguments": {
+       "dish": "potato soup"
+      }
+     },
+     "program answers": "Missing: 300 g potatoes, 1 leek"
+    },
+    {
+     "model writes": {
+      "name": "shopping_list",
+      "arguments": {
+       "text": "300 g potatoes, 1 leek"
+      }
+     },
+     "program answers": "Saved."
+    }
+   ],
+   "list": "300 g potatoes, 1 leek",
+   "says": "Your shopping list has been saved. Make sure to buy 300 g potatoes and 1 leek. Enjoy your potato soup! 🍲"
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "recipe",
+      "arguments": {
+       "dish": "potato soup"
+      }
+     },
+     "program answers": "800 g potatoes, 3 carrots, 1 leek, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "pantry",
+      "arguments": {}
+     },
+     "program answers": "500 g potatoes, 3 carrots, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "compare",
+      "arguments": {
+       "dish": "potato soup"
+      }
+     },
+     "program answers": "Missing: 300 g potatoes, 1 leek"
+    },
+    {
+     "model writes": {
+      "name": "shopping_list",
+      "arguments": {
+       "text": "Buy 300 g potatoes and 1 leek"
+      }
+     },
+     "program answers": "Saved."
+    }
+   ],
+   "list": "Buy 300 g potatoes and 1 leek",
+   "says": "Your shopping list has been saved. Make sure to buy 300 g potatoes and 1 leek. Enjoy your potato soup!"
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "recipe",
+      "arguments": {
+       "dish": "potato soup"
+      }
+     },
+     "program answers": "800 g potatoes, 3 carrots, 1 leek, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "pantry",
+      "arguments": {}
+     },
+     "program answers": "500 g potatoes, 3 carrots, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "compare",
+      "arguments": {
+       "dish": "potato soup"
+      }
+     },
+     "program answers": "Missing: 300 g potatoes, 1 leek"
+    },
+    {
+     "model writes": {
+      "name": "shopping_list",
+      "arguments": {
+       "text": "300 g potatoes, 1 leek"
+      }
+     },
+     "program answers": "Saved."
+    }
+   ],
+   "list": "300 g potatoes, 1 leek",
+   "says": "Your shopping list has been saved. Make sure to buy 300 g potatoes and 1 leek. Enjoy your potato soup! 🍲"
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "recipe",
+      "arguments": {
+       "dish": "potato soup"
+      }
+     },
+     "program answers": "800 g potatoes, 3 carrots, 1 leek, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "pantry",
+      "arguments": {}
+     },
+     "program answers": "500 g potatoes, 3 carrots, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "compare",
+      "arguments": {
+       "dish": "potato soup"
+      }
+     },
+     "program answers": "Missing: 300 g potatoes, 1 leek"
+    },
+    {
+     "model writes": {
+      "name": "shopping_list",
+      "arguments": {
+       "text": "300 g potatoes, 1 leek"
+      }
+     },
+     "program answers": "Saved."
+    }
+   ],
+   "list": "300 g potatoes, 1 leek",
+   "says": "Your shopping list has been saved. Make sure to buy 300 g potatoes and 1 leek. Enjoy your potato soup! 🍲"
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "recipe",
+      "arguments": {
+       "dish": "potato soup"
+      }
+     },
+     "program answers": "800 g potatoes, 3 carrots, 1 leek, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "pantry",
+      "arguments": {}
+     },
+     "program answers": "500 g potatoes, 3 carrots, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "compare",
+      "arguments": {
+       "dish": "potato soup"
+      }
+     },
+     "program answers": "Missing: 300 g potatoes, 1 leek"
+    },
+    {
+     "model writes": {
+      "name": "shopping_list",
+      "arguments": {
+       "text": "300 g potatoes, 1 leek"
+      }
+     },
+     "program answers": "Saved."
+    }
+   ],
+   "list": "300 g potatoes, 1 leek",
+   "says": "Your shopping list has been saved. Make sure to buy 300 g potatoes and 1 leek. Enjoy your potato soup! 🍲"
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "recipe",
+      "arguments": {
+       "dish": "potato soup"
+      }
+     },
+     "program answers": "800 g potatoes, 3 carrots, 1 leek, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "pantry",
+      "arguments": {}
+     },
+     "program answers": "500 g potatoes, 3 carrots, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "compare",
+      "arguments": {
+       "dish": "potato soup"
+      }
+     },
+     "program answers": "Missing: 300 g potatoes, 1 leek"
+    },
+    {
+     "model writes": {
+      "name": "shopping_list",
+      "arguments": {
+       "text": "300 g potatoes, 1 leek"
+      }
+     },
+     "program answers": "Saved."
+    }
+   ],
+   "list": "300 g potatoes, 1 leek",
+   "says": "Your shopping list has been saved. Make sure to buy 300 g potatoes and 1 leek. Enjoy your potato soup! 🍲"
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "recipe",
+      "arguments": {
+       "dish": "potato soup"
+      }
+     },
+     "program answers": "800 g potatoes, 3 carrots, 1 leek, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "pantry",
+      "arguments": {}
+     },
+     "program answers": "500 g potatoes, 3 carrots, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "compare",
+      "arguments": {
+       "dish": "potato soup"
+      }
+     },
+     "program answers": "Missing: 300 g potatoes, 1 leek"
+    },
+    {
+     "model writes": {
+      "name": "shopping_list",
+      "arguments": {
+       "text": "Buy 300 g potatoes and 1 leek"
+      }
+     },
+     "program answers": "Saved."
+    }
+   ],
+   "list": "Buy 300 g potatoes and 1 leek",
+   "says": "Your shopping list has been saved. Make sure to buy 300 g potatoes and 1 leek. Enjoy your potato soup!"
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "recipe",
+      "arguments": {
+       "dish": "potato soup"
+      }
+     },
+     "program answers": "800 g potatoes, 3 carrots, 1 leek, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "pantry",
+      "arguments": {}
+     },
+     "program answers": "500 g potatoes, 3 carrots, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "compare",
+      "arguments": {
+       "dish": "potato soup"
+      }
+     },
+     "program answers": "Missing: 300 g potatoes, 1 leek"
+    },
+    {
+     "model writes": {
+      "name": "shopping_list",
+      "arguments": {
+       "text": "300 g potatoes, 1 leek"
+      }
+     },
+     "program answers": "Saved."
+    }
+   ],
+   "list": "300 g potatoes, 1 leek",
+   "says": "Your shopping list has been saved. Make sure to buy 300 g potatoes and 1 leek. Enjoy your potato soup! 🍲"
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "recipe",
+      "arguments": {
+       "dish": "potato soup"
+      }
+     },
+     "program answers": "800 g potatoes, 3 carrots, 1 leek, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "pantry",
+      "arguments": {}
+     },
+     "program answers": "500 g potatoes, 3 carrots, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "compare",
+      "arguments": {
+       "dish": "potato soup"
+      }
+     },
+     "program answers": "Missing: 300 g potatoes, 1 leek"
+    },
+    {
+     "model writes": {
+      "name": "shopping_list",
+      "arguments": {
+       "text": "300 g potatoes, 1 leek"
+      }
+     },
+     "program answers": "Saved."
+    }
+   ],
+   "list": "300 g potatoes, 1 leek",
+   "says": "Your shopping list has been saved. Make sure to buy 300 g potatoes and 1 leek. Enjoy your potato soup! 🍲"
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "recipe",
+      "arguments": {
+       "dish": "potato soup"
+      }
+     },
+     "program answers": "800 g potatoes, 3 carrots, 1 leek, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "pantry",
+      "arguments": {}
+     },
+     "program answers": "500 g potatoes, 3 carrots, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "compare",
+      "arguments": {
+       "dish": "potato soup"
+      }
+     },
+     "program answers": "Missing: 300 g potatoes, 1 leek"
+    },
+    {
+     "model writes": {
+      "name": "shopping_list",
+      "arguments": {
+       "text": "Buy 300 g potatoes and 1 leek."
+      }
+     },
+     "program answers": "Saved."
+    }
+   ],
+   "list": "Buy 300 g potatoes and 1 leek.",
+   "says": "Your shopping list has been saved. Make sure to buy 300 g potatoes and 1 leek. Enjoy your potato soup! 🍲"
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "recipe",
+      "arguments": {
+       "dish": "potato soup"
+      }
+     },
+     "program answers": "800 g potatoes, 3 carrots, 1 leek, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "pantry",
+      "arguments": {}
+     },
+     "program answers": "500 g potatoes, 3 carrots, 1 litre stock"
+    },
+    {
+     "model writes": {
+      "name": "compare",
+      "arguments": {
+       "dish": "potato soup"
+      }
+     },
+     "program answers": "Missing: 300 g potatoes, 1 leek"
+    },
+    {
+     "model writes": {
+      "name": "shopping_list",
+      "arguments": {
+       "text": "300 g potatoes, 1 leek"
+      }
+     },
+     "program answers": "Saved."
+    }
+   ],
+   "list": "300 g potatoes, 1 leek",
+   "says": "Your shopping list has been saved. Make sure to buy 300 g potatoes and 1 leek. Enjoy your potato soup! 🍲"
+  }
+ ]
+}

@@ -1,0 +1,818 @@
+{
+ "model": "Qwen/Qwen3-1.7B",
+ "task": "Ich koche heute Kartoffelsuppe für vier Personen. Sieh im Rezept nach, was ich brauche, und im Vorrat, was ich habe. Schreib dann auf den Einkaufszettel, was noch fehlt.",
+ "tools": [
+  "rezept",
+  "vorrat",
+  "vergleich",
+  "einkaufszettel"
+ ],
+ "lists": {
+  "right": 20
+ },
+ "ways": {
+  "rezept > vorrat > vergleich > einkaufszettel": 20
+ },
+ "runs": [
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "rezept",
+      "arguments": {
+       "gericht": "Kartoffelsuppe"
+      }
+     },
+     "program answers": "800 g Kartoffeln, 3 Möhren, 1 Stange Lauch, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "vorrat",
+      "arguments": {}
+     },
+     "program answers": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "vergleich",
+      "arguments": {
+       "gericht": "Kartoffelsuppe"
+      }
+     },
+     "program answers": "Es fehlen: 300 g Kartoffeln, 1 Stange Lauch"
+    },
+    {
+     "model writes": {
+      "name": "einkaufszettel",
+      "arguments": {
+       "text": "300 g Kartoffeln, 1 Stange Lauch"
+      }
+     },
+     "program answers": "Gespeichert."
+    }
+   ],
+   "list": "300 g Kartoffeln, 1 Stange Lauch",
+   "says": "Der Einkaufszettel ist gespeichert. Sie müssen 300 g Kartoffeln und 1 Stange Lauch kaufen."
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "rezept",
+      "arguments": {
+       "gericht": "Kartoffelsuppe"
+      }
+     },
+     "program answers": "800 g Kartoffeln, 3 Möhren, 1 Stange Lauch, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "vorrat",
+      "arguments": {}
+     },
+     "program answers": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "vergleich",
+      "arguments": {
+       "gericht": "Kartoffelsuppe"
+      }
+     },
+     "program answers": "Es fehlen: 300 g Kartoffeln, 1 Stange Lauch"
+    },
+    {
+     "model writes": {
+      "name": "einkaufszettel",
+      "arguments": {
+       "text": "300 g Kartoffeln, 1 Stange Lauch"
+      }
+     },
+     "program answers": "Gespeichert."
+    }
+   ],
+   "list": "300 g Kartoffeln, 1 Stange Lauch",
+   "says": "Der Einkaufszettel ist gespeichert. Sie müssen 300 g Kartoffeln und 1 Stange Lauch kaufen."
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "rezept",
+      "arguments": {
+       "gericht": "Kartoffelsuppe"
+      }
+     },
+     "program answers": "800 g Kartoffeln, 3 Möhren, 1 Stange Lauch, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "vorrat",
+      "arguments": {}
+     },
+     "program answers": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "vergleich",
+      "arguments": {
+       "gericht": "Kartoffelsuppe"
+      }
+     },
+     "program answers": "Es fehlen: 300 g Kartoffeln, 1 Stange Lauch"
+    },
+    {
+     "model writes": {
+      "name": "einkaufszettel",
+      "arguments": {
+       "text": "300 g Kartoffeln, 1 Stange Lauch"
+      }
+     },
+     "program answers": "Gespeichert."
+    }
+   ],
+   "list": "300 g Kartoffeln, 1 Stange Lauch",
+   "says": "Der Einkaufszettel ist gespeichert. Sie müssen 300 g Kartoffeln und 1 Stange Lauch kaufen."
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "rezept",
+      "arguments": {
+       "gericht": "Kartoffelsuppe"
+      }
+     },
+     "program answers": "800 g Kartoffeln, 3 Möhren, 1 Stange Lauch, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "vorrat",
+      "arguments": {}
+     },
+     "program answers": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "vergleich",
+      "arguments": {
+       "gericht": "Kartoffelsuppe"
+      }
+     },
+     "program answers": "Es fehlen: 300 g Kartoffeln, 1 Stange Lauch"
+    },
+    {
+     "model writes": {
+      "name": "einkaufszettel",
+      "arguments": {
+       "text": "300 g Kartoffeln, 1 Stange Lauch"
+      }
+     },
+     "program answers": "Gespeichert."
+    }
+   ],
+   "list": "300 g Kartoffeln, 1 Stange Lauch",
+   "says": "Der Einkaufszettel ist gespeichert. Sie müssen 300 g Kartoffeln und 1 Stange Lauch kaufen."
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "rezept",
+      "arguments": {
+       "gericht": "Kartoffelsuppe"
+      }
+     },
+     "program answers": "800 g Kartoffeln, 3 Möhren, 1 Stange Lauch, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "vorrat",
+      "arguments": {}
+     },
+     "program answers": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "vergleich",
+      "arguments": {
+       "gericht": "Kartoffelsuppe"
+      }
+     },
+     "program answers": "Es fehlen: 300 g Kartoffeln, 1 Stange Lauch"
+    },
+    {
+     "model writes": {
+      "name": "einkaufszettel",
+      "arguments": {
+       "text": "300 g Kartoffeln, 1 Stange Lauch"
+      }
+     },
+     "program answers": "Gespeichert."
+    }
+   ],
+   "list": "300 g Kartoffeln, 1 Stange Lauch",
+   "says": "Der Einkaufszettel ist gespeichert. Sie müssen 300 g Kartoffeln und 1 Stange Lauch kaufen."
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "rezept",
+      "arguments": {
+       "gericht": "Kartoffelsuppe"
+      }
+     },
+     "program answers": "800 g Kartoffeln, 3 Möhren, 1 Stange Lauch, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "vorrat",
+      "arguments": {}
+     },
+     "program answers": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "vergleich",
+      "arguments": {
+       "gericht": "Kartoffelsuppe"
+      }
+     },
+     "program answers": "Es fehlen: 300 g Kartoffeln, 1 Stange Lauch"
+    },
+    {
+     "model writes": {
+      "name": "einkaufszettel",
+      "arguments": {
+       "text": "300 g Kartoffeln, 1 Stange Lauch"
+      }
+     },
+     "program answers": "Gespeichert."
+    }
+   ],
+   "list": "300 g Kartoffeln, 1 Stange Lauch",
+   "says": "Der Einkaufszettel ist gespeichert. Sie müssen 300 g Kartoffeln und 1 Stange Lauch kaufen."
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "rezept",
+      "arguments": {
+       "gericht": "Kartoffelsuppe"
+      }
+     },
+     "program answers": "800 g Kartoffeln, 3 Möhren, 1 Stange Lauch, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "vorrat",
+      "arguments": {}
+     },
+     "program answers": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "vergleich",
+      "arguments": {
+       "gericht": "Kartoffelsuppe"
+      }
+     },
+     "program answers": "Es fehlen: 300 g Kartoffeln, 1 Stange Lauch"
+    },
+    {
+     "model writes": {
+      "name": "einkaufszettel",
+      "arguments": {
+       "text": "300 g Kartoffeln, 1 Stange Lauch"
+      }
+     },
+     "program answers": "Gespeichert."
+    }
+   ],
+   "list": "300 g Kartoffeln, 1 Stange Lauch",
+   "says": "Der Einkaufszettel ist gespeichert. Sie müssen 300 g Kartoffeln und 1 Stange Lauch kaufen."
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "rezept",
+      "arguments": {
+       "gericht": "Kartoffelsuppe"
+      }
+     },
+     "program answers": "800 g Kartoffeln, 3 Möhren, 1 Stange Lauch, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "vorrat",
+      "arguments": {}
+     },
+     "program answers": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "vergleich",
+      "arguments": {
+       "gericht": "Kartoffelsuppe"
+      }
+     },
+     "program answers": "Es fehlen: 300 g Kartoffeln, 1 Stange Lauch"
+    },
+    {
+     "model writes": {
+      "name": "einkaufszettel",
+      "arguments": {
+       "text": "300 g Kartoffeln, 1 Stange Lauch"
+      }
+     },
+     "program answers": "Gespeichert."
+    }
+   ],
+   "list": "300 g Kartoffeln, 1 Stange Lauch",
+   "says": "Der Einkaufszettel ist gespeichert. Sie müssen 300 g Kartoffeln und 1 Stange Lauch kaufen."
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "rezept",
+      "arguments": {
+       "gericht": "Kartoffelsuppe"
+      }
+     },
+     "program answers": "800 g Kartoffeln, 3 Möhren, 1 Stange Lauch, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "vorrat",
+      "arguments": {}
+     },
+     "program answers": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "vergleich",
+      "arguments": {
+       "gericht": "Kartoffelsuppe"
+      }
+     },
+     "program answers": "Es fehlen: 300 g Kartoffeln, 1 Stange Lauch"
+    },
+    {
+     "model writes": {
+      "name": "einkaufszettel",
+      "arguments": {
+       "text": "300 g Kartoffeln, 1 Stange Lauch"
+      }
+     },
+     "program answers": "Gespeichert."
+    }
+   ],
+   "list": "300 g Kartoffeln, 1 Stange Lauch",
+   "says": "Der Einkaufszettel ist gespeichert. Sie müssen 300 g Kartoffeln und 1 Stange Lauch kaufen."
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "rezept",
+      "arguments": {
+       "gericht": "Kartoffelsuppe"
+      }
+     },
+     "program answers": "800 g Kartoffeln, 3 Möhren, 1 Stange Lauch, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "vorrat",
+      "arguments": {}
+     },
+     "program answers": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "vergleich",
+      "arguments": {
+       "gericht": "Kartoffelsuppe"
+      }
+     },
+     "program answers": "Es fehlen: 300 g Kartoffeln, 1 Stange Lauch"
+    },
+    {
+     "model writes": {
+      "name": "einkaufszettel",
+      "arguments": {
+       "text": "300 g Kartoffeln, 1 Stange Lauch"
+      }
+     },
+     "program answers": "Gespeichert."
+    }
+   ],
+   "list": "300 g Kartoffeln, 1 Stange Lauch",
+   "says": "Der Einkaufszettel ist gespeichert. Sie müssen 300 g Kartoffeln und 1 Stange Lauch kaufen."
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "rezept",
+      "arguments": {
+       "gericht": "Kartoffelsuppe"
+      }
+     },
+     "program answers": "800 g Kartoffeln, 3 Möhren, 1 Stange Lauch, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "vorrat",
+      "arguments": {}
+     },
+     "program answers": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "vergleich",
+      "arguments": {
+       "gericht": "Kartoffelsuppe"
+      }
+     },
+     "program answers": "Es fehlen: 300 g Kartoffeln, 1 Stange Lauch"
+    },
+    {
+     "model writes": {
+      "name": "einkaufszettel",
+      "arguments": {
+       "text": "300 g Kartoffeln, 1 Stange Lauch"
+      }
+     },
+     "program answers": "Gespeichert."
+    }
+   ],
+   "list": "300 g Kartoffeln, 1 Stange Lauch",
+   "says": "Der Einkaufszettel ist gespeichert. Sie müssen 300 g Kartoffeln und 1 Stange Lauch kaufen."
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "rezept",
+      "arguments": {
+       "gericht": "Kartoffelsuppe"
+      }
+     },
+     "program answers": "800 g Kartoffeln, 3 Möhren, 1 Stange Lauch, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "vorrat",
+      "arguments": {}
+     },
+     "program answers": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "vergleich",
+      "arguments": {
+       "gericht": "Kartoffelsuppe"
+      }
+     },
+     "program answers": "Es fehlen: 300 g Kartoffeln, 1 Stange Lauch"
+    },
+    {
+     "model writes": {
+      "name": "einkaufszettel",
+      "arguments": {
+       "text": "300 g Kartoffeln, 1 Stange Lauch"
+      }
+     },
+     "program answers": "Gespeichert."
+    }
+   ],
+   "list": "300 g Kartoffeln, 1 Stange Lauch",
+   "says": "Der Einkaufszettel ist gespeichert. Sie müssen 300 g Kartoffeln und 1 Stange Lauch kaufen."
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "rezept",
+      "arguments": {
+       "gericht": "Kartoffelsuppe"
+      }
+     },
+     "program answers": "800 g Kartoffeln, 3 Möhren, 1 Stange Lauch, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "vorrat",
+      "arguments": {}
+     },
+     "program answers": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "vergleich",
+      "arguments": {
+       "gericht": "Kartoffelsuppe"
+      }
+     },
+     "program answers": "Es fehlen: 300 g Kartoffeln, 1 Stange Lauch"
+    },
+    {
+     "model writes": {
+      "name": "einkaufszettel",
+      "arguments": {
+       "text": "300 g Kartoffeln, 1 Stange Lauch"
+      }
+     },
+     "program answers": "Gespeichert."
+    }
+   ],
+   "list": "300 g Kartoffeln, 1 Stange Lauch",
+   "says": "Der Einkaufszettel ist gespeichert. Sie müssen 300 g Kartoffeln und 1 Stange Lauch kaufen."
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "rezept",
+      "arguments": {
+       "gericht": "Kartoffelsuppe"
+      }
+     },
+     "program answers": "800 g Kartoffeln, 3 Möhren, 1 Stange Lauch, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "vorrat",
+      "arguments": {}
+     },
+     "program answers": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "vergleich",
+      "arguments": {
+       "gericht": "Kartoffelsuppe"
+      }
+     },
+     "program answers": "Es fehlen: 300 g Kartoffeln, 1 Stange Lauch"
+    },
+    {
+     "model writes": {
+      "name": "einkaufszettel",
+      "arguments": {
+       "text": "300 g Kartoffeln, 1 Stange Lauch"
+      }
+     },
+     "program answers": "Gespeichert."
+    }
+   ],
+   "list": "300 g Kartoffeln, 1 Stange Lauch",
+   "says": "Der Einkaufszettel ist gespeichert. Sie müssen 300 g Kartoffeln und 1 Stange Lauch kaufen."
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "rezept",
+      "arguments": {
+       "gericht": "Kartoffelsuppe"
+      }
+     },
+     "program answers": "800 g Kartoffeln, 3 Möhren, 1 Stange Lauch, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "vorrat",
+      "arguments": {}
+     },
+     "program answers": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "vergleich",
+      "arguments": {
+       "gericht": "Kartoffelsuppe"
+      }
+     },
+     "program answers": "Es fehlen: 300 g Kartoffeln, 1 Stange Lauch"
+    },
+    {
+     "model writes": {
+      "name": "einkaufszettel",
+      "arguments": {
+       "text": "300 g Kartoffeln, 1 Stange Lauch"
+      }
+     },
+     "program answers": "Gespeichert."
+    }
+   ],
+   "list": "300 g Kartoffeln, 1 Stange Lauch",
+   "says": "Der Einkaufszettel ist gespeichert. Sie müssen 300 g Kartoffeln und 1 Stange Lauch kaufen."
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "rezept",
+      "arguments": {
+       "gericht": "Kartoffelsuppe"
+      }
+     },
+     "program answers": "800 g Kartoffeln, 3 Möhren, 1 Stange Lauch, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "vorrat",
+      "arguments": {}
+     },
+     "program answers": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "vergleich",
+      "arguments": {
+       "gericht": "Kartoffelsuppe"
+      }
+     },
+     "program answers": "Es fehlen: 300 g Kartoffeln, 1 Stange Lauch"
+    },
+    {
+     "model writes": {
+      "name": "einkaufszettel",
+      "arguments": {
+       "text": "300 g Kartoffeln, 1 Stange Lauch"
+      }
+     },
+     "program answers": "Gespeichert."
+    }
+   ],
+   "list": "300 g Kartoffeln, 1 Stange Lauch",
+   "says": "Der Einkaufszettel ist gespeichert. Sie müssen 300 g Kartoffeln und 1 Stange Lauch kaufen."
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "rezept",
+      "arguments": {
+       "gericht": "Kartoffelsuppe"
+      }
+     },
+     "program answers": "800 g Kartoffeln, 3 Möhren, 1 Stange Lauch, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "vorrat",
+      "arguments": {}
+     },
+     "program answers": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "vergleich",
+      "arguments": {
+       "gericht": "Kartoffelsuppe"
+      }
+     },
+     "program answers": "Es fehlen: 300 g Kartoffeln, 1 Stange Lauch"
+    },
+    {
+     "model writes": {
+      "name": "einkaufszettel",
+      "arguments": {
+       "text": "300 g Kartoffeln, 1 Stange Lauch"
+      }
+     },
+     "program answers": "Gespeichert."
+    }
+   ],
+   "list": "300 g Kartoffeln, 1 Stange Lauch",
+   "says": "Der Einkaufszettel ist gespeichert. Sie müssen 300 g Kartoffeln und 1 Stange Lauch kaufen."
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "rezept",
+      "arguments": {
+       "gericht": "Kartoffelsuppe"
+      }
+     },
+     "program answers": "800 g Kartoffeln, 3 Möhren, 1 Stange Lauch, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "vorrat",
+      "arguments": {}
+     },
+     "program answers": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "vergleich",
+      "arguments": {
+       "gericht": "Kartoffelsuppe"
+      }
+     },
+     "program answers": "Es fehlen: 300 g Kartoffeln, 1 Stange Lauch"
+    },
+    {
+     "model writes": {
+      "name": "einkaufszettel",
+      "arguments": {
+       "text": "300 g Kartoffeln, 1 Stange Lauch"
+      }
+     },
+     "program answers": "Gespeichert."
+    }
+   ],
+   "list": "300 g Kartoffeln, 1 Stange Lauch",
+   "says": "Der Einkaufszettel ist gespeichert. Sie müssen 300 g Kartoffeln und 1 Stange Lauch kaufen."
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "rezept",
+      "arguments": {
+       "gericht": "Kartoffelsuppe"
+      }
+     },
+     "program answers": "800 g Kartoffeln, 3 Möhren, 1 Stange Lauch, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "vorrat",
+      "arguments": {}
+     },
+     "program answers": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "vergleich",
+      "arguments": {
+       "gericht": "Kartoffelsuppe"
+      }
+     },
+     "program answers": "Es fehlen: 300 g Kartoffeln, 1 Stange Lauch"
+    },
+    {
+     "model writes": {
+      "name": "einkaufszettel",
+      "arguments": {
+       "text": "300 g Kartoffeln, 1 Stange Lauch"
+      }
+     },
+     "program answers": "Gespeichert."
+    }
+   ],
+   "list": "300 g Kartoffeln, 1 Stange Lauch",
+   "says": "Der Einkaufszettel ist gespeichert. Sie müssen 300 g Kartoffeln und 1 Stange Lauch kaufen."
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "rezept",
+      "arguments": {
+       "gericht": "Kartoffelsuppe"
+      }
+     },
+     "program answers": "800 g Kartoffeln, 3 Möhren, 1 Stange Lauch, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "vorrat",
+      "arguments": {}
+     },
+     "program answers": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "vergleich",
+      "arguments": {
+       "gericht": "Kartoffelsuppe"
+      }
+     },
+     "program answers": "Es fehlen: 300 g Kartoffeln, 1 Stange Lauch"
+    },
+    {
+     "model writes": {
+      "name": "einkaufszettel",
+      "arguments": {
+       "text": "300 g Kartoffeln, 1 Stange Lauch"
+      }
+     },
+     "program answers": "Gespeichert."
+    }
+   ],
+   "list": "300 g Kartoffeln, 1 Stange Lauch",
+   "says": "Der Einkaufszettel ist gespeichert. Sie müssen 300 g Kartoffeln und 1 Stange Lauch kaufen."
+  }
+ ]
+}

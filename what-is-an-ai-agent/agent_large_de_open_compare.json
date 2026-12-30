@@ -1,0 +1,458 @@
+{
+ "model": "Qwen/Qwen3-1.7B",
+ "task": "Ich koche heute Kartoffelsuppe für vier Personen. Schreib auf den Einkaufszettel, was mir dafür noch fehlt.",
+ "tools": [
+  "rezept",
+  "vorrat",
+  "vergleich",
+  "einkaufszettel"
+ ],
+ "lists": {
+  "other": 20
+ },
+ "ways": {
+  "vorrat > einkaufszettel": 20
+ },
+ "runs": [
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "vorrat",
+      "arguments": {}
+     },
+     "program answers": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "einkaufszettel",
+      "arguments": {
+       "text": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+      }
+     },
+     "program answers": "Gespeichert."
+    }
+   ],
+   "list": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe",
+   "says": "Die Zutaten für die Kartoffelsuppe sind bereits in deinem Einkaufszettel aufgelistet. Viel Spaß beim Kochen! 😊"
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "vorrat",
+      "arguments": {}
+     },
+     "program answers": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "einkaufszettel",
+      "arguments": {
+       "text": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+      }
+     },
+     "program answers": "Gespeichert."
+    }
+   ],
+   "list": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe",
+   "says": "Die Zutaten für die Kartoffelsuppe sind bereits in deinem Einkaufszettel aufgelistet. Viel Spaß beim Kochen! 😊"
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "vorrat",
+      "arguments": {}
+     },
+     "program answers": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "einkaufszettel",
+      "arguments": {
+       "text": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+      }
+     },
+     "program answers": "Gespeichert."
+    }
+   ],
+   "list": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe",
+   "says": "Die Zutaten für die Kartoffelsuppe sind bereits in deinem Einkaufszettel aufgelistet. Viel Spaß beim Kochen! 😊"
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "vorrat",
+      "arguments": {}
+     },
+     "program answers": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "einkaufszettel",
+      "arguments": {
+       "text": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+      }
+     },
+     "program answers": "Gespeichert."
+    }
+   ],
+   "list": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe",
+   "says": "Die Zutaten für die Kartoffelsuppe sind bereits in deinem Einkaufszettel aufgelistet. Viel Spaß beim Kochen! 😊"
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "vorrat",
+      "arguments": {}
+     },
+     "program answers": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "einkaufszettel",
+      "arguments": {
+       "text": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+      }
+     },
+     "program answers": "Gespeichert."
+    }
+   ],
+   "list": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe",
+   "says": "Die Zutaten für die Kartoffelsuppe sind bereits in deinem Einkaufszettel aufgelistet. Viel Spaß beim Kochen! 😊"
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "vorrat",
+      "arguments": {}
+     },
+     "program answers": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "einkaufszettel",
+      "arguments": {
+       "text": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+      }
+     },
+     "program answers": "Gespeichert."
+    }
+   ],
+   "list": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe",
+   "says": "Die Zutaten für die Kartoffelsuppe sind bereits in deinem Einkaufszettel aufgelistet. Viel Spaß beim Kochen! 😊"
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "vorrat",
+      "arguments": {}
+     },
+     "program answers": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "einkaufszettel",
+      "arguments": {
+       "text": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+      }
+     },
+     "program answers": "Gespeichert."
+    }
+   ],
+   "list": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe",
+   "says": "Die Zutaten für die Kartoffelsuppe sind bereits in deinem Einkaufszettel aufgelistet. Viel Spaß beim Kochen! 😊"
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "vorrat",
+      "arguments": {}
+     },
+     "program answers": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "einkaufszettel",
+      "arguments": {
+       "text": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+      }
+     },
+     "program answers": "Gespeichert."
+    }
+   ],
+   "list": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe",
+   "says": "Die Zutaten für die Kartoffelsuppe sind bereits in deinem Einkaufszettel aufgelistet. Viel Spaß beim Kochen! 😊"
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "vorrat",
+      "arguments": {}
+     },
+     "program answers": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "einkaufszettel",
+      "arguments": {
+       "text": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+      }
+     },
+     "program answers": "Gespeichert."
+    }
+   ],
+   "list": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe",
+   "says": "Die Zutaten für die Kartoffelsuppe sind bereits in deinem Einkaufszettel aufgelistet. Viel Spaß beim Kochen! 😊"
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "vorrat",
+      "arguments": {}
+     },
+     "program answers": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "einkaufszettel",
+      "arguments": {
+       "text": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+      }
+     },
+     "program answers": "Gespeichert."
+    }
+   ],
+   "list": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe",
+   "says": "Die Zutaten für die Kartoffelsuppe sind bereits in deinem Einkaufszettel aufgelistet. Viel Spaß beim Kochen! 😊"
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "vorrat",
+      "arguments": {}
+     },
+     "program answers": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "einkaufszettel",
+      "arguments": {
+       "text": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+      }
+     },
+     "program answers": "Gespeichert."
+    }
+   ],
+   "list": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe",
+   "says": "Die Zutaten für die Kartoffelsuppe sind bereits in deinem Einkaufszettel aufgelistet. Viel Spaß beim Kochen! 😊"
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "vorrat",
+      "arguments": {}
+     },
+     "program answers": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "einkaufszettel",
+      "arguments": {
+       "text": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+      }
+     },
+     "program answers": "Gespeichert."
+    }
+   ],
+   "list": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe",
+   "says": "Die Zutaten für die Kartoffelsuppe sind bereits in deinem Einkaufszettel aufgelistet. Viel Spaß beim Kochen! 😊"
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "vorrat",
+      "arguments": {}
+     },
+     "program answers": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "einkaufszettel",
+      "arguments": {
+       "text": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+      }
+     },
+     "program answers": "Gespeichert."
+    }
+   ],
+   "list": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe",
+   "says": "Die Zutaten für die Kartoffelsuppe sind bereits in deinem Einkaufszettel aufgelistet. Viel Spaß beim Kochen! 😊"
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "vorrat",
+      "arguments": {}
+     },
+     "program answers": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "einkaufszettel",
+      "arguments": {
+       "text": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+      }
+     },
+     "program answers": "Gespeichert."
+    }
+   ],
+   "list": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe",
+   "says": "Die Zutaten für die Kartoffelsuppe sind bereits in deinem Einkaufszettel aufgelistet. Viel Spaß beim Kochen! 😊"
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "vorrat",
+      "arguments": {}
+     },
+     "program answers": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "einkaufszettel",
+      "arguments": {
+       "text": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+      }
+     },
+     "program answers": "Gespeichert."
+    }
+   ],
+   "list": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe",
+   "says": "Die Zutaten für die Kartoffelsuppe sind bereits in deinem Einkaufszettel aufgelistet. Viel Spaß beim Kochen! 😊"
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "vorrat",
+      "arguments": {}
+     },
+     "program answers": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "einkaufszettel",
+      "arguments": {
+       "text": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+      }
+     },
+     "program answers": "Gespeichert."
+    }
+   ],
+   "list": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe",
+   "says": "Die Zutaten für die Kartoffelsuppe sind bereits in deinem Einkaufszettel aufgelistet. Viel Spaß beim Kochen! 😊"
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "vorrat",
+      "arguments": {}
+     },
+     "program answers": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "einkaufszettel",
+      "arguments": {
+       "text": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+      }
+     },
+     "program answers": "Gespeichert."
+    }
+   ],
+   "list": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe",
+   "says": "Die Zutaten für die Kartoffelsuppe sind bereits in deinem Einkaufszettel aufgelistet. Viel Spaß beim Kochen! 😊"
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "vorrat",
+      "arguments": {}
+     },
+     "program answers": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "einkaufszettel",
+      "arguments": {
+       "text": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+      }
+     },
+     "program answers": "Gespeichert."
+    }
+   ],
+   "list": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe",
+   "says": "Die Zutaten für die Kartoffelsuppe sind bereits in deinem Einkaufszettel aufgelistet. Viel Spaß beim Kochen! 😊"
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "vorrat",
+      "arguments": {}
+     },
+     "program answers": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "einkaufszettel",
+      "arguments": {
+       "text": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+      }
+     },
+     "program answers": "Gespeichert."
+    }
+   ],
+   "list": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe",
+   "says": "Die Zutaten für die Kartoffelsuppe sind bereits in deinem Einkaufszettel aufgelistet. Viel Spaß beim Kochen! 😊"
+  },
+  {
+   "steps": [
+    {
+     "model writes": {
+      "name": "vorrat",
+      "arguments": {}
+     },
+     "program answers": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+    },
+    {
+     "model writes": {
+      "name": "einkaufszettel",
+      "arguments": {
+       "text": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe"
+      }
+     },
+     "program answers": "Gespeichert."
+    }
+   ],
+   "list": "500 g Kartoffeln, 3 Möhren, 1 Liter Brühe",
+   "says": "Die Zutaten für die Kartoffelsuppe sind bereits in deinem Einkaufszettel aufgelistet. Viel Spaß beim Kochen! 😊"
+  }
+ ]
+}
