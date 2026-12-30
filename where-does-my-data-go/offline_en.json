@@ -1,0 +1,11 @@
+{
+ "model": "Qwen/Qwen3-1.7B",
+ "network": false,
+ "ask": "Write a short, friendly email to my boss, Mr Brandt: I have had a fever since yesterday and I am not coming to work today.",
+ "seconds": 83,
+ "answers": [
+  "Subject: Illness and Absence\n\nHi Mr. Brandt,\n\nI hope you're doing well. I've had a fever since yesterday and am not coming to work today. I'll make sure to take care of my health and get back on track soon.\n\nPlease let me know if there's anything I need to do before I leave. I'm looking forward to getting back to work soon.\n\nBest regards,  \n[Your Name]",
+  "Subject: Illness and Absence\n\nHi Mr. Brandt,\n\nI hope you're doing well. I've had a fever since yesterday and am not able to come to work today. I'll make sure to take care of my health and get back on track as soon as possible.\n\nThanks for your understanding.\n\nBest regards,  \n[Your Name]",
+  "Subject: Illness and Absence\n\nHi Mr. Brandt,\n\nI hope you're doing well. I've had a fever since yesterday and am not coming to work today. I'll make sure to stay healthy and back in the office as soon as I feel well again.\n\nThanks for your understanding.\n\nBest regards,  \n[Your Name]"
+ ]
+}

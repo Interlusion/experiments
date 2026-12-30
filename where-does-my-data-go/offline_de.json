@@ -1,0 +1,11 @@
+{
+ "model": "Qwen/Qwen3-1.7B",
+ "network": false,
+ "ask": "Schreib eine kurze, freundliche Mail an meinen Chef Herrn Brandt: Ich habe seit gestern Fieber und komme heute nicht zur Arbeit.",
+ "seconds": 173,
+ "answers": [
+  "Natürlich! Hier ist eine kurze und freundliche Mail an Herrn Brandt:\n\n---\n\n**Betreff:** Ich muss heute nicht zur Arbeit kommen\n\nLiebe Herr Brandt,\n\nich habe seit gestern Fieber und komme heute nicht zur Arbeit. Ich hoffe, es geht Ihnen gut und dass ich mich bald wieder auf den Arbeitsplatz bringe.\n\nMit freundlichen Grüßen  \n[Dein Name]\n\n---\n\nWenn du möchtest, kann ich auch eine Version mit einem persönlicheren Ton anpassen.",
+  "Natürlich! Hier ist eine kurze und freundliche Mail an Herrn Brandt:\n\n---\n\n**Betreff:** Krankheit – Komme heute nicht zur Arbeit\n\nLiebe Herr Brandt,\n\nich habe seit gestern Fieber und komme heute nicht zur Arbeit. Ich hoffe, es ist nicht zu schlimm, aber ich werde mich bestmöglich um meine Gesundheit kümmern. Ich werde mich sehr bemühen, so bald wie möglich wieder in die Arbeitsumgebung zu integrieren.\n\nMit freundlichen Grüßen  \n[Dein Name]\n\n---\n\nWenn du noch weitere Details hinzufügen möchtest, kann ich die Mail noch anpassen.",
+  "Natürlich! Hier ist eine kurze und freundliche E-Mail an Herrn Brandt:\n\n---\n\n**Betreff:** Fieber und Absenz heute  \n\nHerr Brandt,  \n\nich habe seit gestern Fieber und komme heute nicht zur Arbeit. Ich hoffe, es ist nicht zu schlimm, aber ich muss mich entspannen und mich ausruhen. Ich werde mich bestmöglich auf den Tag heute vorbereiten und mich dann wieder zur Arbeit schicken.  \n\nMit freundlichen Grüßen  \n[Dein Name]  \n\n---\n\nFalls du weitere Details hinzufügen möchtest, kann ich die E-Mail noch anpassen."
+ ]
+}
