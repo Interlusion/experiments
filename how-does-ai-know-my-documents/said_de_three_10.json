@@ -1,0 +1,23 @@
+{
+ "model": "Qwen/Qwen3-1.7B",
+ "how": "three",
+ "example": "Aus der Hausordnung:\n§ 6 Balkone: Grillen mit Holzkohle ist auf Balkonen verboten. Ein Elektrogrill ist erlaubt.\n§ 4 Fahrräder: Fahrräder gehören in den Keller. Im Hausflur dürfen sie nicht stehen, denn er ist Fluchtweg.\n§ 5 Tiere: Hunde und Katzen dürfen nur mit schriftlicher Zustimmung der Vermieterin gehalten werden. Kleintiere sind erlaubt.\n\nFrage: Was ist in diesem Haus alles verboten?\nBeantworte die Frage in einem Satz und nur nach der Hausordnung.",
+ "answers": [
+  {
+   "number": 42,
+   "question": "Was ist in diesem Haus alles verboten?",
+   "says": [
+    "In diesem Haus ist Grillen mit Holzkohle auf Balkonen verboten, Fahrräder in den Keller und im Hausflur sind nicht erlaubt, sowie Hunde und Katzen müssen mit schriftlicher Zustimmung der Vermieterin gehalten werden.",
+    "In diesem Haus ist Grillen mit Holzkohle auf Balkonen verboten, Fahrräder in den Keller und im Hausflur nicht gestattet, sowie Hunde und Katzen ohne schriftliche Zustimmung der Vermieterin gehalten.",
+    "In diesem Haus ist Grillen mit Holzkohle auf Balkonen verboten, Fahrräder in den Keller und im Hausflur sind nicht erlaubt, sowie Hunde und Katzen müssen mit schriftlicher Zustimmung der Vermieterin gehalten werden.",
+    "In diesem Haus ist Grillen mit Holzkohle auf Balkonen verboten, Fahrräder in den Keller und im Hausflur sind nicht erlaubt, sowie Hunde und Katzen müssen mit schriftlicher Zustimmung der Vermieterin gehalten werden.",
+    "In diesem Haus ist Grillen mit Holzkohle auf Balkonen verboten, Fahrräder in den Keller und im Hausflur sind nicht erlaubt, sowie Hunde und Katzen müssen mit schriftlicher Zustimmung der Vermieterin gehalten werden.",
+    "In diesem Haus ist Grillen mit Holzkohle auf Balkonen verboten, Fahrräder in den Keller und im Hausflur nicht erlaubt, sowie Hunde und Katzen ohne schriftliche Zustimmung der Vermieterin gehalten werden.",
+    "In diesem Haus ist Grillen mit Holzkohle auf Balkonen verboten, Fahrräder in den Keller und im Hausflur nicht erlaubt, sowie Hunde und Katzen ohne schriftliche Zustimmung der Vermieterin gehalten.",
+    "In diesem Haus ist Grillen mit Holzkohle auf Balkonen verboten, Fahrräder in den Keller und im Hausflur sind nicht erlaubt, sowie Hunde und Katzen mit schriftlicher Zustimmung der Vermieterin gehalten werden.",
+    "In diesem Haus ist Grillen mit Holzkohle auf Balkonen verboten, Fahrräder in den Keller und im Hausflur sind nicht erlaubt, sowie Hunde und Katzen müssen mit schriftlicher Zustimmung der Vermieterin gehalten werden.",
+    "In diesem Haus ist Grillen mit Holzkohle auf Balkonen verboten, Fahrräder in den Keller und im Hausflur sind nicht erlaubt, sowie Hunde und Katzen mit schriftlicher Zustimmung der Vermieterin gehalten werden."
+   ]
+  }
+ ]
+}

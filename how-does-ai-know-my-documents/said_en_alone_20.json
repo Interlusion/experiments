@@ -1,0 +1,33 @@
+{
+ "model": "Qwen/Qwen3-1.7B",
+ "how": "alone",
+ "example": "How late can I drill on a Saturday? Answer in one sentence.",
+ "answers": [
+  {
+   "number": 35,
+   "question": "How late can I drill on a Saturday?",
+   "says": [
+    "You can drill on Saturday as long as it is within the legal working hours and you have the necessary permissions.",
+    "You can drill on Saturday as long as it is within the legal and safety regulations for drilling activities.",
+    "You can drill on Saturday as long as it is within the legal and safety regulations for drilling activities.",
+    "You can drill on Saturday as long as it is within the legal and safety limits for drilling activities, which typically depend on local regulations and the type of drilling.",
+    "You can drill on Saturday as long as it is within the legal working hours and you have the necessary permissions.",
+    "You can drill on Saturday as long as it is within the legal and safety limits for drilling activities.",
+    "You can drill on Saturday as long as it is legal and does not violate local regulations.",
+    "You can drill on Saturday as long as it is legal and does not violate local laws or regulations.",
+    "You can drill on Saturday as long as it is within the legal working hours and you have the necessary permissions.",
+    "You can drill on Saturday as long as it is legal and does not violate local regulations or safety laws.",
+    "You can drill on Saturday as long as it is legal and does not violate local regulations.",
+    "You can drill on Saturday as long as it is within the legal and safety regulations for drilling activities.",
+    "You can drill on Saturday as long as it is within the legal and safety regulations for drilling activities.",
+    "You can drill on Saturday as long as it is legal and does not violate local regulations.",
+    "You can drill on Saturday as long as it is within the legal and safety regulations for drilling activities.",
+    "You can drill on Saturday as long as it is within the legal and safety regulations for drilling activities.",
+    "You can drill on Saturday as long as it is legal and does not violate local regulations or laws.",
+    "You can drill on Saturday as long as it is legal and does not violate local regulations.",
+    "You can drill on Saturday as long as it is legal and does not violate local regulations.",
+    "You can drill on Saturday as long as it is within the legal and safety regulations for drilling operations."
+   ]
+  }
+ ]
+}

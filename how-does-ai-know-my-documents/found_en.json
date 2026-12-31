@@ -1,0 +1,1554 @@
+{
+ "model": "Qwen/Qwen3-Embedding-0.6B",
+ "rules": 12,
+ "numbers per place": 1024,
+ "questions": [
+  {
+   "question": "Can I vacuum on Sundays?",
+   "answered by": 1,
+   "near": 0,
+   "added": false,
+   "order": [
+    3,
+    7,
+    1,
+    2,
+    12,
+    5,
+    9,
+    6,
+    8,
+    4,
+    10,
+    11
+   ],
+   "nearness": [
+    0.485,
+    0.455,
+    0.53,
+    0.252,
+    0.337,
+    0.316,
+    0.502,
+    0.305,
+    0.32,
+    0.24,
+    0.166,
+    0.383
+   ],
+   "by words": [
+    1
+   ]
+  },
+  {
+   "question": "What time do I have to turn my music down at night?",
+   "answered by": 1,
+   "near": 0,
+   "added": false,
+   "order": [
+    1,
+    9,
+    12,
+    2,
+    3,
+    7,
+    10,
+    4,
+    6,
+    5,
+    8,
+    11
+   ],
+   "nearness": [
+    0.517,
+    0.429,
+    0.392,
+    0.319,
+    0.273,
+    0.301,
+    0.366,
+    0.253,
+    0.475,
+    0.323,
+    0.232,
+    0.448
+   ],
+   "by words": [
+    3
+   ]
+  },
+  {
+   "question": "My daughter's learning the violin, how long can she practise each day?",
+   "answered by": 0,
+   "near": 1,
+   "added": false,
+   "order": [
+    12,
+    2,
+    1,
+    7,
+    9,
+    5,
+    6,
+    3,
+    4,
+    10,
+    11,
+    8
+   ],
+   "nearness": [
+    0.378,
+    0.428,
+    0.291,
+    0.255,
+    0.302,
+    0.297,
+    0.351,
+    0.169,
+    0.33,
+    0.221,
+    0.216,
+    0.483
+   ],
+   "by words": [
+    7,
+    1
+   ]
+  },
+  {
+   "question": "What can I do if my upstairs neighbours keep partying at night?",
+   "answered by": 0,
+   "near": 1,
+   "added": false,
+   "order": [
+    3,
+    6,
+    1,
+    12,
+    9,
+    4,
+    2,
+    10,
+    5,
+    7,
+    11,
+    8
+   ],
+   "nearness": [
+    0.38,
+    0.345,
+    0.425,
+    0.358,
+    0.305,
+    0.402,
+    0.278,
+    0.254,
+    0.367,
+    0.328,
+    0.255,
+    0.373
+   ],
+   "by words": []
+  },
+  {
+   "question": "Should I warn the neighbours if I'm having a big birthday party?",
+   "answered by": 0,
+   "near": 1,
+   "added": false,
+   "order": [
+    12,
+    6,
+    9,
+    3,
+    4,
+    1,
+    5,
+    10,
+    8,
+    2,
+    7,
+    11
+   ],
+   "nearness": [
+    0.279,
+    0.265,
+    0.287,
+    0.285,
+    0.274,
+    0.323,
+    0.236,
+    0.27,
+    0.296,
+    0.272,
+    0.193,
+    0.329
+   ],
+   "by words": []
+  },
+  {
+   "question": "How do I know when it's my turn to clean the stairs?",
+   "answered by": 3,
+   "near": 0,
+   "added": false,
+   "order": [
+    3,
+    7,
+    1,
+    9,
+    12,
+    2,
+    4,
+    11,
+    8,
+    5,
+    10,
+    6
+   ],
+   "nearness": [
+    0.369,
+    0.315,
+    0.715,
+    0.303,
+    0.249,
+    0.231,
+    0.376,
+    0.259,
+    0.347,
+    0.244,
+    0.277,
+    0.318
+   ],
+   "by words": [
+    3
+   ]
+  },
+  {
+   "question": "Who mops the stairs if I'm on holiday for three weeks?",
+   "answered by": 0,
+   "near": 3,
+   "added": false,
+   "order": [
+    3,
+    1,
+    7,
+    2,
+    9,
+    5,
+    11,
+    12,
+    10,
+    4,
+    6,
+    8
+   ],
+   "nearness": [
+    0.369,
+    0.322,
+    0.619,
+    0.269,
+    0.314,
+    0.242,
+    0.348,
+    0.235,
+    0.317,
+    0.286,
+    0.31,
+    0.301
+   ],
+   "by words": [
+    3,
+    1
+   ]
+  },
+  {
+   "question": "Can I leave the pram in the hallway downstairs?",
+   "answered by": 0,
+   "near": 4,
+   "added": false,
+   "order": [
+    4,
+    5,
+    3,
+    6,
+    7,
+    9,
+    12,
+    1,
+    2,
+    8,
+    10,
+    11
+   ],
+   "nearness": [
+    0.308,
+    0.295,
+    0.377,
+    0.496,
+    0.383,
+    0.343,
+    0.336,
+    0.292,
+    0.332,
+    0.274,
+    0.232,
+    0.332
+   ],
+   "by words": [
+    4
+   ]
+  },
+  {
+   "question": "Is it okay to keep my shoes outside my door?",
+   "answered by": 0,
+   "near": 0,
+   "added": false,
+   "order": [
+    9,
+    4,
+    5,
+    3,
+    10,
+    12,
+    6,
+    2,
+    1,
+    7,
+    11,
+    8
+   ],
+   "nearness": [
+    0.346,
+    0.353,
+    0.407,
+    0.454,
+    0.44,
+    0.367,
+    0.33,
+    0.252,
+    0.482,
+    0.407,
+    0.318,
+    0.379
+   ],
+   "by words": [
+    9
+   ]
+  },
+  {
+   "question": "I'd like to get a dog, do I need to ask anyone first?",
+   "answered by": 5,
+   "near": 0,
+   "added": false,
+   "order": [
+    5,
+    12,
+    3,
+    6,
+    9,
+    11,
+    4,
+    7,
+    8,
+    1,
+    2,
+    10
+   ],
+   "nearness": [
+    0.275,
+    0.263,
+    0.349,
+    0.293,
+    0.662,
+    0.31,
+    0.278,
+    0.278,
+    0.307,
+    0.25,
+    0.297,
+    0.366
+   ],
+   "by words": [
+    12,
+    5
+   ]
+  },
+  {
+   "question": "Are two cats okay in my flat?",
+   "answered by": 5,
+   "near": 0,
+   "added": false,
+   "order": [
+    5,
+    3,
+    4,
+    6,
+    10,
+    11,
+    7,
+    12,
+    2,
+    9,
+    1,
+    8
+   ],
+   "nearness": [
+    0.207,
+    0.247,
+    0.368,
+    0.342,
+    0.584,
+    0.328,
+    0.26,
+    0.197,
+    0.223,
+    0.286,
+    0.283,
+    0.251
+   ],
+   "by words": [
+    5
+   ]
+  },
+  {
+   "question": "Can my dog run around the courtyard off the lead?",
+   "answered by": 0,
+   "near": 0,
+   "added": false,
+   "order": [
+    5,
+    12,
+    4,
+    6,
+    9,
+    3,
+    2,
+    1,
+    7,
+    11,
+    10,
+    8
+   ],
+   "nearness": [
+    0.264,
+    0.295,
+    0.296,
+    0.374,
+    0.529,
+    0.327,
+    0.23,
+    0.167,
+    0.312,
+    0.181,
+    0.211,
+    0.422
+   ],
+   "by words": [
+    5
+   ]
+  },
+  {
+   "question": "Can I barbecue on the balcony if I use an electric grill?",
+   "answered by": 6,
+   "near": 0,
+   "added": false,
+   "order": [
+    6,
+    4,
+    12,
+    5,
+    2,
+    10,
+    3,
+    7,
+    1,
+    9,
+    11,
+    8
+   ],
+   "nearness": [
+    0.243,
+    0.3,
+    0.295,
+    0.371,
+    0.309,
+    0.854,
+    0.264,
+    0.151,
+    0.239,
+    0.297,
+    0.212,
+    0.339
+   ],
+   "by words": [
+    6
+   ]
+  },
+  {
+   "question": "Can I hang flower boxes on the outside of my balcony railing?",
+   "answered by": 0,
+   "near": 0,
+   "added": false,
+   "order": [
+    6,
+    4,
+    12,
+    10,
+    3,
+    5,
+    9,
+    2,
+    8,
+    11,
+    1,
+    7
+   ],
+   "nearness": [
+    0.215,
+    0.285,
+    0.319,
+    0.456,
+    0.297,
+    0.59,
+    0.202,
+    0.252,
+    0.285,
+    0.324,
+    0.215,
+    0.435
+   ],
+   "by words": [
+    6,
+    3
+   ]
+  },
+  {
+   "question": "Am I actually allowed to smoke on my balcony?",
+   "answered by": 0,
+   "near": 0,
+   "added": false,
+   "order": [
+    6,
+    12,
+    3,
+    4,
+    2,
+    5,
+    9,
+    10,
+    1,
+    7,
+    11,
+    8
+   ],
+   "nearness": [
+    0.332,
+    0.371,
+    0.412,
+    0.408,
+    0.364,
+    0.694,
+    0.331,
+    0.211,
+    0.343,
+    0.334,
+    0.25,
+    0.428
+   ],
+   "by words": [
+    6,
+    2,
+    5
+   ]
+  },
+  {
+   "question": "Can the kids play football on the grass out back?",
+   "answered by": 12,
+   "near": 0,
+   "added": false,
+   "order": [
+    12,
+    6,
+    4,
+    1,
+    5,
+    3,
+    2,
+    9,
+    10,
+    7,
+    8,
+    11
+   ],
+   "nearness": [
+    0.308,
+    0.272,
+    0.289,
+    0.33,
+    0.296,
+    0.392,
+    0.256,
+    0.181,
+    0.27,
+    0.266,
+    0.147,
+    0.568
+   ],
+   "by words": [
+    12
+   ]
+  },
+  {
+   "question": "Could I put up a paddling pool in the garden for the kids?",
+   "answered by": 0,
+   "near": 12,
+   "added": false,
+   "order": [
+    12,
+    6,
+    5,
+    4,
+    2,
+    7,
+    1,
+    3,
+    9,
+    10,
+    8,
+    11
+   ],
+   "nearness": [
+    0.3,
+    0.332,
+    0.29,
+    0.358,
+    0.383,
+    0.413,
+    0.304,
+    0.211,
+    0.268,
+    0.232,
+    0.201,
+    0.603
+   ],
+   "by words": [
+    12
+   ]
+  },
+  {
+   "question": "Would it be a problem if I planted some tomatoes behind the building?",
+   "answered by": 12,
+   "near": 0,
+   "added": false,
+   "order": [
+    12,
+    6,
+    4,
+    5,
+    1,
+    10,
+    9,
+    3,
+    2,
+    8,
+    7,
+    11
+   ],
+   "nearness": [
+    0.363,
+    0.314,
+    0.329,
+    0.414,
+    0.364,
+    0.477,
+    0.253,
+    0.261,
+    0.333,
+    0.358,
+    0.18,
+    0.516
+   ],
+   "by words": [
+    12,
+    1
+   ]
+  },
+  {
+   "question": "How do I get rid of my old sofa?",
+   "answered by": 8,
+   "near": 0,
+   "added": false,
+   "order": [
+    8,
+    3,
+    4,
+    11,
+    6,
+    5,
+    7,
+    10,
+    9,
+    2,
+    12,
+    1
+   ],
+   "nearness": [
+    0.15,
+    0.168,
+    0.312,
+    0.3,
+    0.244,
+    0.252,
+    0.235,
+    0.313,
+    0.176,
+    0.216,
+    0.292,
+    0.161
+   ],
+   "by words": []
+  },
+  {
+   "question": "Which bin do pizza boxes go in?",
+   "answered by": 0,
+   "near": 8,
+   "added": false,
+   "order": [
+    4,
+    8,
+    6,
+    10,
+    3,
+    7,
+    9,
+    5,
+    12,
+    2,
+    1,
+    11
+   ],
+   "nearness": [
+    0.191,
+    0.199,
+    0.264,
+    0.474,
+    0.237,
+    0.312,
+    0.252,
+    0.38,
+    0.249,
+    0.281,
+    0.181,
+    0.232
+   ],
+   "by words": []
+  },
+  {
+   "question": "What do I do when the paper bin is overflowing again?",
+   "answered by": 0,
+   "near": 0,
+   "added": false,
+   "order": [
+    8,
+    3,
+    4,
+    7,
+    12,
+    10,
+    5,
+    9,
+    11,
+    2,
+    1,
+    6
+   ],
+   "nearness": [
+    0.233,
+    0.238,
+    0.351,
+    0.319,
+    0.255,
+    0.213,
+    0.288,
+    0.448,
+    0.255,
+    0.26,
+    0.248,
+    0.278
+   ],
+   "by words": []
+  },
+  {
+   "question": "Can I keep my winter tyres in the basement?",
+   "answered by": 0,
+   "near": 0,
+   "added": false,
+   "order": [
+    4,
+    10,
+    6,
+    5,
+    3,
+    8,
+    12,
+    9,
+    1,
+    11,
+    2,
+    7
+   ],
+   "nearness": [
+    0.223,
+    0.21,
+    0.316,
+    0.563,
+    0.332,
+    0.351,
+    0.183,
+    0.241,
+    0.23,
+    0.509,
+    0.222,
+    0.231
+   ],
+   "by words": [
+    10,
+    4
+   ]
+  },
+  {
+   "question": "I've lost my key to the main door, who should I tell?",
+   "answered by": 11,
+   "near": 0,
+   "added": false,
+   "order": [
+    11,
+    9,
+    3,
+    5,
+    10,
+    4,
+    8,
+    12,
+    7,
+    1,
+    6,
+    2
+   ],
+   "nearness": [
+    0.215,
+    0.202,
+    0.375,
+    0.305,
+    0.342,
+    0.211,
+    0.25,
+    0.282,
+    0.43,
+    0.331,
+    0.626,
+    0.263
+   ],
+   "by words": [
+    11,
+    9
+   ]
+  },
+  {
+   "question": "Can I get a spare key cut for my girlfriend?",
+   "answered by": 0,
+   "near": 0,
+   "added": false,
+   "order": [
+    11,
+    5,
+    3,
+    6,
+    9,
+    12,
+    10,
+    4,
+    2,
+    1,
+    7,
+    8
+   ],
+   "nearness": [
+    0.233,
+    0.242,
+    0.33,
+    0.257,
+    0.361,
+    0.3,
+    0.231,
+    0.212,
+    0.292,
+    0.276,
+    0.513,
+    0.277
+   ],
+   "by words": [
+    11
+   ]
+  },
+  {
+   "question": "Does the front door have to be locked at night?",
+   "answered by": 9,
+   "near": 0,
+   "added": false,
+   "order": [
+    9,
+    10,
+    11,
+    1,
+    3,
+    5,
+    7,
+    12,
+    2,
+    4,
+    6,
+    8
+   ],
+   "nearness": [
+    0.374,
+    0.316,
+    0.345,
+    0.306,
+    0.34,
+    0.283,
+    0.322,
+    0.161,
+    0.758,
+    0.441,
+    0.429,
+    0.321
+   ],
+   "by words": [
+    9,
+    11
+   ]
+  },
+  {
+   "question": "How long can my brother crash on my couch?",
+   "answered by": 0,
+   "near": 0,
+   "added": false,
+   "order": [
+    12,
+    6,
+    4,
+    2,
+    3,
+    9,
+    10,
+    5,
+    1,
+    7,
+    11,
+    8
+   ],
+   "nearness": [
+    0.298,
+    0.327,
+    0.325,
+    0.328,
+    0.313,
+    0.344,
+    0.293,
+    0.162,
+    0.322,
+    0.315,
+    0.268,
+    0.369
+   ],
+   "by words": []
+  },
+  {
+   "question": "Can I put my flat on Airbnb while I'm away?",
+   "answered by": 0,
+   "near": 0,
+   "added": false,
+   "order": [
+    5,
+    3,
+    6,
+    11,
+    4,
+    10,
+    1,
+    9,
+    2,
+    12,
+    7,
+    8
+   ],
+   "nearness": [
+    0.276,
+    0.243,
+    0.387,
+    0.288,
+    0.39,
+    0.302,
+    0.235,
+    0.216,
+    0.251,
+    0.28,
+    0.3,
+    0.237
+   ],
+   "by words": []
+  },
+  {
+   "question": "Who has to shovel the snow in the morning, and by what time?",
+   "answered by": 0,
+   "near": 0,
+   "added": false,
+   "order": [
+    3,
+    7,
+    9,
+    12,
+    2,
+    1,
+    10,
+    8,
+    5,
+    11,
+    6,
+    4
+   ],
+   "nearness": [
+    0.379,
+    0.386,
+    0.457,
+    0.197,
+    0.248,
+    0.208,
+    0.425,
+    0.278,
+    0.406,
+    0.312,
+    0.235,
+    0.388
+   ],
+   "by words": []
+  },
+  {
+   "question": "Do I need to leave the heating on if I'm away in January?",
+   "answered by": 0,
+   "near": 0,
+   "added": false,
+   "order": [
+    10,
+    9,
+    1,
+    3,
+    6,
+    7,
+    11,
+    4,
+    2,
+    5,
+    12,
+    8
+   ],
+   "nearness": [
+    0.354,
+    0.281,
+    0.352,
+    0.29,
+    0.251,
+    0.352,
+    0.301,
+    0.165,
+    0.374,
+    0.383,
+    0.294,
+    0.202
+   ],
+   "by words": []
+  },
+  {
+   "question": "Is 10pm too late to put a wash on?",
+   "answered by": 7,
+   "near": 0,
+   "added": false,
+   "order": [
+    7,
+    12,
+    9,
+    3,
+    2,
+    1,
+    8,
+    5,
+    10,
+    6,
+    4,
+    11
+   ],
+   "nearness": [
+    0.396,
+    0.426,
+    0.466,
+    0.296,
+    0.321,
+    0.312,
+    0.622,
+    0.351,
+    0.472,
+    0.317,
+    0.284,
+    0.482
+   ],
+   "by words": [
+    7
+   ]
+  },
+  {
+   "question": "Someone's left washing in the drying room for days, can I take it down?",
+   "answered by": 0,
+   "near": 0,
+   "added": false,
+   "order": [
+    7,
+    3,
+    5,
+    2,
+    8,
+    12,
+    4,
+    9,
+    6,
+    1,
+    10,
+    11
+   ],
+   "nearness": [
+    0.31,
+    0.378,
+    0.478,
+    0.351,
+    0.393,
+    0.32,
+    0.54,
+    0.37,
+    0.335,
+    0.296,
+    0.276,
+    0.351
+   ],
+   "by words": [
+    7,
+    3,
+    1
+   ]
+  },
+  {
+   "question": "How do I get a slot in the laundry room?",
+   "answered by": 0,
+   "near": 7,
+   "added": false,
+   "order": [
+    7,
+    3,
+    5,
+    11,
+    4,
+    2,
+    8,
+    10,
+    9,
+    1,
+    6,
+    12
+   ],
+   "nearness": [
+    0.276,
+    0.323,
+    0.421,
+    0.339,
+    0.359,
+    0.274,
+    0.583,
+    0.314,
+    0.29,
+    0.297,
+    0.357,
+    0.259
+   ],
+   "by words": [
+    7
+   ]
+  },
+  {
+   "question": "Where can I put my bike if the bike room's full?",
+   "answered by": 0,
+   "near": 4,
+   "added": false,
+   "order": [
+    4,
+    8,
+    12,
+    6,
+    3,
+    1,
+    5,
+    7,
+    9,
+    2,
+    10,
+    11
+   ],
+   "nearness": [
+    0.299,
+    0.273,
+    0.309,
+    0.655,
+    0.292,
+    0.318,
+    0.285,
+    0.33,
+    0.283,
+    0.246,
+    0.194,
+    0.32
+   ],
+   "by words": [
+    7
+   ]
+  },
+  {
+   "question": "Is it okay to charge my e-bike battery in the basement?",
+   "answered by": 0,
+   "near": 0,
+   "added": false,
+   "order": [
+    4,
+    6,
+    10,
+    12,
+    2,
+    3,
+    5,
+    1,
+    7,
+    8,
+    9,
+    11
+   ],
+   "nearness": [
+    0.288,
+    0.325,
+    0.314,
+    0.667,
+    0.299,
+    0.493,
+    0.274,
+    0.26,
+    0.244,
+    0.381,
+    0.225,
+    0.338
+   ],
+   "by words": [
+    10,
+    4
+   ]
+  },
+  {
+   "question": "How late can I drill on a Saturday?",
+   "answered by": 2,
+   "near": 0,
+   "added": false,
+   "order": [
+    2,
+    1,
+    12,
+    7,
+    6,
+    9,
+    3,
+    10,
+    4,
+    5,
+    11,
+    8
+   ],
+   "nearness": [
+    0.47,
+    0.588,
+    0.344,
+    0.251,
+    0.246,
+    0.393,
+    0.403,
+    0.198,
+    0.392,
+    0.253,
+    0.234,
+    0.443
+   ],
+   "by words": [
+    2
+   ]
+  },
+  {
+   "question": "Can I retile the bathroom, or do I have to ask first?",
+   "answered by": 0,
+   "near": 0,
+   "added": false,
+   "order": [
+    3,
+    6,
+    5,
+    4,
+    8,
+    11,
+    12,
+    10,
+    7,
+    2,
+    1,
+    9
+   ],
+   "nearness": [
+    0.257,
+    0.261,
+    0.429,
+    0.321,
+    0.371,
+    0.391,
+    0.289,
+    0.317,
+    0.226,
+    0.292,
+    0.316,
+    0.303
+   ],
+   "by words": [
+    12
+   ]
+  },
+  {
+   "question": "I'm moving on Saturday, can I use the lift for my furniture?",
+   "answered by": 0,
+   "near": 0,
+   "added": false,
+   "order": [
+    3,
+    7,
+    2,
+    1,
+    6,
+    4,
+    5,
+    9,
+    12,
+    11,
+    10,
+    8
+   ],
+   "nearness": [
+    0.365,
+    0.399,
+    0.463,
+    0.326,
+    0.309,
+    0.359,
+    0.435,
+    0.243,
+    0.297,
+    0.256,
+    0.28,
+    0.288
+   ],
+   "by words": [
+    2
+   ]
+  },
+  {
+   "question": "How often should I open the windows so I don't get mould?",
+   "answered by": 0,
+   "near": 0,
+   "added": false,
+   "order": [
+    10,
+    9,
+    3,
+    7,
+    12,
+    2,
+    1,
+    11,
+    6,
+    5,
+    8,
+    4
+   ],
+   "nearness": [
+    0.296,
+    0.312,
+    0.386,
+    0.204,
+    0.25,
+    0.252,
+    0.381,
+    0.229,
+    0.45,
+    0.514,
+    0.277,
+    0.312
+   ],
+   "by words": [
+    10,
+    7
+   ]
+  },
+  {
+   "question": "Can my visitors park in the courtyard?",
+   "answered by": 0,
+   "near": 0,
+   "added": false,
+   "order": [
+    12,
+    5,
+    1,
+    4,
+    3,
+    9,
+    6,
+    2,
+    7,
+    10,
+    11,
+    8
+   ],
+   "nearness": [
+    0.357,
+    0.294,
+    0.348,
+    0.356,
+    0.396,
+    0.33,
+    0.264,
+    0.218,
+    0.332,
+    0.259,
+    0.222,
+    0.463
+   ],
+   "by words": []
+  },
+  {
+   "question": "Who do I call if water comes through the ceiling at the weekend?",
+   "answered by": 0,
+   "near": 0,
+   "added": false,
+   "order": [
+    3,
+    10,
+    7,
+    2,
+    1,
+    9,
+    12,
+    11,
+    6,
+    8,
+    5,
+    4
+   ],
+   "nearness": [
+    0.344,
+    0.358,
+    0.481,
+    0.248,
+    0.25,
+    0.296,
+    0.378,
+    0.261,
+    0.336,
+    0.379,
+    0.3,
+    0.313
+   ],
+   "by words": []
+  },
+  {
+   "question": "Where do bulky items go?",
+   "answered by": 8,
+   "near": 0,
+   "added": true,
+   "order": [
+    8,
+    4,
+    3,
+    10,
+    6,
+    5,
+    11,
+    7,
+    1,
+    2,
+    9,
+    12
+   ],
+   "nearness": [
+    0.258,
+    0.239,
+    0.374,
+    0.492,
+    0.306,
+    0.316,
+    0.267,
+    0.624,
+    0.225,
+    0.32,
+    0.282,
+    0.219
+   ],
+   "by words": [
+    8
+   ]
+  },
+  {
+   "question": "What is forbidden in this building?",
+   "answered by": 0,
+   "near": 0,
+   "added": true,
+   "order": [
+    6,
+    1,
+    4,
+    2,
+    5,
+    3,
+    9,
+    10,
+    12,
+    7,
+    11,
+    8
+   ],
+   "nearness": [
+    0.506,
+    0.438,
+    0.408,
+    0.448,
+    0.437,
+    0.555,
+    0.323,
+    0.289,
+    0.407,
+    0.378,
+    0.295,
+    0.373
+   ],
+   "by words": [
+    6,
+    1
+   ]
+  }
+ ]
+}

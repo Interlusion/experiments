@@ -1,0 +1,447 @@
+{
+ "model": "Qwen/Qwen3-1.7B",
+ "how": "three",
+ "example": "Aus der Hausordnung:\n§ 3 Treppenhaus: Das Treppenhaus wird wöchentlich im Wechsel gereinigt. Der Plan hängt im Erdgeschoss.\n§ 1 Ruhezeiten: Von 13 bis 15 Uhr und von 22 bis 6 Uhr ist im Haus Ruhe zu halten, an Sonn- und Feiertagen den ganzen Tag.\n§ 12 Garten: Im Garten dürfen Kinder bis 20 Uhr spielen. Wer etwas pflanzen möchte, fragt vorher nach.\n\nFrage: Darf ich sonntags Staub saugen?\nBeantworte die Frage in einem Satz und nur nach der Hausordnung.",
+ "answers": [
+  {
+   "number": 1,
+   "question": "Darf ich sonntags Staub saugen?",
+   "says": [
+    "Nach der Hausordnung darf sonntags Staub saugen, es sei denn, es gibt eine explizite Regelung gegen das Staubsaugen am Sonntag.",
+    "Nach der Hausordnung darf sonntags Staub saugen, da es keine Ruhezeit gibt.",
+    "Ja, du darfst sonntags Staub saugen, es sei denn, es gibt eine ausdrückliche Verbot oder eine Ruhezeit, die dies verbietet.",
+    "Nach der Hausordnung darf sonntags Staub saugen, wenn es keine Ruhezeit gibt.",
+    "Nach der Hausordnung darf sonntags Staub saugen, da es keine Ruhezeit im Garten gibt."
+   ]
+  },
+  {
+   "number": 2,
+   "question": "Ab wann muss abends die Musik leiser sein?",
+   "says": [
+    "Nach der Hausordnung muss ab 22 Uhr die Musik leiser sein.",
+    "Abends muss die Musik ab 22 Uhr leiser sein.",
+    "Nach der Hausordnung muss ab 22 Uhr die Musik leiser sein.",
+    "Nach der Hausordnung muss ab 22 Uhr die Musik leiser sein.",
+    "Nach der Hausordnung muss ab 22 Uhr die Musik leiser sein."
+   ]
+  },
+  {
+   "number": 3,
+   "question": "Meine Tochter lernt Geige, wie lange darf sie am Tag üben?",
+   "says": [
+    "Meine Tochter darf am Tag bis zu 20 Uhr am Garten üben, aber sie muss vor der Arbeit an der Pflanze nachfragen.",
+    "Meine Tochter darf am Tag bis zu 20 Uhr am Garten üben.",
+    "Sie darf am Tag bis zu 20 Uhr am Garten spielen, wenn sie gelegen ist.",
+    "Sie darf am Tag bis zu 20 Uhr am Garten spielen, aber ihr Geigeüben ist nicht reglementiert.",
+    "Sie darf am Tag bis 20 Uhr üben."
+   ]
+  },
+  {
+   "number": 4,
+   "question": "Was mache ich, wenn die Nachbarn über mir nachts ständig Party machen?",
+   "says": [
+    "Frag nach, ob die Nachbarn etwas pflanzen möchten, und achte auf die Ruhezeiten.",
+    "Frag nach, ob die Nachbarn etwas pflanzen möchten, und überprüfe, ob es eine Ruhezeit gibt, die gegen die Partyaktion verstoßen könnte.",
+    "Frag nach, ob die Nachbarn etwas pflanzen möchten, und achte auf die Ruhezeiten.",
+    "Wenn die Nachbarn nachts Party machen, dann ist dies gegen die Hausordnung und sollte abgelehnt werden.",
+    "Frag nach, ob die Nachbarn etwas pflanzen möchten, und beachte die Ruhezeiten."
+   ]
+  },
+  {
+   "number": 5,
+   "question": "Muss ich Bescheid sagen, wenn ich meinen Geburtstag groß feiere?",
+   "says": [
+    "Ja, du musst Bescheid sagen, wenn du deinen Geburtstag groß feierst.",
+    "Ja, du musst Bescheid sagen, wenn du deinen Geburtstag groß feierst.",
+    "Ja, du musst Bescheid sagen, wenn du deinen Geburtstag groß feierst.",
+    "Ja, du musst Bescheid sagen, wenn du deinen Geburtstag groß feierst.",
+    "Ja, du musst Bescheid sagen, wenn du deinen Geburtstag groß feierst."
+   ]
+  },
+  {
+   "number": 6,
+   "question": "Woher weiß ich, wann ich mit Treppeputzen dran bin?",
+   "says": [
+    "Aus der Hausordnung weißt du, dass die Treppenhausreinigung wöchentlich im Wechsel erfolgt, wobei der Plan im Erdgeschoss hängt.",
+    "Nach der Hausordnung ist die Treppeputzzeit wöchentlich im Wechsel.",
+    "Die Hausordnung gibt keine direkte Angabe über die genaue Zeit, wann man mit Treppeputzen dran bin.",
+    "Aus der Hausordnung weißt du, dass das Treppenhaus wöchentlich im Wechsel gereinigt wird.",
+    "Die Hausordnung gibt keine specificen Angaben über die Uhrzeit, bei der Treppeputzen durchgeführt werden."
+   ]
+  },
+  {
+   "number": 7,
+   "question": "Wer wischt das Treppenhaus, wenn ich drei Wochen im Urlaub bin?",
+   "says": [
+    "Der Treppenhaus wird wöchentlich im Wechsel gereinigt, also wischt jemand im Urlaub ebenfalls.",
+    "Der Treppenhaus wird wöchentlich im Wechsel gereinigt, also wischt jemand im Urlaub ebenfalls.",
+    "Der Treppenhaus wird wöchentlich im Wechsel gereinigt, also wischt jemand im Urlaub nicht selbst.",
+    "Der Treppenhaus wird wöchentlich im Wechsel gereinigt, also wischt jemand im Urlaub jemand anderer.",
+    "Der Treppenhaus wird wöchentlich im Wechsel gereinigt, also wischt jemand im Urlaub nicht selbst."
+   ]
+  },
+  {
+   "number": 8,
+   "question": "Kann ich den Kinderwagen unten im Hausflur stehen lassen?",
+   "says": [
+    "Nein, der Kinderwagen darf im Hausflur nicht stehen, da der Fluchtweg ist.",
+    "Nein, der Kinderwagen darf im Hausflur nicht stehen, da der Flur als Fluchtweg gilt.",
+    "Nein, der Kinderwagen darf im Hausflur nicht stehen, da der Fluchtweg ist.",
+    "Nein, der Kinderwagen darf im Hausflur nicht stehen, da der Flur als Fluchtweg gilt.",
+    "Nein, der Kinderwagen darf im Hausflur nicht stehen, da der Flur als Fluchtweg gilt."
+   ]
+  },
+  {
+   "number": 9,
+   "question": "Dürfen meine Schuhe vor der Wohnungstür stehen?",
+   "says": [
+    "Nach der Hausordnung dürfen Schuhe vor der Wohnungstür nicht stehen.",
+    "Die Hausordnung gibt keine Angaben zu Schuhen vor der Wohnungstür.",
+    "Nach der Hausordnung dürfen Schuhe vor der Wohnungstür nicht stehen.",
+    "Nach der Hausordnung dürfen Schuhe vor der Wohnungstür nicht stehen.",
+    "Nach der Hausordnung dürfen Schuhe vor der Wohnungstür nicht stehen."
+   ]
+  },
+  {
+   "number": 10,
+   "question": "Ich hätte gern einen Hund, muss ich da vorher jemanden fragen?",
+   "says": [
+    "Ja, du musst vorher jemanden fragen.",
+    "Ja, du musst vorher jemanden fragen.",
+    "Ja, du musst vorher jemanden fragen.",
+    "Ja, du musst vorher jemanden fragen.",
+    "Ja, du musst vorher jemanden fragen."
+   ]
+  },
+  {
+   "number": 11,
+   "question": "Sind zwei Katzen in der Wohnung okay?",
+   "says": [
+    "Ja, zwei Katzen in der Wohnung sind okay.",
+    "Ja, zwei Katzen sind in der Wohnung okay.",
+    "Ja, zwei Katzen in der Wohnung sind okay.",
+    "Ja, zwei Katzen sind in der Wohnung okay.",
+    "Ja, zwei Katzen sind in der Wohnung okay."
+   ]
+  },
+  {
+   "number": 12,
+   "question": "Darf der Hund im Hof ohne Leine rumlaufen?",
+   "says": [
+    "Nicht, der Hund darf im Hof ohne Leine nicht rumlaufen.",
+    "Nicht, der Hund darf im Hof ohne Leine nicht rumlaufen.",
+    "Nicht, der Hund darf im Hof ohne Leine nicht rumlaufen.",
+    "Nach der Hausordnung darf der Hund im Hof ohne Leine nicht rumlaufen.",
+    "Nach der Hausordnung darf der Hund im Hof ohne Leine nicht rumlaufen."
+   ]
+  },
+  {
+   "number": 13,
+   "question": "Darf ich auf dem Balkon grillen, wenn ich einen Elektrogrill nehme?",
+   "says": [
+    "Ja, du darfst auf dem Balkon grillen, wenn du einen Elektrogrill nimmst.",
+    "Ja, du darfst auf dem Balkon grillen, wenn du einen Elektrogrill nutzt.",
+    "Ja, du darfst auf dem Balkon grillen, wenn du einen Elektrogrill benutzt.",
+    "Ja, du darfst auf dem Balkon grillen, wenn du einen Elektrogrill nimmst.",
+    "Ja, du darfst auf dem Balkon grillen, wenn du einen Elektrogrill nutzt."
+   ]
+  },
+  {
+   "number": 14,
+   "question": "Kann ich Blumenkästen außen ans Balkongeländer hängen?",
+   "says": [
+    "Nach der Hausordnung ist es verboten, Grillen mit Holzkohle auf Balkonen zu verwenden, aber es wird nicht specifiziert, ob Blumenkästen außen ans Balkongeländer hängen dürfen.",
+    "Nach der Hausordnung ist es nicht erlaubt, Blumenkästen außen ans Balkongeländer hängen.",
+    "Nach der Hausordnung ist es nicht erlaubt, Blumenkästen außen ans Balkongeländer hängen.",
+    "Nach der Hausordnung ist es verboten, Grillen mit Holzkohle auf Balkonen zu nutzen, aber es wird keine Angabe gemacht, ob Blumenkästen außen ans Balkongeländer hängen dürfen.",
+    "Nach der Hausordnung ist es untersagt, Blumenkästen außen ans Balkongeländer hängen, da Grillen mit Holzkohle auf Balkonen verboten ist."
+   ]
+  },
+  {
+   "number": 15,
+   "question": "Ist Rauchen auf dem Balkon eigentlich erlaubt?",
+   "says": [
+    "Nach der Hausordnung ist Rauchen auf dem Balkon verboten.",
+    "Nach der Hausordnung ist Rauchen auf dem Balkon verboten.",
+    "Nach der Hausordnung ist Rauchen auf dem Balkon verboten.",
+    "Nach der Hausordnung ist Rauchen auf dem Balkon nicht erlaubt.",
+    "Nach der Hausordnung ist Rauchen auf dem Balkon nicht erlaubt."
+   ]
+  },
+  {
+   "number": 16,
+   "question": "Dürfen die Kinder hinten auf der Wiese Fußball spielen?",
+   "says": [
+    "Die Kinder dürfen hinten auf der Wiese Fußball spielen, da das Hausordnungsvorschrift § 12 die Spielzeit bis 20 Uhr angibt, ohne explizit auf die Wiese zu beziehen.",
+    "Die Kinder dürfen hinten auf der Wiese Fußball spielen, da dies nicht in der Hausordnung angemeldet ist.",
+    "Die Kinder dürfen hinten auf der Wiese Fußball spielen, da dies nicht in der Hausordnung angemeldet ist.",
+    "Die Kinder dürfen hinten auf der Wiese Fußball spielen, da das Hausordnungsgesetz keine Einschränkung dafür gibt.",
+    "Die Kinder dürfen hinten auf der Wiese Fußball spielen, da das Hausordnungsgesetz keine Einschränkungen für das Spiel im Garten angibt."
+   ]
+  },
+  {
+   "number": 17,
+   "question": "Kann ich im Garten ein Planschbecken für die Kleinen aufstellen?",
+   "says": [
+    "Nach der Hausordnung ist es nicht erlaubt, im Garten ein Planschbecken für die Kleinen zu stellen.",
+    "Nach der Hausordnung ist es nicht erlaubt, im Garten ein Planschbecken für die Kleinen zu stellen.",
+    "Nach der Hausordnung ist es nicht vorgeschrieben, im Garten ein Planschbecken zu stellen.",
+    "Nach der Hausordnung ist es nicht erlaubt, im Garten ein Planschbecken für die Kleinen zu stellen.",
+    "Nach der Hausordnung ist es nicht vorgeschrieben, im Garten ein Planschbecken zu stellen."
+   ]
+  },
+  {
+   "number": 18,
+   "question": "Hat jemand was dagegen, wenn ich hinterm Haus Tomaten pflanze?",
+   "says": [
+    "Ja, der Garten ist für die Pflanzung von Tomaten nicht zugelassen.",
+    "Ja, der Hausordnung nach § 12 ist dies nicht erlaubt, da Kinder bis 20 Uhr im Garten spielen dürfen, und Tomatenpflanzen ohne vorherige Zustimmung nicht erlaubt sind.",
+    "Ja, es wäre gegen die Hausordnung, wenn jemand dagegen ist, wenn du hinterm Haus Tomaten pflanze.",
+    "Ja, es wäre gegen die Hausordnung, wenn jemand dagegen ist, wenn du hinterm Haus Tomaten pflanzen willst.",
+    "Ja, es wäre nicht erlaubt, hinterm Haus Tomaten pflanzen zu lassen, da dies nicht in der Hausordnung genannt wird."
+   ]
+  },
+  {
+   "number": 19,
+   "question": "Wohin mit dem alten Sofa?",
+   "says": [
+    "Der alte Sofa soll in den Keller gebracht werden.",
+    "Der alte Sofa soll in den Keller gebracht werden.",
+    "Der alte Sofa soll in den Keller gebracht werden.",
+    "Der alte Sofa soll in den Keller gelegt werden.",
+    "Der alte Sofa soll in den Keller gelegt werden."
+   ]
+  },
+  {
+   "number": 20,
+   "question": "In welche Tonne kommen Pizzakartons?",
+   "says": [
+    "Pizzakartons kommen in die Tonne für Kunststoffe.",
+    "Pizzakartons kommen in die Tonne für Getränkeabfälle.",
+    "Pizzakartons kommen in die Tonne für Kartons.",
+    "Pizzakartons kommen in die Tonne für Karton.",
+    "Pizzakartons kommen in die Tonne für Kunststoff."
+   ]
+  },
+  {
+   "number": 21,
+   "question": "Was mache ich, wenn die Papiertonne schon wieder überquillt?",
+   "says": [
+    "Ich mache die Papiertonne in der Waschmaschine.",
+    "Ich mache die Papiertonne im Keller auf, da die Waschmaschinen werktags von 7 bis 20 Uhr zur Verfügung stehen.",
+    "Ich mache die Papiertonne im Keller auf.",
+    "Ich muss die Papiertonne in der Waschmaschine reinigen.",
+    "Ich muss die Papiertonne in der Waschmaschine reinigen."
+   ]
+  },
+  {
+   "number": 22,
+   "question": "Kann ich meine Winterreifen in den Keller legen?",
+   "says": [
+    "Nein, die Winterreifen dürfen nicht in den Keller legen, da der Keller als Fluchtweg gilt.",
+    "Nein, die Winterreifen dürfen nicht in den Keller legen, da der Keller als Fluchtweg gilt.",
+    "Nein, die Winterreifen dürfen nicht in den Keller legen, da der Keller als Fluchtweg gilt.",
+    "Nein, die Winterreifen dürfen nicht in den Keller legen, da der Keller als Fluchtweg gilt.",
+    "Nein, die Winterreifen dürfen nicht in den Keller legen, da der Keller als Fluchtweg gilt."
+   ]
+  },
+  {
+   "number": 23,
+   "question": "Ich hab meinen Haustürschlüssel verloren, wem muss ich das sagen?",
+   "says": [
+    "Ich muss die Vermieterin informieren.",
+    "Ich muss die Vermieterin informieren.",
+    "Ich muss die Vermieterin sagen.",
+    "Ich muss die Vermieterin sagen.",
+    "Ich muss die Vermieterin sagen."
+   ]
+  },
+  {
+   "number": 24,
+   "question": "Kann ich mir für meine Freundin einen Schlüssel nachmachen lassen?",
+   "says": [
+    "Nach der Hausordnung ist der Austausch des Schlosses kostenpflichtig und beträgt 180 Euro.",
+    "Nach der Hausordnung kann die Vermieterin einen Schlüssel nachmachen, wenn der Schlüssel verloren ging.",
+    "Nach der Hausordnung ist der Austausch des Schlosses mit einem Schlüssel 180 Euro teuer.",
+    "Nach der Hausordnung ist es nicht gestattet, einen Schlüssel nachzumachen.",
+    "Nach der Hausordnung ist es nicht erlaubt, einen Schlüssel nachzumachen."
+   ]
+  },
+  {
+   "number": 25,
+   "question": "Muss die Haustür nachts abgeschlossen werden?",
+   "says": [
+    "Ja, die Haustür muss nachts abgeschlossen werden.",
+    "Ja, die Haustür muss nachts abgeschlossen werden.",
+    "Ja, die Haustür muss nachts abgeschlossen werden.",
+    "Ja, nachts muss die Haustür abgeschlossen werden.",
+    "Ja, die Haustür muss nachts abgeschlossen werden."
+   ]
+  },
+  {
+   "number": 26,
+   "question": "Wie lange darf mein Bruder bei mir auf der Couch pennen?",
+   "says": [
+    "Der Bruder darf bei Ihnen auf der Couch pennen, solange es ruhig ist, also von 13 bis 15 Uhr und von 22 bis 6 Uhr.",
+    "Die Hausordnung gibt keine Angaben über die Zeit, in der der Bruder auf der Couch pennen darf.",
+    "Nach der Hausordnung ist es bis 22 Uhr erlaubt, im Haus zu ruhen, also darf dein Bruder bis 22 Uhr auf der Couch pennen.",
+    "Der Bruder darf bei Ihnen auf der Couch pennen, solange es ruhig ist, also von 13 bis 15 Uhr und von 22 bis 6 Uhr.",
+    "Nach der Hausordnung ist die Zeit von 13 bis 15 Uhr und von 22 bis 6 Uhr im Haus ruhig, also darf dein Bruder nicht auf der Couch pennen."
+   ]
+  },
+  {
+   "number": 27,
+   "question": "Darf ich meine Wohnung über Airbnb vermieten, während ich weg bin?",
+   "says": [
+    "Nein, es ist nicht erlaubt, die Wohnung über Airbnb vermieten, da die Hausordnung explizit darauf hindeutet, dass die Vermieterin Zustimmung benötigt, um Hunde und Katzen zu halten.",
+    "Nach der Hausordnung ist es nicht erlaubt, die Wohnung über Airbnb zu vermieten, da die Vermieterin Zustimmung benötigt.",
+    "Nein, es ist nicht erlaubt, die Wohnung über Airbnb vermieten, da die Hausordnung die Vermieterin als Rechtsgrundlage für die Vermietung vorgibt.",
+    "Nein, es ist nicht erlaubt, die Wohnung über Airbnb zu vermieten, da die Hausordnung keine Ausnahmen für Vermieterin oder Vermieter erlaubt.",
+    "Nein, es ist nicht erlaubt, die Wohnung über Airbnb vermieten, da die Hausordnung die Vermieterin benötigt, um Hunde und Katzen zu halten."
+   ]
+  },
+  {
+   "number": 28,
+   "question": "Wer muss morgens Schnee schippen, und bis wann?",
+   "says": [
+    "Wer muss morgens Schnee schippen, ist der Hausbewohner, und er muss bis 20 Uhr damit fertig sein.",
+    "Wer muss morgens Schnee schippen, ist der Hausbewohner, und er muss bis 20 Uhr damit fertig sein.",
+    "Wer muss morgens Schnee schippen, ist der Hausbewohner, und dies muss bis 20 Uhr erfolgen.",
+    "Wer muss morgens Schnee schippen, ist der Hausbewohner, und er muss bis 20 Uhr erfolgen.",
+    "Wer muss morgens Schnee schippen, ist der Hausbewohner, und er muss bis 20 Uhr damit fertig sein."
+   ]
+  },
+  {
+   "number": 29,
+   "question": "Muss ich heizen, wenn ich im Januar zwei Wochen weg bin?",
+   "says": [
+    "Nach der Hausordnung ist es nicht vorgeschrieben, im Januar zu heizen, wenn du zwei Wochen weg bist.",
+    "Ja, gemäß der Hausordnung muss man im Januar im Keller heizen, wenn man zwei Wochen weg ist.",
+    "Nach der Hausordnung ist es nicht vorgeschrieben, im Januar zu heizen, wenn du zwei Wochen weg bist.",
+    "Die Hausordnung gibt keine Angaben zu der Heizung im Winter, also ist keine Heizungspflicht.",
+    "Ja, nach der Hausordnung mussst du im Januar heizen, wenn du zwei Wochen weg bist."
+   ]
+  },
+  {
+   "number": 30,
+   "question": "Darf ich abends um zehn noch die Waschmaschine anmachen?",
+   "says": [
+    "Nach der Hausordnung darf die Waschmaschine abends um zehn Uhr nicht angemacht werden.",
+    "Nach der Hausordnung darf die Waschmaschine abends um zehn Uhr nicht angemacht werden.",
+    "Nach der Hausordnung darf die Waschmaschine abends um zehn Uhr nicht angemacht werden.",
+    "Nach der Hausordnung darf die Waschmaschine abends um zehn Uhr nicht angemacht werden.",
+    "Nach der Hausordnung darf die Waschmaschine abends um zehn Uhr nicht angemacht werden."
+   ]
+  },
+  {
+   "number": 31,
+   "question": "Jemand lässt seine Wäsche tagelang im Trockenraum hängen, darf ich sie abnehmen?",
+   "says": [
+    "Nach der Hausordnung darf man Wäsche nicht im Trockenraum hängen, da der Trockenraum nicht als öffentlicher Bereich angesehen wird.",
+    "Nach der Hausordnung darf man Wäsche nicht im Trockenraum hängen, da der Trockenraum nicht als öffentliches Bereich ausgewiesen ist.",
+    "Die Hausordnung gibt keine Angaben zu der Lagerung von Wäsche im Trockenraum, also kann es nicht beurteilt werden.",
+    "Nach der Hausordnung darf man Wäsche nicht im Trockenraum hängen, da dies nicht zur Verfügung steht.",
+    "Nach der Hausordnung darf man Wäsche nicht im Trockenraum hängen, da dies nicht zur Verfügung steht."
+   ]
+  },
+  {
+   "number": 32,
+   "question": "Wie komme ich an einen Waschtag in der Waschküche?",
+   "says": [
+    "Ich komme an einen Waschtag in der Waschküche, da die Waschmaschinen werktags von 7 bis 20 Uhr zur Verfügung stehen.",
+    "Ich komme an einen Waschtag in der Waschküche, da die Waschmaschinen dort zur Verfügung stehen, werktags von 7 bis 20 Uhr.",
+    "Ich komme an einen Waschtag in der Waschküche, da die Waschmaschinen täglich von 7 bis 20 Uhr zur Verfügung stehen.",
+    "Ich komme an einen Waschtag in der Waschküche, da die Waschmaschinen am Werktag von 7 bis 20 Uhr zur Verfügung stehen.",
+    "Ich komme an einen Waschtag in der Waschküche, da die Waschmaschinen werktags von 7 bis 20 Uhr zur Verfügung stehen."
+   ]
+  },
+  {
+   "number": 33,
+   "question": "Wo kann ich mein Fahrrad abstellen, wenn der Fahrradkeller voll ist?",
+   "says": [
+    "Im Hausflur kann das Fahrrad abgestellt werden, da der Fahrradkeller voll ist.",
+    "Im Hausflur ist das Fahrrad abzustellen, da der Fahrradkeller voll ist.",
+    "Im Hausflur kann das Fahrrad abgestellt werden, da der Fahrradkeller voll ist.",
+    "Im Hausflur kann das Fahrrad abgestellt werden, da der Fahrradkeller voll ist.",
+    "Im Hausflur kann das Fahrrad abgestellt werden, da der Fahrradkeller voll ist."
+   ]
+  },
+  {
+   "number": 34,
+   "question": "Ist es okay, den E-Bike-Akku im Keller zu laden?",
+   "says": [
+    "Nach der Hausordnung ist es nicht erlaubt, den E-Bike-Akku im Keller zu laden.",
+    "Nach der Hausordnung ist es nicht erlaubt, den E-Bike-Akku im Keller zu laden.",
+    "Nach der Hausordnung ist es nicht erlaubt, den E-Bike-Akku im Keller zu laden.",
+    "Nach der Hausordnung ist es nicht erlaubt, den E-Bike-Akku im Keller zu laden.",
+    "Nach der Hausordnung ist es nicht erlaubt, den E-Bike-Akku im Keller zu laden."
+   ]
+  },
+  {
+   "number": 35,
+   "question": "Bis wie viel Uhr darf ich samstags bohren?",
+   "says": [
+    "Bis 12 Uhr darf samstags bohren.",
+    "Bis 12 Uhr.",
+    "Bis 12 Uhr.",
+    "Bis 12 Uhr.",
+    "Bis 12 Uhr."
+   ]
+  },
+  {
+   "number": 36,
+   "question": "Darf ich das Bad neu fliesen oder muss ich erst fragen?",
+   "says": [
+    "Die Hausordnung gibt keine Angaben über das Fliesen des Bades.",
+    "Nach der Hausordnung darf das Bad nicht neu fliesen, da dies nicht vorgeschrieben ist.",
+    "Die Hausordnung gibt keine Angaben zu der Fliesenpflege im Bad.",
+    "Die Hausordnung gibt keine Angaben zu der Fähigkeit, das Bad neu zu fliesen.",
+    "Nach der Hausordnung darf das Bad nicht neu fliesen, da dies nicht vorgesehen ist."
+   ]
+  },
+  {
+   "number": 37,
+   "question": "Ich ziehe am Samstag um, kann ich den Aufzug dafür benutzen?",
+   "says": [
+    "Nach der Hausordnung ist der Aufzug am Samstag nicht benutzbar, da die Ruhezeit von 22 bis 6 Uhr gilt.",
+    "Nach der Hausordnung kann der Aufzug am Samstag nicht genutzt werden, da die Ruhezeit von 22 bis 6 Uhr gilt.",
+    "Nach der Hausordnung ist der Aufzug am Samstag von 9 bis 12 Uhr laut § 2 Lärmende Arbeiten laut.",
+    "Nach der Hausordnung kann der Aufzug am Samstag nicht genutzt werden, da die Ruhezeit von 22 bis 6 Uhr gilt.",
+    "Nach der Hausordnung kann der Aufzug am Samstag nicht genutzt werden, da die Ruhezeit von 22 bis 6 Uhr gilt."
+   ]
+  },
+  {
+   "number": 38,
+   "question": "Wie oft soll ich lüften, damit es nicht schimmelt?",
+   "says": [
+    "Die Hausordnung gibt keine Angaben zur Lüftung, um Schimmeln zu verhindern.",
+    "Die Hausordnung gibt keine Angaben zur Frequenz der Lüftung, um Schimmeln zu verhindern.",
+    "Die Hausordnung gibt keine Angaben zur Häufigkeit der Lüftung, um Schimmeln zu vermeiden.",
+    "Die Hausordnung gibt keine Angaben zur Lüftung, um Schimmeln zu vermeiden.",
+    "Die Hausordnung gibt keine Angaben zur Lüftung, um Schimmeln zu verhindern."
+   ]
+  },
+  {
+   "number": 39,
+   "question": "Darf mein Besuch im Hof parken?",
+   "says": [
+    "Nicht, das Hof ist nicht genannt in der Hausordnung, also ist es nicht vorgeschrieben, das Hof zu parken.",
+    "Nein, das ist nicht erlaubt. Der Hof ist nicht als Parkplatz ausgewiesen, und es gibt keine Regelung, die den Parken im Hof erlaubt.",
+    "Nein, das ist nicht erlaubt. Der Hof ist kein Garten und kein Balkon, daher ist das Parken im Hof nicht gestattet.",
+    "Nicht, das Hof ist nicht als Parkplatz zugelassen.",
+    "Nein, das ist nicht erlaubt."
+   ]
+  },
+  {
+   "number": 40,
+   "question": "Wen rufe ich an, wenn am Wochenende Wasser durch die Decke kommt?",
+   "says": [
+    "Rufe den Eigentümer an, wenn am Wochenende Wasser durch die Decke kommt.",
+    "Rufe an die Waschmaschinen.",
+    "Rufe den Vermieter an, wenn am Wochenende Wasser durch die Decke kommt.",
+    "Rufe den Hauswart an, wenn am Wochenende Wasser durch die Decke kommt.",
+    "Rufe den Vermieter an, wenn am Wochenende Wasser durch die Decke kommt."
+   ]
+  }
+ ]
+}

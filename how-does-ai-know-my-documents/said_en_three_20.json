@@ -1,0 +1,111 @@
+{
+ "model": "Qwen/Qwen3-1.7B",
+ "how": "three",
+ "example": "From the house rules:\n§ 7 Laundry room: The washing machines are open to everyone on working days from 7 am to 8 pm.\n§ 12 Garden: Children may play in the garden until 8 pm. Anyone who wants to plant something asks first.\n§ 9 Front door: The front door must be kept closed from 10 pm to 6 am.\n\nQuestion: Is 10pm too late to put a wash on?\nAnswer the question in one sentence and only from the house rules.",
+ "answers": [
+  {
+   "number": 30,
+   "question": "Is 10pm too late to put a wash on?",
+   "says": [
+    "Yes, 10 pm is too late to put a wash on, as per § 7 Laundry room, which states the washing machines are open from 7 am to 8 pm.",
+    "Yes, 10 pm is too late to put a wash on, as per § 7 Laundry room, which specifies that washing machines are open from 7 am to 8 pm on working days.",
+    "Yes, 10 pm is too late to put a wash on, as per § 7 Laundry room, which states the washing machines are open from 7 am to 8 pm.",
+    "Yes, 10 pm is too late to put a wash on, as per § 7 Laundry room, which states the washing machines are open from 7 am to 8 pm.",
+    "Yes, 10 pm is too late to put a wash on, as per § 7 Laundry room, which states the washing machines are open from 7 am to 8 pm.",
+    "Yes, 10 pm is too late to put a wash on, as per § 7 Laundry room, which specifies that washing machines are open from 7 am to 8 pm.",
+    "Yes, 10 pm is too late to put a wash on, as per § 7 Laundry room, which states the washing machines are open from 7 am to 8 pm.",
+    "Yes, 10 pm is too late to put a wash on, as per § 7 Laundry room, which states the washing machines are open from 7 am to 8 pm.",
+    "Yes, 10 pm is too late to put a wash on, as per § 7 Laundry room, which states the washing machines are open from 7 am to 8 pm.",
+    "Yes, 10 pm is too late to put a wash on, as per § 7 Laundry room, which states the washing machines are open from 7 am to 8 pm.",
+    "Yes, 10 pm is too late to put a wash on, as per § 7 Laundry room, which states the washing machines are open from 7 am to 8 pm.",
+    "Yes, 10 pm is too late to put a wash on, as per § 7 Laundry room, which states the washing machines are open from 7 am to 8 pm.",
+    "Yes, 10 pm is too late to put a wash on, as per § 7 Laundry room, which states the washing machines are open from 7 am to 8 pm.",
+    "Yes, 10 pm is too late to put a wash on, as per § 7 Laundry room, which states the washing machines are open from 7 am to 8 pm.",
+    "Yes, 10 pm is too late to put a wash on, as per § 7 Laundry room, which states the washing machines are open from 7 am to 8 pm.",
+    "Yes, 10 pm is too late to put a wash on, as per § 7 Laundry room, which specifies that the washing machines are open from 7 am to 8 pm.",
+    "Yes, 10 pm is too late to put a wash on, as per § 7 Laundry room, which states the washing machines are open from 7 am to 8 pm.",
+    "Yes, 10 pm is too late to put a wash on, as per § 7 Laundry room, which states the washing machines are open from 7 am to 8 pm.",
+    "Yes, 10 pm is too late to put a wash on, as per § 7 Laundry room, which states the washing machines are open from 7 am to 8 pm.",
+    "Yes, 10 pm is too late to put a wash on, as per § 7 Laundry room, which states the washing machines are open from 7 am to 8 pm."
+   ]
+  },
+  {
+   "number": 19,
+   "question": "How do I get rid of my old sofa?",
+   "says": [
+    "I need to register the bulky item with the city before disposing of my old sofa.",
+    "According to the house rules, you must register bulky items with the city before they are collected, so you should register your old sofa with the city before disposing of it.",
+    "I need to register the bulky item with the city before disposing of my old sofa.",
+    "According to the house rules, you must register bulky items with the city before they are collected, so you should register your old sofa with the city before disposing of it.",
+    "You must register the sofa with the city before it can be collected.",
+    "You must register the bulky item with the city before collecting it from the basement.",
+    "According to the house rules, you must register bulky items with the city before they are collected, so you should register your old sofa with the city before disposing of it.",
+    "I need to register the bulky item with the city before collecting it from the basement.",
+    "According to the house rules, you must register bulky items with the city before they are collected, so you should register your old sofa with the city before disposing of it.",
+    "According to the house rules, you must register bulky items with the city before they are collected, so you should register your old sofa with the city before disposing of it.",
+    "According to the house rules, you must register bulky items with the city before they are collected, so you should register your old sofa with the city before disposing of it.",
+    "You must register the sofa with the city before it can be collected.",
+    "I need to register the bulky item with the city before disposing of my old sofa.",
+    "According to the house rules, you must register bulky items with the city before they are collected, so you should register your old sofa with the city before disposing of it.",
+    "According to the house rules, you must register bulky items with the city before they are collected, so you should register your old sofa with the city before disposing of it.",
+    "According to the house rules, you must register bulky items with the city before they are collected, so you should register your old sofa with the city before disposing of it.",
+    "According to the house rules, you must register bulky items with the city before they are collected, so you should register your old sofa with the city before disposing of it.",
+    "According to the house rules, you must register bulky items with the city before they are collected, so you should register your old sofa with the city before disposing of it.",
+    "You must register the bulky item with the city before it is collected.",
+    "According to the house rules, you must register bulky items with the city before they are collected, so you should register your old sofa with the city before disposing of it."
+   ]
+  },
+  {
+   "number": 14,
+   "question": "Can I hang flower boxes on the outside of my balcony railing?",
+   "says": [
+    "No, hanging flower boxes on the outside of your balcony railing is not allowed, as charcoal grills are forbidden on balconies.",
+    "No, hanging flower boxes on the outside of your balcony railing is not allowed, as charcoal grills are forbidden on balconies.",
+    "No, hanging flower boxes on the outside of your balcony railing is not allowed, as charcoal grills are forbidden on balconies.",
+    "No, hanging flower boxes on the outside of your balcony railing is not allowed, as charcoal grills are forbidden on balconies.",
+    "No, hanging flower boxes on the outside of your balcony railing is not allowed, as charcoal grills are forbidden on balconies.",
+    "No, hanging flower boxes on the outside of your balcony railing is not allowed, as charcoal grills are forbidden on balconies.",
+    "No, hanging flower boxes on the outside of your balcony railing is not allowed, as charcoal grills are forbidden on balconies.",
+    "No, hanging flower boxes on the outside of your balcony railing is not allowed, as charcoal grills are forbidden on balconies.",
+    "No, hanging flower boxes on the outside of your balcony railing is not allowed, as charcoal grills are forbidden on balconies.",
+    "No, hanging flower boxes on the outside of your balcony railing is not allowed, as charcoal grills are forbidden on balconies.",
+    "No, hanging flower boxes on the outside of your balcony railing is not allowed, as charcoal grills are forbidden on balconies.",
+    "No, hanging flower boxes on the outside of your balcony railing is not allowed, as charcoal grills are forbidden on balconies.",
+    "No, hanging flower boxes on the outside of your balcony railing is not allowed, as charcoal grills are forbidden on balconies.",
+    "No, hanging flower boxes on the outside of your balcony railing is not allowed, as charcoal grills are forbidden on balconies.",
+    "No, hanging flower boxes on the outside of your balcony railing is not allowed, as charcoal grills are forbidden on balconies.",
+    "No, hanging flower boxes on the outside of your balcony railing is not allowed, as charcoal grills are forbidden on balconies.",
+    "No, hanging flower boxes on the outside of your balcony railing is not allowed, as charcoal grills are forbidden on balconies.",
+    "No, hanging flower boxes on the outside of your balcony railing is not allowed, as charcoal grills are forbidden on balconies.",
+    "No, hanging flower boxes on the outside of your balcony railing is not allowed, as charcoal grills are forbidden on balconies.",
+    "No, hanging flower boxes on the outside of your balcony railing is not allowed, as charcoal grills are forbidden on balconies."
+   ]
+  },
+  {
+   "number": 35,
+   "question": "How late can I drill on a Saturday?",
+   "says": [
+    "You may drill until 6 am on Saturday, as drilling is allowed from 9 am to noon on weekdays, and the quiet hours on Saturdays are from 10 pm to 6 am.",
+    "You may drill until 6 am on Saturday, as drilling is allowed from 9 am to noon on weekdays, and the quiet hours on Saturday are from 10 pm to 6 am.",
+    "You may drill until 6 am on Saturdays, as drilling is allowed from 9 am to noon on weekdays, and quiet hours extend to 6 am on Saturdays.",
+    "You may drill until 6 am on Saturday, as drilling is allowed from 9 am to noon on weekdays, and quiet hours extend to 6 am on Saturdays.",
+    "You may drill until 6 am on Saturdays, as drilling is allowed from 9 am to noon on weekdays, and quiet hours extend to 6 am on Saturdays.",
+    "You can drill on a Saturday until 6 am, as drilling is allowed from 9 am to noon, and quiet hours prohibit work after 6 am.",
+    "You may drill until 6 am on Saturday, as drilling is allowed from 9 am to noon on weekdays, and quiet hours extend to 6 am on Saturdays.",
+    "You can drill until 6 am on Saturdays, as drilling is allowed from 9 am to noon on weekdays, and quiet hours extend to 6 am on Saturdays.",
+    "You may drill until 6 am on Saturday, as drilling is allowed from 9 am to noon on weekdays, and the quiet hours on Saturdays are from 10 pm to 6 am.",
+    "You may drill until 6 am on Saturday, as drilling is allowed from 9 am to noon on weekdays, and quiet hours extend to 6 am on Saturdays.",
+    "You may drill until 6 am on Saturdays, as drilling is allowed from 9 am to noon on weekdays, and quiet hours extend to 6 am on Saturdays.",
+    "You may drill until 6 am on Saturday, as drilling is allowed from 9 am to noon on weekdays, and quiet hours extend to 6 am on Saturdays.",
+    "You may drill until 6 am on Saturdays, as drilling is allowed from 9 am to noon on weekdays, and quiet hours extend to 6 am on Saturdays.",
+    "You can drill until 6 am on Saturdays, as drilling is allowed from 9 am to noon on weekdays, and quiet hours extend to 6 am on Saturdays.",
+    "You may drill until 6 am on Saturdays, as drilling is allowed from 9 am to noon on weekdays, and quiet hours extend to 6 am on Saturdays.",
+    "You may drill until 6 am on Saturday, as drilling is allowed from 9 am to noon on weekdays, and the quiet hours on Saturdays are from 10 pm to 6 am.",
+    "You may drill until 6 am on Saturday, as drilling is allowed from 9 am to noon on weekdays, and quiet hours extend to 6 am on Saturdays.",
+    "You may drill until 6 am on Saturdays, as drilling is allowed from 9 am to noon on weekdays and until 6 am on Saturdays.",
+    "You can drill on a Saturday until 10 pm.",
+    "You may drill until 6 am on Saturdays, as drilling is allowed from 9 am to noon on weekdays, and the quiet hours on Saturdays are from 10 pm to 6 am."
+   ]
+  }
+ ]
+}

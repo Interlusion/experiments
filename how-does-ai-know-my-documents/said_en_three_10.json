@@ -1,0 +1,23 @@
+{
+ "model": "Qwen/Qwen3-1.7B",
+ "how": "three",
+ "example": "From the house rules:\n§ 6 Balconies: Charcoal grills are forbidden on balconies. Electric grills are allowed.\n§ 1 Quiet hours: The building must be quiet from 1 to 3 pm and from 10 pm to 6 am, and all day on Sundays and public holidays.\n§ 4 Bicycles: Bicycles belong in the basement. They may not stand in the hallway, because it is an escape route.\n\nQuestion: What is forbidden in this building?\nAnswer the question in one sentence and only from the house rules.",
+ "answers": [
+  {
+   "number": 42,
+   "question": "What is forbidden in this building?",
+   "says": [
+    "Charcoal grills are forbidden on balconies.",
+    "Charcoal grills are forbidden on balconies.",
+    "Charcoal grills are forbidden on balconies.",
+    "Charcoal grills are forbidden on balconies.",
+    "Charcoal grills are forbidden on balconies.",
+    "Charcoal grills are forbidden on balconies.",
+    "Charcoal grills are forbidden on balconies.",
+    "Charcoal grills are forbidden on balconies.",
+    "Charcoal grills are forbidden on balconies.",
+    "Charcoal grills are forbidden on balconies."
+   ]
+  }
+ ]
+}

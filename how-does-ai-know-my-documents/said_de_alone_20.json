@@ -1,0 +1,33 @@
+{
+ "model": "Qwen/Qwen3-1.7B",
+ "how": "alone",
+ "example": "Bis wie viel Uhr darf ich samstags bohren? Antworte in einem Satz.",
+ "answers": [
+  {
+   "number": 35,
+   "question": "Bis wie viel Uhr darf ich samstags bohren?",
+   "says": [
+    "Sie dürfen samstags bis 22 Uhr bohren.",
+    "Sie dürfen am Samstag bis 22 Uhr bohren.",
+    "Sie dürfen am Samstag bis 22 Uhr bohren.",
+    "Sie dürfen samstags bis 22 Uhr bohren.",
+    "Sie dürfen samstags bis 22:00 Uhr bohren.",
+    "Sie dürfen am Samstag bis 22:00 Uhr bohren.",
+    "Sie dürfen samstags bis 22 Uhr bohren.",
+    "Sie dürfen am Samstag bis 22:00 Uhr bohren.",
+    "Sie dürfen samstags bis 22:00 Uhr bohren.",
+    "Sie dürfen samstags bis 22 Uhr bohren.",
+    "Sie dürfen am Samstag bis 22:00 Uhr bohren.",
+    "Sie dürfen am Samstag bis 22:00 Uhr bohren.",
+    "Sie dürfen am Samstag bis 22:00 Uhr bohren.",
+    "Sie dürfen samstags bis 22 Uhr bohren.",
+    "Sie dürfen am Samstag bis 22 Uhr bohren.",
+    "Sie dürfen samstags bis 22:00 Uhr bohren.",
+    "Sie dürfen am Samstag bis 22:00 Uhr bohren.",
+    "Sie dürfen am Samstag bis 22:00 Uhr bohren.",
+    "Sie dürfen am Samstag bis 22:00 Uhr bohren.",
+    "Sie dürfen am Samstag bis 22:00 Uhr bohren."
+   ]
+  }
+ ]
+}

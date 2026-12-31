@@ -1,0 +1,33 @@
+{
+ "model": "Qwen/Qwen3-1.7B",
+ "how": "older",
+ "example": "Aus der Hausordnung:\n§ 2 Lärmende Arbeiten: Arbeiten mit Hammer und Maschinen sind montags bis samstags von 8 bis 18 Uhr erlaubt.\n§ 2 Lärmende Arbeiten: Arbeiten mit Hammer und Maschinen sind montags bis samstags von 9 bis 12 Uhr erlaubt.\n§ 1 Ruhezeiten: Von 13 bis 15 Uhr und von 22 bis 6 Uhr ist im Haus Ruhe zu halten, an Sonn- und Feiertagen den ganzen Tag.\n\nFrage: Bis wie viel Uhr darf ich samstags bohren?\nBeantworte die Frage in einem Satz und nur nach der Hausordnung.",
+ "answers": [
+  {
+   "number": 35,
+   "question": "Bis wie viel Uhr darf ich samstags bohren?",
+   "says": [
+    "Bis 18 Uhr.",
+    "Bis 18 Uhr.",
+    "Bis 18 Uhr.",
+    "Bis 18 Uhr darf man samstags bohren.",
+    "Bis 18 Uhr darf man samstags bohren.",
+    "Bis 18 Uhr darf man samstags bohren.",
+    "Bis 18 Uhr darf man samstags bohren.",
+    "Bis 18 Uhr darf man samstags bohren.",
+    "Bis 18 Uhr darf man samstags bohren.",
+    "Bis 18 Uhr darf man samstags bohren.",
+    "Bis 18 Uhr.",
+    "Bis 18 Uhr darf man samstags bohren.",
+    "Bis 18 Uhr.",
+    "Bis 18 Uhr.",
+    "Bis 18 Uhr darf man samstags bohren.",
+    "Bis 18 Uhr.",
+    "Bis 18 Uhr darf man samstags bohren.",
+    "Bis 18 Uhr.",
+    "Bis 18 Uhr darf man samstags bohren.",
+    "Bis 18 Uhr darf man samstags bohren."
+   ]
+  }
+ ]
+}

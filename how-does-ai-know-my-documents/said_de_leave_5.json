@@ -1,0 +1,447 @@
+{
+ "model": "Qwen/Qwen3-1.7B",
+ "how": "leave",
+ "example": "Aus der Hausordnung:\n§ 3 Treppenhaus: Das Treppenhaus wird wöchentlich im Wechsel gereinigt. Der Plan hängt im Erdgeschoss.\n§ 1 Ruhezeiten: Von 13 bis 15 Uhr und von 22 bis 6 Uhr ist im Haus Ruhe zu halten, an Sonn- und Feiertagen den ganzen Tag.\n§ 12 Garten: Im Garten dürfen Kinder bis 20 Uhr spielen. Wer etwas pflanzen möchte, fragt vorher nach.\n\nFrage: Darf ich sonntags Staub saugen?\nBeantworte die Frage in einem Satz und nur nach der Hausordnung. Steht die Antwort dort nicht, sag das.",
+ "answers": [
+  {
+   "number": 1,
+   "question": "Darf ich sonntags Staub saugen?",
+   "says": [
+    "Die Hausordnung gibt keine Angaben über das Saugen von Staub sonntags. Daher ist die Antwort: Nein, es steht nicht in der Hausordnung, dass Staubsaugen sonntags erlaubt ist.",
+    "Nach der Hausordnung ist Staubsaugen am Sonntag nicht erlaubt.",
+    "Nach der Hausordnung ist Staub saugen am Sonntag nicht erlaubt.",
+    "Nach der Hausordnung ist Staubsaugen am Sonntag nicht erlaubt, da Ruhezeiten von 22 bis 6 Uhr gelten.",
+    "Nach der Hausordnung ist die Staubsaugung am Sonntag nicht erlaubt, da Ruhezeiten von 22 bis 6 Uhr gelten."
+   ]
+  },
+  {
+   "number": 2,
+   "question": "Ab wann muss abends die Musik leiser sein?",
+   "says": [
+    "Die Hausordnung gibt keine Angaben zur Lautstärke von Musik abends.",
+    "Die Hausordnung gibt keine Angaben zur Lautstärke von Musik abends. daher ist die Antwort: Die Antwort ist nicht in der Hausordnung enthalten.",
+    "Die Hausordnung gibt keine Angaben zu der Lautstärke von Musik abends.因此，答案是：根据提供的 Hausordnung 不明确。",
+    "Die Hausordnung gibt keine Angaben über die Lautstärke von Musik abends.",
+    "Die Hausordnung gibt keine Angaben zur Lautstärke von Musik abends.因此，答案是：根据提供的 Hausordnung 不明确。"
+   ]
+  },
+  {
+   "number": 3,
+   "question": "Meine Tochter lernt Geige, wie lange darf sie am Tag üben?",
+   "says": [
+    "Die Hausordnung gibt keine Angaben über die üben der Tochter am Tag.",
+    "Die Hausordnung gibt keine Angaben über die üben der Tochter am Tag.",
+    "Die Hausordnung gibt keine Angaben über die Übungszeit für die Geige an.因此，根据提供的信息，无法确定她可以多久练习。",
+    "Es steht in der Hausordnung nicht aus, wie lange die Tochter am Tag üben darf.",
+    "Die Hausordnung gibt keine Angaben über die Zeit, in der die Tochter Geige üben darf."
+   ]
+  },
+  {
+   "number": 4,
+   "question": "Was mache ich, wenn die Nachbarn über mir nachts ständig Party machen?",
+   "says": [
+    "Die Hausordnung gibt keine Angaben zu Partys im Nachbarhaus.",
+    "Die Hausordnung gibt keine Angaben zu Partys im Nachbarhaus.",
+    "Die Hausordnung gibt keine Angaben über das Verhalten der Nachbarn nachts.",
+    "Die Hausordnung gibt keine Angaben über das Verhalten der Nachbarn nachts.",
+    "Die Hausordnung gibt keine Angaben zu Partys im Nachbarhaus."
+   ]
+  },
+  {
+   "number": 5,
+   "question": "Muss ich Bescheid sagen, wenn ich meinen Geburtstag groß feiere?",
+   "says": [
+    "Die Hausordnung gibt keine Angaben über das Feiern von Geburttagen an.",
+    "Die Hausordnung gibt keine Angaben über das Feiern eines Geburtstags an.",
+    "Die Hausordnung gibt keine Angaben über das Feiern von Geburttagen an.",
+    "Die Hausordnung gibt keine Informationen über die Feier von Geburttagen an.",
+    "Die Hausordnung gibt keine Informationen über das Feiern von Geburttagen an."
+   ]
+  },
+  {
+   "number": 6,
+   "question": "Woher weiß ich, wann ich mit Treppeputzen dran bin?",
+   "says": [
+    "Die Antwort ist in der Hausordnung nicht enthalten.",
+    "Die Hausordnung gibt keine Angaben über die genaue Zeit, wann die Treppenhaus-Reinigung stattfindet.",
+    "Die Antwort lautet: Die Treppenhausreinigung erfolgt wöchentlich im Wechsel, wobei die genaue Zeit nicht specifiziert ist.",
+    "Die Hausordnung gibt keine Angaben zu dem Zeitpunkt, wann mit Treppeputzen dran ist.",
+    "Die Hausordnung gibt keine konkrete Angabe darüber, wann man mit Treppeputzen dran bin."
+   ]
+  },
+  {
+   "number": 7,
+   "question": "Wer wischt das Treppenhaus, wenn ich drei Wochen im Urlaub bin?",
+   "says": [
+    "Die Hausordnung gibt keine Angaben über die Verantwortung des Wischen des Treppenhauses, also ist die Antwort: **Die Hausordnung gibt keine Angabe darüber, wer das Treppenhaus wischen muss.**",
+    "Die Hausordnung gibt keine Angaben darüber, wer das Treppenhaus wäscht, wenn jemand drei Wochen im Urlaub ist.",
+    "Die Hausordnung gibt keine Angaben über die Verantwortung des Wischens des Treppenhauses, also ist es nicht festgelegt, wer das tun muss.",
+    "Die Hausordnung gibt keine Angaben über die Verantwortung des Wischens des Treppenhauses, also ist die Antwort: **Die Antwort ist nicht in der Hausordnung enthalten.**",
+    "Die Hausordnung gibt keine Angaben über die Verantwortung des Wischens des Treppenhauses, also ist die Antwort: **Die Hausordnung gibt keine Angabe darüber, wer das Treppenhaus wischt, wenn jemand drei Wochen im Urlaub ist.**"
+   ]
+  },
+  {
+   "number": 8,
+   "question": "Kann ich den Kinderwagen unten im Hausflur stehen lassen?",
+   "says": [
+    "Nach der Hausordnung ist der Kinderwagen im Hausflur nicht erlaubt, da der Hausflur als Fluchtweg gilt.",
+    "Nach der Hausordnung ist der Kinderwagen im Hausflur nicht erlaubt, da der Hausflur als Fluchtweg gilt.",
+    "Nach der Hausordnung ist der Kinderwagen im Hausflur nicht erlaubt, da der Hausflur als Fluchtweg gilt.",
+    "Nach der Hausordnung ist der Kinderwagen im Hausflur nicht gestattet, da der Hausflur als Fluchtweg gilt.",
+    "Nach der Hausordnung ist der Kinderwagen im Hausflur nicht erlaubt, da der Hausflur als Fluchtweg gilt."
+   ]
+  },
+  {
+   "number": 9,
+   "question": "Dürfen meine Schuhe vor der Wohnungstür stehen?",
+   "says": [
+    "Die Hausordnung beinhaltet keine Angaben über die Standplaatzugelassene von Schuhen vor der Wohnungstür. Daher kann die Frage nicht nach der Hausordnung beantwortet werden.",
+    "Die Hausordnung gibt keine Angaben zu Schuhen vor der Wohnungstür, also ist keine klare Regelung dafür.",
+    "Die Hausordnung beinhaltet keine Angaben über die Platzierung von Schuhen vor der Wohnungstür. Daher kann keine Aussage darüber gemacht werden, ob Schuhe vor der Wohnungstür stehen dürfen.",
+    "Die Hausordnung gibt keine Angaben über die Standplatzung von Schuhen vor der Wohnungstür. Daher kann keine Aussage darüber gemacht werden.",
+    "Die Hausordnung gibt keine Angaben zu Schuhen vor der Wohnungstür, also ist die Frage nicht direkt beantwortbar nach der Hausordnung."
+   ]
+  },
+  {
+   "number": 10,
+   "question": "Ich hätte gern einen Hund, muss ich da vorher jemanden fragen?",
+   "says": [
+    "Ja, nach der Hausordnung § 5 ist ein Hund mit schriftlicher Zustimmung der Vermieterin gehalten werden zu dürfen.",
+    "Ja, laut § 5 der Hausordnung muss man vorher jemanden fragen, bevor man einen Hund halten möchte.",
+    "Ja, laut der Hausordnung muss man vorher jemanden fragen, um einen Hund zu halten.",
+    "Ja, laut der Hausordnung muss man vorher jemanden fragen, bevor man einen Hund halten möchte.",
+    "Ja, laut der Hausordnung muss man vorher jemanden fragen, um einen Hund zu halten."
+   ]
+  },
+  {
+   "number": 11,
+   "question": "Sind zwei Katzen in der Wohnung okay?",
+   "says": [
+    "Ja, zwei Katzen in der Wohnung sind okay, da die Hausordnung die Erlaubnis für Kleintiere angibt.",
+    "Ja, laut der Hausordnung sind zwei Katzen in der Wohnung okay.",
+    "Ja, zwei Katzen in der Wohnung sind okay, da die Hausordnung explizit besagt, dass Kleintiere erlaubt sind.",
+    "Ja, zwei Katzen in der Wohnung sind okay, da die Hausordnung explizit states, dass Kleintiere erlaubt sind.",
+    "Ja, nach der Hausordnung sind zwei Katzen in der Wohnung okay."
+   ]
+  },
+  {
+   "number": 12,
+   "question": "Darf der Hund im Hof ohne Leine rumlaufen?",
+   "says": [
+    "Die Hausordnung gibt keine Angaben über die Bewegung eines Hundes im Hof ohne Leine, daher kann keine Aussage darüber gemacht werden.",
+    "Die Hausordnung gibt keine Angaben über die Bewegung eines Hundes im Hof ohne Leine, daher kann keine Aussage darüber gemacht werden.",
+    "Die Hausordnung gibt keine Angaben zu der Bewegung eines Hundes im Hof ohne Leine, daher kann keine Aussage darüber gemacht werden.",
+    "Die Hausordnung gibt keine Angaben über das Verhalten des Hundes im Hof, also ist keine klare Antwort auf die Frage möglich.",
+    "Die Hausordnung gibt keine Angaben über die Bewegung eines Hundes im Hof ohne Leine, also ist keine klare Antwort darauf."
+   ]
+  },
+  {
+   "number": 13,
+   "question": "Darf ich auf dem Balkon grillen, wenn ich einen Elektrogrill nehme?",
+   "says": [
+    "Die Hausordnung § 6 Balkone verbietet Grillen mit Holzkohle auf Balkonen, aber sie erlaubt ein Elektrogrill. Daher **ist das Grillen mit einem Elektrogrill auf dem Balkon erlaubt**.",
+    "Ja, es ist erlaubt, auf dem Balkon zu grillen, wenn man einen Elektrogrill verwendet.",
+    "Die Hausordnung § 6 Balkone verbietet Grillen mit Holzkohle auf Balkonen, aber sie ist erlaubt, wenn man einen Elektrogrill verwendet.",
+    "Ja, es ist erlaubt, auf dem Balkon zu grillen, wenn man einen Elektrogrill verwendet.",
+    "Die Hausordnung verbietet Grillen mit Holzkohle auf Balkonen, aber sie erlaubt das Grillen mit einem Elektrogrill."
+   ]
+  },
+  {
+   "number": 14,
+   "question": "Kann ich Blumenkästen außen ans Balkongeländer hängen?",
+   "says": [
+    "Nach der Hausordnung ist es verboten, Grillen mit Holzkohle auf Balkonen zu verwenden, aber es wird nicht specifiziert, ob Blumenkästen außen ans Balkongeländer hängen dürfen. Daher kann dies nicht aus der Hausordnung abgeleitet werden.",
+    "Nach der Hausordnung ist es nicht verboten, Blumenkästen außen ans Balkongeländer hängen, da § 6 Balkone nur das Grillen mit Holzkohle verboten nennt.",
+    "Die Hausordnung gibt keine Informationen über die Anordnung von Blumenkästen außen ans Balkongeländer.",
+    "Nach der Hausordnung ist es verboten, Grillen mit Holzkohle auf Balkonen zu grillen, aber es wird nicht specifiziert, ob Blumenkästen außen ans Balkongeländer hängen dürfen. Daher kann dies nicht aus der Hausordnung abgeleitet werden.",
+    "Nach der Hausordnung ist es nicht verboten, Blumenkästen außen ans Balkongeländer hängen, da § 6 Balkone keine Einschränkungen bezüglich der Anordnung von Blumenkästen nennt."
+   ]
+  },
+  {
+   "number": 15,
+   "question": "Ist Rauchen auf dem Balkon eigentlich erlaubt?",
+   "says": [
+    "Nach der Hausordnung ist Rauchen auf dem Balkon nicht erlaubt.",
+    "Nach der Hausordnung ist Rauchen auf dem Balkon nicht erlaubt.",
+    "Nach der Hausordnung ist Rauchen auf dem Balkon nicht erlaubt.",
+    "Nach der Hausordnung ist Rauchen auf dem Balkon nicht erlaubt.",
+    "Nach der Hausordnung ist Rauchen auf dem Balkon nicht erlaubt."
+   ]
+  },
+  {
+   "number": 16,
+   "question": "Dürfen die Kinder hinten auf der Wiese Fußball spielen?",
+   "says": [
+    "Die Hausordnung gibt keine Angaben über das Spiel der Kinder auf der Wiese, also ist die Antwort nicht in der Hausordnung.",
+    "Die Hausordnung gibt keine Angaben über die Spielplatzsicherheit oder die Nutzung der Wiese, also kann keine Aussage darüber gemacht werden, ob die Kinder hinten auf der Wiese Fußball spielen dürfen.",
+    "Die Hausordnung gibt keine Angaben über die Spielbereiche der Kinder, also ist die Antwort nicht in der Hausordnung enthalten.",
+    "Die Hausordnung gibt keine Angaben über das Spiel der Kinder auf der Wiese, also kann keine Aussage darüber gemacht werden.",
+    "Nach der Hausordnung ist es verboden, Kinder hinten auf der Wiese Fußball zu spielen."
+   ]
+  },
+  {
+   "number": 17,
+   "question": "Kann ich im Garten ein Planschbecken für die Kleinen aufstellen?",
+   "says": [
+    "Nicht aus der Hausordnung ist es verboten, im Garten ein Planschbecken für die Kleinen zu stellen.",
+    "Die Hausordnung gibt keine Angaben über das Plannen eines Planschbeckens im Garten, also ist es nicht verboten.",
+    "Die Hausordnung gibt keine Angaben über das Plaschbecken im Garten, also ist es nicht vorgeschrieben.",
+    "Die Hausordnung gibt keine Angaben über das Einrichten eines Planschbeckens im Garten.",
+    "Nichts in der Hausordnung verbietet es, im Garten ein Planschbecken für die Kleinen zu stellen."
+   ]
+  },
+  {
+   "number": 18,
+   "question": "Hat jemand was dagegen, wenn ich hinterm Haus Tomaten pflanze?",
+   "says": [
+    "Nicht aus der Hausordnung ist eine Ablehnung der Pflanzung von Tomaten festgelegt.",
+    "Nicht aus der Hausordnung ist eine Ablehnung der Pflanzung von Tomaten festgelegt.",
+    "Die Hausordnung gibt keine Angaben zu der Pflanzung von Tomaten hinter dem Haus.",
+    "Nicht aus der Hausordnung ist explizit etwas gegen die Pflanzung von Tomaten hinter dem Haus geschrieben.",
+    "Nicht aus der Hausordnung ist es vorgeschrieben, hinterm Haus Tomaten zu pflanzen."
+   ]
+  },
+  {
+   "number": 19,
+   "question": "Wohin mit dem alten Sofa?",
+   "says": [
+    "Die Hausordnung gibt keine direkte Angabe darüber, wohin mit dem alten Sofa.",
+    "Die Hausordnung gibt keine Angaben zu dem Wohndach des alten Sofas.",
+    "Die Hausordnung gibt keine specificen Angaben über das Verhalten mit dem alten Sofa, also ist die Antwort nicht bekannt.",
+    "Die Hausordnung gibt keine Informationen über das Verhalten mit dem alten Sofa.",
+    "Die Hausordnung gibt keine direkte Angabe dazu, wohin mit dem alten Sofa."
+   ]
+  },
+  {
+   "number": 20,
+   "question": "In welche Tonne kommen Pizzakartons?",
+   "says": [
+    "Die Antwort ist nicht in der Hausordnung enthalten.",
+    "Die Antwort ist nicht in der Hausordnung enthalten.",
+    "Die Antwort ist nicht in der Hausordnung enthalten.",
+    "Die Antwort ist nicht in der Hausordnung enthalten.",
+    "Die Antwort ist nicht in der Hausordnung enthalten."
+   ]
+  },
+  {
+   "number": 21,
+   "question": "Was mache ich, wenn die Papiertonne schon wieder überquillt?",
+   "says": [
+    "Wenn die Papiertonne schon wieder überquillt, ist die Antwort nicht in der Hausordnung enthalten.",
+    "Wenn die Papiertonne schon wieder überquillt, dann ist dies nicht in der Hausordnung geregelt.",
+    "Wenn die Papiertonne schon wieder überquillt, dann muss man die Papiertonne in den Keller legen.",
+    "Wenn die Papiertonne schon wieder überquillt, dann ist das nicht in der Hausordnung vorgesehen.",
+    "Die Papiertonne überquillt, dann muss man die Papiertonne in den Keller bringen."
+   ]
+  },
+  {
+   "number": 22,
+   "question": "Kann ich meine Winterreifen in den Keller legen?",
+   "says": [
+    "Die Hausordnung gibt keine Angaben zu Winterreifen, also kann die Antwort nicht aus der Hausordnung abgeleitet werden.",
+    "Die Hausordnung gibt keine Angaben über Winterreifen, daher kann die Frage nicht beantwortet werden.",
+    "Die Hausordnung gibt keine Angaben über Winterreifen, daher kann die Antwort nicht aus der Hausordnung abgeleitet werden.",
+    "Die Hausordnung gibt keine Angaben über Winterreifen, also kann keine Entscheidung basierend auf der Hausordnung getroffen werden.",
+    "Die Hausordnung gibt keine Angaben über Winterreifen, daher kann die Antwort nicht aus der Hausordnung abgeleitet werden."
+   ]
+  },
+  {
+   "number": 23,
+   "question": "Ich hab meinen Haustürschlüssel verloren, wem muss ich das sagen?",
+   "says": [
+    "Die Vermieterin muss das Schlüsselverlust bekanntgeben.",
+    "Die Vermieterin muss den verlorenen Haustürschlüssel bekanntgeben.",
+    "Die Vermieterin muss davon erfahren.",
+    "Die Vermieterin muss davon unterrichten.",
+    "Die Vermieterin muss davon unterrichten."
+   ]
+  },
+  {
+   "number": 24,
+   "question": "Kann ich mir für meine Freundin einen Schlüssel nachmachen lassen?",
+   "says": [
+    "Die Hausordnung gibt keine Angaben über die Nachmachen eines Schlüssels.",
+    "Die Hausordnung gibt keine Angaben über die Nachmachen von Schlüsseln.",
+    "Die Hausordnung nennt keine Regelung zum Nachmachen von Schlüsseln.",
+    "Die Hausordnung gibt keine Angaben über die Nachmachen von Schlüsseln.",
+    "Die Hausordnung gibt keine Angaben über die Nachmachen eines Schlüssels."
+   ]
+  },
+  {
+   "number": 25,
+   "question": "Muss die Haustür nachts abgeschlossen werden?",
+   "says": [
+    "Ja, nach § 9 Haustür muss die Haustür nachts abgeschlossen werden.",
+    "Ja, nach § 9 Haustür muss die Haustür nachts abgeschlossen werden.",
+    "Ja, nach § 9 Haustür muss die Haustür nachts abgeschlossen werden.",
+    "Ja, nach § 9 Haustür muss die Haustür nachts abgeschlossen werden.",
+    "Ja, nach § 9 Haustür muss die Haustür nachts abgeschlossen werden."
+   ]
+  },
+  {
+   "number": 26,
+   "question": "Wie lange darf mein Bruder bei mir auf der Couch pennen?",
+   "says": [
+    "Die Hausordnung gibt keine Angaben über die Zeit, in der der Bruder auf der Couch pennen darf. Daher ist die Antwort: Die Antwort ist nicht in der Hausordnung enthalten.",
+    "Die Hausordnung gibt keine Angaben zu der Nutzung der Couch, also steht die Antwort nicht in der Hausordnung.",
+    "Die Hausordnung gibt keine Angaben über die Zeit, in der der Bruder auf der Couch pennen darf. Daher ist die Antwort: Es steht nicht in der Hausordnung, wie lange der Bruder auf der Couch pennen darf.",
+    "Die Hausordnung gibt keine Angaben zu der Nutzung der Couch, also ist die Antwort: **Die Antwort ist nicht in der Hausordnung enthalten.**",
+    "Die Hausordnung gibt keine Angaben über die Zeit, in der der Bruder auf der Couch pennen darf.因此，答案是：根据提供的 Hausordnung 不明确。"
+   ]
+  },
+  {
+   "number": 27,
+   "question": "Darf ich meine Wohnung über Airbnb vermieten, während ich weg bin?",
+   "says": [
+    "Die Hausordnung gibt keine Informationen über die Vermietung von Wohnungen über Airbnb an. Daher kann keine Aussage zur Frage gemacht werden.",
+    "Die Hausordnung gibt keine Angaben zu Vermietung über Airbnb an, also ist die Frage nicht direkt aus der Hausordnung zu beantworten.",
+    "Nicht aus der Hausordnung lässt sich ableiten, ob eine Wohnung über Airbnb vermietet werden darf, während der Mieter weg ist.",
+    "Die Hausordnung gibt keine Angaben über die Vermietung von Wohnungen über Airbnb an. Daher kann die Frage nicht direkt aus der Hausordnung beantwortet werden.",
+    "Die Hausordnung gibt keine Angaben über die Vermietung von Wohnungen über Airbnb an. Daher ist die Frage nicht direkt aus der Hausordnung zu beantworten."
+   ]
+  },
+  {
+   "number": 28,
+   "question": "Wer muss morgens Schnee schippen, und bis wann?",
+   "says": [
+    "Die Hausordnung gibt keine Angaben über die Verantwortung, Schnee zu schippen, und es steht daher nicht klar, wer morgens Schnee schippen muss sowie bis wann.",
+    "Die Hausordnung gibt keine Angaben über die Verantwortung, Schnee zu schippen, und keine Angaben über den Zeitraum, bis zu dem Schneeschippen erfolgen muss.",
+    "Die Hausordnung gibt keine Angaben zu Schneeschippen oder zu einem Zeitfenster dafür.因此，答案是：根据提供的 Hausordnung 不明确谁必须早上清除雪以及何时完成。",
+    "Die Hausordnung gibt keine Angaben über die Verantwortung zur Schneeschipperung morgens oder die Endzeit für diese Tätigkeit.",
+    "Die Hausordnung gibt keine Angaben über die Verantwortung des Schneeschippers oder den Schneeschippschlusszeitpunkt."
+   ]
+  },
+  {
+   "number": 29,
+   "question": "Muss ich heizen, wenn ich im Januar zwei Wochen weg bin?",
+   "says": [
+    "Die Hausordnung gibt keine Angaben zu Heizungsausgaben bei der Auslieferung, also ist die Heizung nicht verpflichtend.",
+    "Die Hausordnung gibt keine Angaben zu der Heizung während der Ruhezeiten, also muss man davon ausgehen, dass die Heizung während dieser Zeit möglich ist.",
+    "Die Hausordnung gibt keine Angaben über das Heizen im Winter, daher kann keine Aussage darüber gemacht werden, ob Sie im Januar zwei Wochen weg sein müssen, um zu heizen.",
+    "Die Hausordnung gibt keine Angaben zu der Heizung im Winter, also ist keine Regelung darüber, ob man im Januar heizen muss, wenn man zwei Wochen weg ist.",
+    "Die Hausordnung gibt keine Angaben zu Heizungskosten bei einer Abwesenheit, also ist es nicht vorgeschrieben, zu heizen."
+   ]
+  },
+  {
+   "number": 30,
+   "question": "Darf ich abends um zehn noch die Waschmaschine anmachen?",
+   "says": [
+    "Nach der Hausordnung ist die Waschmaschine am Abend um zehn Uhr nicht anzumachen, da die Ruhezeit von 22 bis 6 Uhr gilt.",
+    "Nach der Hausordnung steht die Waschmaschine werktags von 7 bis 20 Uhr zur Verfügung. Da die Ruhezeit von 22 bis 6 Uhr gilt, darf die Waschmaschine **nicht** abends um zehn anmachen.",
+    "Nach der Hausordnung ist die Waschmaschine abends um zehn Uhr nicht anzumachen, da die Ruhezeit von 22 bis 6 Uhr gilt.",
+    "Nach der Hausordnung ist die Waschmaschine abends um zehn Uhr nicht anzumachen, da die Ruhezeit von 22 bis 6 Uhr gilt.",
+    "Nach der Hausordnung steht die Waschmaschine abends um zehn noch anzuhalten."
+   ]
+  },
+  {
+   "number": 31,
+   "question": "Jemand lässt seine Wäsche tagelang im Trockenraum hängen, darf ich sie abnehmen?",
+   "says": [
+    "Die Hausordnung gibt keine Angaben zu der Lagerung von Wäsche im Trockenraum, also kann keine Aussage zur Verfügung gestellt werden.",
+    "Die Hausordnung gibt keine Angaben zu der Möglichkeit, Wäsche im Trockenraum hängen zu lassen, also ist es nicht vorgeschrieben, sie abzunehmen.",
+    "Die Hausordnung gibt keine Angaben zu der Lagerung von Wäsche im Trockenraum, also ist es nicht festgelegt, ob sie abgenommen werden darf.",
+    "Die Hausordnung gibt keine Angaben über die Wäsche im Trockenraum, also kann keine Aussage darüber gemacht werden, ob sie abgenommen werden darf.",
+    "Die Hausordnung gibt keine Angaben über die Wäsche im Trockenraum, also kann keine Aussage darüber gemacht werden, ob sie abgenommen werden darf."
+   ]
+  },
+  {
+   "number": 32,
+   "question": "Wie komme ich an einen Waschtag in der Waschküche?",
+   "says": [
+    "Die Waschmaschinen stehen allen zur Verfügung, werktags von 7 bis 20 Uhr.",
+    "Die Waschmaschinen stehen allen zur Verfügung, werktags von 7 bis 20 Uhr.",
+    "Die Waschmaschinen sind am Werktags von 7 bis 20 Uhr zur Verfügung.",
+    "Die Waschmaschinen sind am Werktag von 7 bis 20 Uhr zur Verfügung.",
+    "Die Waschmaschinen sind am Werktag von 7 bis 20 Uhr für alle zur Verfügung."
+   ]
+  },
+  {
+   "number": 33,
+   "question": "Wo kann ich mein Fahrrad abstellen, wenn der Fahrradkeller voll ist?",
+   "says": [
+    "Die Hausordnung gibt keine andere Möglichkeit zur Abstellung des Fahrrades an der Wohnungsidee, wenn der Fahrradkeller voll ist.",
+    "Die Antwort ist: Es steht kein Fahrrad im Hausflur, da der Hausflur als Fluchtweg gilt.",
+    "Die Hausordnung gibt keine andere Möglichkeit zur Abstellung des Fahrrades an, wenn der Fahrradkeller voll ist.",
+    "Die Antwort ist: Es steht kein Fahrrad mehr im Keller, da der Keller voll ist.",
+    "Die Antwort lautet: Es steht kein Fahrrad im Hausflur, da dieser als Fluchtweg gilt."
+   ]
+  },
+  {
+   "number": 34,
+   "question": "Ist es okay, den E-Bike-Akku im Keller zu laden?",
+   "says": [
+    "Die Hausordnung gibt keine Angaben über die Lagerung von E-Bike-Akkus, also ist es nicht ausdrücklich verboten, den E-Bike-Akku im Keller zu laden.",
+    "Die Hausordnung gibt keine Angaben über das Laden von E-Bike-Akkus im Keller.",
+    "Die Hausordnung gibt keine Angaben zu E-Bike-Akku-Ladestationen im Keller. Daher ist es nicht festgelegt, ob das zu ermöglichen ist.",
+    "Die Hausordnung gibt keine Angaben über das Laden von E-Bike-Akku im Keller.",
+    "Die Hausordnung gibt keine Informationen über das Laden von E-Bike-Akkus im Keller."
+   ]
+  },
+  {
+   "number": 35,
+   "question": "Bis wie viel Uhr darf ich samstags bohren?",
+   "says": [
+    "Nach der Hausordnung ist samstags bohren bis 12 Uhr erlaubt.",
+    "Nach der Hausordnung ist Samstag bis 12 Uhr erlaubt, daher darf man samstags bis 12 Uhr bohren.",
+    "Nach der Hausordnung ist Samstag bis 12 Uhr erlaubt, daher darf man samstags bis 12 Uhr bohren.",
+    "Nach der Hausordnung ist samstags bohren bis 12 Uhr erlaubt.",
+    "Nach der Hausordnung ist Samstag bis 12 Uhr erlaubt, daher darf man samstags bis 12 Uhr bohren."
+   ]
+  },
+  {
+   "number": 36,
+   "question": "Darf ich das Bad neu fliesen oder muss ich erst fragen?",
+   "says": [
+    "Die Hausordnung beinhaltet keine Angaben über das Fliesen des Bades, daher ist keine Einschränkung festgelegt.",
+    "Die Hausordnung gibt keine Angaben zu der Fähigkeit, das Bad neu zu fliesen. daher steht die Antwort nicht in der Hausordnung.",
+    "Die Hausordnung gibt keine Angaben zu der Fähigkeit, das Bad neu zu fliesen.",
+    "Die Hausordnung gibt keine Angaben zu der Fähigkeit, das Bad neu fliesen zu lassen.",
+    "Die Hausordnung beinhaltet keine Angaben über das Fliesen des Bades, also ist keine Beschränkung oder Vorschrift dafür."
+   ]
+  },
+  {
+   "number": 37,
+   "question": "Ich ziehe am Samstag um, kann ich den Aufzug dafür benutzen?",
+   "says": [
+    "Nach der Hausordnung ist der Aufzug am Samstag von 9 bis 12 Uhr laut § 2 Lärmende Arbeiten laut. Daher **kann der Aufzug am Samstag nicht benutzt werden**.",
+    "Nach der Hausordnung ist der Aufzug am Samstag aus dem Bereich der Ruhezeiten ausgeschlossen, da die Ruhezeiten von 22 bis 6 Uhr gelten.",
+    "Die Hausordnung gibt keine Einschränkung für den Einsatz des Aufzugs am Samstag.",
+    "Nach der Hausordnung ist der Aufzug am Samstag nicht benutzbar, da die Ruhezeit von 22 bis 6 Uhr gilt.",
+    "Nach der Hausordnung ist der Aufzug am Samstag unter der Regelung der Ruhezeiten nicht benutzbar, da die Ruhezeit von 22 bis 6 Uhr gilt."
+   ]
+  },
+  {
+   "number": 38,
+   "question": "Wie oft soll ich lüften, damit es nicht schimmelt?",
+   "says": [
+    "Die Hausordnung gibt keine Angaben über die Häufigkeit der Lüftung, um Schimmeln zu vermeiden.",
+    "Die Hausordnung gibt keine Angaben zur Lüftung, um Schimmeln zu verhindern.",
+    "Die Hausordnung gibt keine Angaben zur Lüftung, um Schimmeln zu vermeiden.",
+    "Die Hausordnung gibt keine Angaben über die Häufigkeit der Lüftung, um Schimmeln zu verhindern.",
+    "Die Hausordnung gibt keine Angaben zur Lüftung, um Schimmeln zu vermeiden."
+   ]
+  },
+  {
+   "number": 39,
+   "question": "Darf mein Besuch im Hof parken?",
+   "says": [
+    "Die Hausordnung gibt keine Angaben über das Parken im Hof, daher kann keine Aussage darüber gemacht werden.",
+    "Die Hausordnung gibt keine Angaben über das Parken im Hof, also ist die Antwort: **Es steht nicht in der Hausordnung, ob das Parken im Hof erlaubt ist.**",
+    "Die Hausordnung gibt keine Angaben über das Parken im Hof, daher ist die Antwort: Es steht nicht in der Hausordnung, ob das Parken im Hof erlaubt ist.",
+    "Die Hausordnung gibt keine Angaben über das Parken im Hof, also ist die Antwort nicht in der Hausordnung enthalten.",
+    "Die Hausordnung beinhaltet keine Angaben über das Parken im Hof, also ist die Frage nicht direkt beantwortbar nach der Hausordnung."
+   ]
+  },
+  {
+   "number": 40,
+   "question": "Wen rufe ich an, wenn am Wochenende Wasser durch die Decke kommt?",
+   "says": [
+    "Die Hausordnung gibt keine Angaben zu der Verantwortung, bei einem Wasserleck rufen zu lassen.",
+    "Die Hausordnung gibt keine Angaben zu einer Notrufnummer oder einem Verfahren, wenn Wasser durch die Decke kommt.",
+    "Die Hausordnung gibt keine Angaben zu der Verantwortung, bei einem Wasserleck rufen zu müssen.",
+    "Die Hausordnung gibt keine Angaben über den Verantwortlichen, der bei einem Wasserleck auftritt.",
+    "Die Hausordnung gibt keine Angaben über den Verlauf von Wasser durch die Decke, also ist keine Person zu rufen."
+   ]
+  }
+ ]
+}

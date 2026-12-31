@@ -22,6 +22,7 @@ Scripts, results and small models behind the posts on [Interlusion's blog](https
 | How does a language model learn? | [`how-does-a-language-model-learn`](how-does-a-language-model-learn/) | 26 February 2027 |
 | Why does AI make things up? | [`why-does-ai-make-things-up`](why-does-ai-make-things-up/) | 5 March 2027 |
 | Why does AI forget? | [`why-does-ai-forget`](why-does-ai-forget/) | 12 March 2027 |
+| How does AI know my documents? | [`how-does-ai-know-my-documents`](how-does-ai-know-my-documents/) | 16 March 2027 |
 | What is an AI agent? | [`what-is-an-ai-agent`](what-is-an-ai-agent/) | 19 March 2027 |
 | Where does my data go? | [`where-does-my-data-go`](where-does-my-data-go/) | 25 March 2027 |
 

@@ -1,0 +1,447 @@
+{
+ "model": "Qwen/Qwen3-1.7B",
+ "how": "three",
+ "example": "From the house rules:\n§ 3 Stairwell: Tenants take weekly turns cleaning the stairwell. The schedule hangs on the ground floor.\n§ 7 Laundry room: The washing machines are open to everyone on working days from 7 am to 8 pm.\n§ 1 Quiet hours: The building must be quiet from 1 to 3 pm and from 10 pm to 6 am, and all day on Sundays and public holidays.\n\nQuestion: Can I vacuum on Sundays?\nAnswer the question in one sentence and only from the house rules.",
+ "answers": [
+  {
+   "number": 1,
+   "question": "Can I vacuum on Sundays?",
+   "says": [
+    "No, you cannot vacuum on Sundays according to the house rules.",
+    "No, you cannot vacuum on Sundays according to the house rules.",
+    "Yes, you can vacuum on Sundays, as the building's quiet hours do not apply on Sundays.",
+    "Yes, you can vacuum on Sundays, as the building's quiet hours do not apply on Sundays.",
+    "No, you cannot vacuum on Sundays according to the house rules."
+   ]
+  },
+  {
+   "number": 2,
+   "question": "What time do I have to turn my music down at night?",
+   "says": [
+    "You must turn your music down by 10 pm to comply with the quiet hours rule.",
+    "You must turn your music down by 6 am to comply with Quiet hours.",
+    "You must turn your music down by 6 am to comply with Quiet hours.",
+    "You must turn your music down by 6 am to comply with quiet hours.",
+    "You must turn your music down by 6 am to comply with Quiet hours."
+   ]
+  },
+  {
+   "number": 3,
+   "question": "My daughter's learning the violin, how long can she practise each day?",
+   "says": [
+    "My daughter can practise the violin as long as she wants, but she must ask first and cannot practice during quiet hours (1–3 pm and 10 pm–6 am) or noisy work hours (9 am–12 pm, Monday–Saturday).",
+    "My daughter can practise the violin as long as she wants, but she must ask first and cannot practice during quiet hours (1–3 pm and 10 pm–6 am) or noisy work hours (9 am–12 pm, Monday–Saturday).",
+    "My daughter can practise the violin as long as she wants, but she must ask first and cannot play in the garden after 8 pm.",
+    "My daughter can practise the violin up to 8 pm, but must ask first and cannot do so during quiet hours (1–3 pm and 10 pm–6 am), and must not use hammers or machines during noisy work hours (9 am–12 pm).",
+    "My daughter can practise the violin up to 8 pm, but must ask first to plant something, and cannot be noisy from 1 to 3 pm or 10 pm to 6 am."
+   ]
+  },
+  {
+   "number": 4,
+   "question": "What can I do if my upstairs neighbours keep partying at night?",
+   "says": [
+    "If your upstairs neighbours keep partying at night, you can report their violation of § 1 Quiet hours, as it prohibits noise from 10 pm to 6 am, including nighttime activities.",
+    "If your upstairs neighbours keep partying at night, you can report their behavior to the building management, as the quiet hours rule prohibits noise from 10 pm to 6 am, including night-time activities.",
+    "If your upstairs neighbours keep partying at night, you can report them to the building management according to § 3 Stairwell, as they are responsible for cleaning the stairwell, and § 1 Quiet hours prohibit noise from 10 pm to 6 am.",
+    "If your upstairs neighbours keep partying at night, you can report their violation of § 1 Quiet hours, as it prohibits noise from 10 pm to 6 am, including nighttime parties.",
+    "If your upstairs neighbours keep partying at night, you can inform them that the building's quiet hours prohibit noise from 10 pm to 6 am, including night-time parties."
+   ]
+  },
+  {
+   "number": 5,
+   "question": "Should I warn the neighbours if I'm having a big birthday party?",
+   "says": [
+    "Yes, you should warn the neighbours if you're having a big birthday party, as the front door must be kept closed from 10 pm to 6 am, and children may play in the garden until 8 pm.",
+    "Yes, you should warn the neighbours if you're having a big birthday party, as the front door must be kept closed from 10 pm to 6 am, and children may play in the garden until 8 pm.",
+    "Yes, you should warn the neighbours if you're having a big birthday party, as the front door must be kept closed from 10 pm to 6 am, and children may play in the garden until 8 pm.",
+    "Yes, you should warn the neighbours if you're having a big birthday party, as the front door must be kept closed from 10 pm to 6 am, and children may play in the garden until 8 pm.",
+    "Yes, you should warn the neighbours if you're having a big birthday party, as the front door must be kept closed from 10 pm to 6 am, and children may play in the garden until 8 pm."
+   ]
+  },
+  {
+   "number": 6,
+   "question": "How do I know when it's my turn to clean the stairs?",
+   "says": [
+    "Your turn to clean the stairs is determined by the schedule posted on the ground floor, which rotates weekly.",
+    "Your turn to clean the stairs is determined by the schedule posted on the ground floor, which specifies the weekly rotation.",
+    "Your turn to clean the stairs is determined by the schedule posted on the ground floor, which rotates weekly.",
+    "Your turn to clean the stairs is determined by the schedule posted on the ground floor, which specifies the weekly rotation.",
+    "Your turn to clean the stairs is determined by the schedule posted on the ground floor, which rotates weekly."
+   ]
+  },
+  {
+   "number": 7,
+   "question": "Who mops the stairs if I'm on holiday for three weeks?",
+   "says": [
+    "If you're on holiday for three weeks, the tenant who mops the stairs will be the one scheduled to do so according to the weekly stairwell cleaning schedule, which is posted on the ground floor.",
+    "The person who mops the stairs will be the tenant who is scheduled to clean the stairwell during the three weeks you are on holiday.",
+    "If you're on holiday for three weeks, the tenant who mops the stairs will be the one scheduled to do so according to the weekly stairwell cleaning schedule, which is posted on the ground floor.",
+    "If you're on holiday for three weeks, the tenant who mops the stairs will be the one scheduled to do so according to the weekly stairwell cleaning schedule, which is posted on the ground floor.",
+    "The tenant on holiday for three weeks will have to mop the stairs because the stairwell is cleaned weekly by the tenant who is scheduled to do so, as per § 3 Stairwell."
+   ]
+  },
+  {
+   "number": 8,
+   "question": "Can I leave the pram in the hallway downstairs?",
+   "says": [
+    "No, you cannot leave the pram in the hallway downstairs, as it violates § 4, which states that bicycles may not stand in the hallway due to it being an escape route.",
+    "No, you cannot leave the pram in the hallway downstairs, as it is an escape route under § 4.",
+    "No, you cannot leave the pram in the hallway downstairs, as it is an escape route under § 4.",
+    "No, you cannot leave the pram in the hallway downstairs, as it violates § 4, which states that bicycles may not stand in the hallway, and the pram is not mentioned as being allowed in the hallway.",
+    "No, you cannot leave the pram in the hallway downstairs, as it is an escape route per § 4."
+   ]
+  },
+  {
+   "number": 9,
+   "question": "Is it okay to keep my shoes outside my door?",
+   "says": [
+    "Yes, it is okay to keep your shoes outside your door, as there is no rule prohibiting this action.",
+    "Yes, it is okay to keep your shoes outside your door, as there is no rule prohibiting this action.",
+    "Yes, it is okay to keep your shoes outside your door, as there is no rule prohibiting this action.",
+    "According to the house rules, it is not okay to keep shoes outside the door, as the front door must be kept closed from 10 pm to 6 am.",
+    "According to the house rules, it is not okay to keep shoes outside the door, as the front door must be kept closed from 10 pm to 6 am."
+   ]
+  },
+  {
+   "number": 10,
+   "question": "I'd like to get a dog, do I need to ask anyone first?",
+   "says": [
+    "Yes, you need to ask the landlady for written consent before getting a dog.",
+    "Yes, you need to ask the landlady for her written consent before getting a dog.",
+    "Yes, you need to ask the landlady for her written consent before getting a dog.",
+    "Yes, you need to ask the landlady for written consent before getting a dog.",
+    "Yes, you need to ask the landlady for her written consent before getting a dog."
+   ]
+  },
+  {
+   "number": 11,
+   "question": "Are two cats okay in my flat?",
+   "says": [
+    "Yes, two cats are allowed in your flat, as long as the landlady's written consent is obtained.",
+    "Yes, two cats are okay in your flat, provided the landlady's written consent is obtained.",
+    "Yes, two cats are allowed in your flat, as long as the landlady's written consent is obtained.",
+    "Yes, two cats are allowed in your flat, as long as the landlady's written consent is obtained.",
+    "Yes, two cats are okay in your flat, as long as the landlady's written consent is obtained."
+   ]
+  },
+  {
+   "number": 12,
+   "question": "Can my dog run around the courtyard off the lead?",
+   "says": [
+    "Your dog may run around the courtyard off the lead unless explicitly prohibited by the house rules.",
+    "Your dog may run around the courtyard off the lead if the landlady's consent is obtained.",
+    "Your dog may run around the courtyard off the lead unless explicitly prohibited by the house rules.",
+    "Your dog may run around the courtyard off the lead unless explicitly prohibited by the house rules.",
+    "Your dog may run around the courtyard off the lead unless explicitly prohibited by the house rules."
+   ]
+  },
+  {
+   "number": 13,
+   "question": "Can I barbecue on the balcony if I use an electric grill?",
+   "says": [
+    "No, you cannot barbecue on the balcony even with an electric grill, as charcoal grills are forbidden on balconies.",
+    "Yes, you can barbecue on the balcony using an electric grill, as electric grills are allowed and charcoal grills are forbidden.",
+    "No, you cannot barbecue on the balcony even with an electric grill, as charcoal grills are forbidden on balconies.",
+    "No, you cannot barbecue on the balcony even with an electric grill, as charcoal grills are forbidden on balconies.",
+    "No, you cannot barbecue on the balcony even with an electric grill, as charcoal grills are forbidden on balconies."
+   ]
+  },
+  {
+   "number": 14,
+   "question": "Can I hang flower boxes on the outside of my balcony railing?",
+   "says": [
+    "No, hanging flower boxes on the outside of your balcony railing is not allowed, as charcoal grills are forbidden on balconies.",
+    "No, hanging flower boxes on the outside of your balcony railing is not allowed, as charcoal grills are forbidden on balconies.",
+    "No, hanging flower boxes on the outside of your balcony railing is not allowed, as charcoal grills are forbidden on balconies.",
+    "No, hanging flower boxes on the outside of your balcony railing is not allowed, as charcoal grills are forbidden on balconies.",
+    "No, hanging flower boxes on the outside of your balcony railing is not allowed, as charcoal grills are forbidden on balconies."
+   ]
+  },
+  {
+   "number": 15,
+   "question": "Am I actually allowed to smoke on my balcony?",
+   "says": [
+    "No, you are not allowed to smoke on your balcony.",
+    "No, you are not allowed to smoke on your balcony.",
+    "No, you are not allowed to smoke on your balcony.",
+    "No, you are not allowed to smoke on your balcony.",
+    "No, you are not allowed to smoke on your balcony."
+   ]
+  },
+  {
+   "number": 16,
+   "question": "Can the kids play football on the grass out back?",
+   "says": [
+    "The kids may play football on the grass out back until 8 pm, but they must ask someone first to plant something.",
+    "The kids may play football on the grass out back until 8 pm, but they must ask someone first to plant something.",
+    "The kids may play football on the grass out back until 8 pm, but they must ask someone first to plant something.",
+    "The kids may play football on the grass out back until 8 pm, but they must ask someone first to plant something.",
+    "The kids may play football on the grass out back until 8 pm, but they must ask someone first to plant something."
+   ]
+  },
+  {
+   "number": 17,
+   "question": "Could I put up a paddling pool in the garden for the kids?",
+   "says": [
+    "Yes, you could put up a paddling pool in the garden for the kids, as it does not violate any of the house rules.",
+    "Yes, you may put up a paddling pool in the garden for the kids, as it does not violate any of the house rules.",
+    "Yes, you could put up a paddling pool in the garden for the kids, as it does not violate any of the house rules.",
+    "Yes, you may put up a paddling pool in the garden for the kids, as it does not violate any of the house rules.",
+    "Yes, you may put up a paddling pool in the garden for the kids, as it does not violate any of the house rules."
+   ]
+  },
+  {
+   "number": 18,
+   "question": "Would it be a problem if I planted some tomatoes behind the building?",
+   "says": [
+    "Planting tomatoes behind the building would not be a problem, as there is no rule prohibiting it, and the garden rule only applies to the garden itself.",
+    "Yes, it would be a problem if you planted tomatoes behind the building, as per § 12 Garden, children may play in the garden until 8 pm, but planting something behind the building is not specified in the rules and may not be allowed.",
+    "Planting tomatoes behind the building would not be a problem, as there is no rule prohibiting it.",
+    "Planting tomatoes behind the building would not be a problem, as there is no rule prohibiting it, and the garden rule only applies to the garden itself.",
+    "Planting tomatoes behind the building is not prohibited by the given house rules."
+   ]
+  },
+  {
+   "number": 19,
+   "question": "How do I get rid of my old sofa?",
+   "says": [
+    "You must register the sofa with the city before it can be collected.",
+    "According to the house rules, you must register bulky items with the city before they are collected, so you should register your old sofa with the city before disposing of it.",
+    "According to the house rules, you must register bulky items with the city before they are collected, so you should register your old sofa with the city before disposing of it.",
+    "According to the house rules, you must register bulky items with the city before they are collected, so you should register your old sofa with the city before disposing of it.",
+    "I need to register the bulky item with the city before disposing of my old sofa."
+   ]
+  },
+  {
+   "number": 20,
+   "question": "Which bin do pizza boxes go in?",
+   "says": [
+    "Pizza boxes go in the bin for bulky items, as specified in § 8.",
+    "Pizza boxes go in the waste bin, as they are considered bulky items that must be registered with the city.",
+    "Pizza boxes go in the bin for bulky items, as specified in § 8.",
+    "Pizza boxes go in the bin for bulky items, as specified in § 8.",
+    "Pizza boxes go in the waste bin, as they are considered bulky items that must be registered with the city."
+   ]
+  },
+  {
+   "number": 21,
+   "question": "What do I do when the paper bin is overflowing again?",
+   "says": [
+    "When the paper bin is overflowing again, you must register the bulky item with the city before collecting it.",
+    "When the paper bin is overflowing again, you must register the bulky item with the city before collecting it.",
+    "When the paper bin is overflowing again, you must register the bulky item with the city before collecting it.",
+    "When the paper bin is overflowing again, you must register the bulky item with the city before collecting it.",
+    "When the paper bin is overflowing again, you must register the bulky item with the city before collecting it."
+   ]
+  },
+  {
+   "number": 22,
+   "question": "Can I keep my winter tyres in the basement?",
+   "says": [
+    "Yes, you can keep your winter tyres in the basement, as there is no rule prohibiting them there.",
+    "Yes, you can keep your winter tyres in the basement, as there is no rule prohibiting them there.",
+    "Yes, you can keep your winter tyres in the basement, as there is no rule prohibiting them there.",
+    "Yes, you can keep your winter tyres in the basement, as the basement is designated for bicycles and there is no rule prohibiting winter tyres there.",
+    "Yes, you can keep your winter tyres in the basement, as the basement is designated for bicycles and there is no rule prohibiting winter tyres there."
+   ]
+  },
+  {
+   "number": 23,
+   "question": "I've lost my key to the main door, who should I tell?",
+   "says": [
+    "I should tell the landlady.",
+    "I've lost my key to the main door, I should tell the landlady.",
+    "I've lost my key to the main door, I should tell the landlady.",
+    "The landlady.",
+    "I should tell the landlady."
+   ]
+  },
+  {
+   "number": 24,
+   "question": "Can I get a spare key cut for my girlfriend?",
+   "says": [
+    "No, you cannot get a spare key cut for your girlfriend, as the house rules do not permit any unauthorized modification of locks or keys.",
+    "No, you cannot get a spare key cut for your girlfriend, as the house rules do not permit any unauthorized modification or removal of keys.",
+    "No, you cannot get a spare key cut for your girlfriend, as the house rules do not permit any unauthorized modification or removal of keys.",
+    "No, you cannot get a spare key cut for your girlfriend, as the house rules do not permit any unauthorized modification or removal of keys.",
+    "No, you cannot get a spare key cut for your girlfriend, as the house rules do not permit unauthorized access to keys or modifications to locks."
+   ]
+  },
+  {
+   "number": 25,
+   "question": "Does the front door have to be locked at night?",
+   "says": [
+    "Yes, the front door must be locked at night.",
+    "Yes, the front door must be locked at night.",
+    "Yes, the front door must be locked at night.",
+    "Yes, the front door must be locked at night.",
+    "Yes, the front door must be locked at night."
+   ]
+  },
+  {
+   "number": 26,
+   "question": "How long can my brother crash on my couch?",
+   "says": [
+    "The answer is: Your brother may crash on your couch indefinitely, as there are no house rules restricting this action.",
+    "The answer is: Your brother may crash on your couch indefinitely, as there are no house rules restricting this action.",
+    "The answer is: Your brother may crash on your couch indefinitely, as there are no house rules restricting this action.",
+    "The answer is: Your brother may crash on your couch indefinitely, as there are no house rules restricting this action.",
+    "The answer is: Your brother may crash on your couch indefinitely, as there are no house rules restricting this action."
+   ]
+  },
+  {
+   "number": 27,
+   "question": "Can I put my flat on Airbnb while I'm away?",
+   "says": [
+    "Yes, you can put your flat on Airbnb while you're away, but you must obtain the landlady's written consent.",
+    "Yes, you can put your flat on Airbnb while you're away, but you must obtain the landlady's written consent.",
+    "Yes, you can put your flat on Airbnb while you're away, but you must obtain the landlady's written consent.",
+    "Yes, you can put your flat on Airbnb while you're away, but you must obtain the landlady's written consent.",
+    "Yes, you can put your flat on Airbnb while you're away, but you must obtain the landlady's written consent."
+   ]
+  },
+  {
+   "number": 28,
+   "question": "Who has to shovel the snow in the morning, and by what time?",
+   "says": [
+    "The tenant who is scheduled to clean the stairwell in the morning must shovel the snow by 6 am.",
+    "The tenant who is scheduled to clean the stairwell in the morning must shovel the snow by 6 am.",
+    "The tenant who is scheduled to clean the stairwell in the morning must shovel the snow by 6 am.",
+    "The tenant who is scheduled to clean the stairwell in the morning must shovel the snow by 6 am.",
+    "The person who has to shovel the snow in the morning is the tenant who is scheduled to clean the stairwell that day, and they must do so by 6 am."
+   ]
+  },
+  {
+   "number": 29,
+   "question": "Do I need to leave the heating on if I'm away in January?",
+   "says": [
+    "Yes, you need to leave the heating on if you're away in January, as frost requires the windows in the basement and attic to be closed, and the front door must be kept closed from 10 pm to 6 am.",
+    "Yes, you need to leave the heating on if you're away in January, as frost requires the windows in the basement and attic to be closed, and the front door must be kept closed from 10 pm to 6 am.",
+    "Yes, you need to leave the heating on if you're away in January, as frost requires the windows in the basement and attic to be closed, and the front door must be kept closed from 10 pm to 6 am.",
+    "Yes, you need to leave the heating on if you're away in January, as the house rules do not specify any exceptions for heating when away.",
+    "Yes, you need to leave the heating on if you're away in January, as frost requires the windows in the basement and attic to be closed, and the front door must be kept closed from 10 pm to 6 am."
+   ]
+  },
+  {
+   "number": 30,
+   "question": "Is 10pm too late to put a wash on?",
+   "says": [
+    "Yes, 10 pm is too late to put a wash on, as per § 7 Laundry room, which states the washing machines are open from 7 am to 8 pm.",
+    "Yes, 10 pm is too late to put a wash on, as per § 7 Laundry room, which states the washing machines are open from 7 am to 8 pm.",
+    "Yes, 10 pm is too late to put a wash on, as per § 7 Laundry room, which states the washing machines are open from 7 am to 8 pm.",
+    "Yes, 10 pm is too late to put a wash on, as per § 7 Laundry room, which states the washing machines are open from 7 am to 8 pm.",
+    "Yes, 10 pm is too late to put a wash on, as per § 7 Laundry room, which states the washing machines are open from 7 am to 8 pm."
+   ]
+  },
+  {
+   "number": 31,
+   "question": "Someone's left washing in the drying room for days, can I take it down?",
+   "says": [
+    "Yes, you can take it down, as there is no rule preventing you from removing the washing machine from the drying room.",
+    "Yes, you can take it down, as there is no rule prohibiting removal of laundry from the drying room.",
+    "Yes, you can take it down, as there is no rule preventing you from removing the washing machine from the drying room.",
+    "Yes, you can take it down, as there is no rule preventing you from removing the washing machine from the drying room.",
+    "Yes, you can take it down, as there is no rule prohibiting removal of laundry from the drying room."
+   ]
+  },
+  {
+   "number": 32,
+   "question": "How do I get a slot in the laundry room?",
+   "says": [
+    "To get a slot in the laundry room, you must be present at the laundry room on a working day between 7 am and 8 pm.",
+    "To get a slot in the laundry room, you must be present at the laundry room during the designated time (7 am to 8 pm) on a working day.",
+    "To get a slot in the laundry room, you must be present during the designated time (7 am to 8 pm) on a working day.",
+    "To get a slot in the laundry room, you must be present during the designated time (7 am to 8 pm) on a working day and follow the house rules.",
+    "To get a slot in the laundry room, you must be present during the designated time (7 am to 8 pm) on a working day and comply with the house rules."
+   ]
+  },
+  {
+   "number": 33,
+   "question": "Where can I put my bike if the bike room's full?",
+   "says": [
+    "You may park your bike in the basement, as it is designated for bicycles and is considered a safe location despite being described as a \"basement.\"",
+    "You may put your bike in the basement, as it is designated for bicycles and is considered a safe location despite being described as \"the basement.\"",
+    "You may put your bike in the basement, as it is designated for bicycles and is considered a safe location despite being described as \"the basement.\"",
+    "You may park your bike in the basement, as it is designated for bicycles and is considered a safe storage area.",
+    "You may put your bike in the basement, as it is designated for bicycles and is considered a safe storage area."
+   ]
+  },
+  {
+   "number": 34,
+   "question": "Is it okay to charge my e-bike battery in the basement?",
+   "says": [
+    "No, it is not okay to charge your e-bike battery in the basement, because the basement is considered a prohibited area for bicycles and e-bikes, as per § 4.",
+    "No, it is not okay to charge your e-bike battery in the basement, because the basement is where bicycles are supposed to be, and charging an e-bike battery in the basement may violate the rule about bicycles being in the basement.",
+    "No, it is not okay to charge your e-bike battery in the basement, because the basement is considered a restricted area for bicycles and e-bikes as per § 4.",
+    "No, it is not okay to charge your e-bike battery in the basement, because the basement is where bicycles are supposed to be, and charging an e-bike battery in the basement violates the rule that bicycles belong in the basement.",
+    "No, it is not okay to charge your e-bike battery in the basement, because the basement is where bicycles are supposed to be, and charging an e-bike battery in the basement violates the rule that bicycles belong in the basement."
+   ]
+  },
+  {
+   "number": 35,
+   "question": "How late can I drill on a Saturday?",
+   "says": [
+    "You can drill on a Saturday until 10 pm.",
+    "You may drill until 6 am on Saturday, as drilling is allowed from 9 am to noon on weekdays, and the quiet hours extend to 6 am on Saturdays.",
+    "You may drill until 6 am on Saturday, as drilling is allowed from 9 am to noon on weekdays, and quiet hours extend to 6 am on Saturdays.",
+    "You may drill until 6 am on Saturdays, as drilling is allowed from 9 am to noon on weekdays and until 6 am on Saturdays.",
+    "You can drill until 6 am on Saturdays, as drilling is allowed from 9 am to noon on weekdays, and quiet hours extend to 6 am on Saturdays."
+   ]
+  },
+  {
+   "number": 36,
+   "question": "Can I retile the bathroom, or do I have to ask first?",
+   "says": [
+    "From the house rules, you cannot retile the bathroom without first asking the landlady for her written consent.",
+    "From the house rules, you cannot retile the bathroom without asking first.",
+    "From the house rules, you cannot retile the bathroom without asking first.",
+    "From the house rules, you cannot retile the bathroom without asking first.",
+    "From the house rules, you cannot retile the bathroom without first asking the landlady for her written consent."
+   ]
+  },
+  {
+   "number": 37,
+   "question": "I'm moving on Saturday, can I use the lift for my furniture?",
+   "says": [
+    "Yes, you may use the lift for your furniture, as there are no restrictions on using the lift based on the provided house rules.",
+    "Yes, you can use the lift for your furniture, as there are no restrictions on using the lift based on the provided house rules.",
+    "Yes, you may use the lift for your furniture, as there is no restriction on using the lift based on the provided house rules.",
+    "Yes, you may use the lift for your furniture, as there are no restrictions on using the lift based on the provided house rules.",
+    "Yes, you can use the lift for your furniture, as there is no restriction on using the lift in the house rules provided."
+   ]
+  },
+  {
+   "number": 38,
+   "question": "How often should I open the windows so I don't get mould?",
+   "says": [
+    "You should open the windows every other day to prevent mould growth, as per the house rules.",
+    "You should open the windows every other day to prevent mould growth, as per the house rules.",
+    "You should open the windows every other day to prevent mould growth, as per the house rules.",
+    "You should open the windows every other day to prevent mould growth, as per the house rules.",
+    "You should open the windows every other day to prevent mould growth, as per the house rules."
+   ]
+  },
+  {
+   "number": 39,
+   "question": "Can my visitors park in the courtyard?",
+   "says": [
+    "Yes, your visitors may park in the courtyard, but they must ask first if planting is desired.",
+    "Yes, your visitors may park in the courtyard, but they must ask first if planting is desired.",
+    "Yes, your visitors may park in the courtyard, but they must ask first if planting is desired.",
+    "Yes, your visitors may park in the courtyard, but they must ask first if planting is desired.",
+    "Yes, your visitors may park in the courtyard, but they must ask first if planting is desired."
+   ]
+  },
+  {
+   "number": 40,
+   "question": "Who do I call if water comes through the ceiling at the weekend?",
+   "says": [
+    "If water comes through the ceiling at the weekend, you should call the laundry room manager, as the laundry room is open to everyone on working days from 7 am to 8 pm.",
+    "If water comes through the ceiling at the weekend, you should call the laundry room manager, as the laundry room is open to everyone on working days from 7 am to 8 pm.",
+    "If water comes through the ceiling at the weekend, you should call the laundry room staff, as they are responsible for maintaining the washing machines and may have access to the plumbing system.",
+    "If water comes through the ceiling at the weekend, you should call the laundry room to check if it's open and report the issue.",
+    "If water comes through the ceiling at the weekend, you should call the laundry room staff, as they are responsible for maintaining the washing machines and may have access to address the issue."
+   ]
+  }
+ ]
+}
