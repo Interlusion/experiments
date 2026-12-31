@@ -1,6 +1,6 @@
 # How does a language model learn?
 
-Measurements behind the post [How does a language model learn?](https://interlusion.dev/en/blog/how-does-a-language-model-learn/) ([German](https://interlusion.dev/blog/wie-lernt-ein-sprachmodell/)), online from 26 February 2027.
+Measurements behind the post [How does a language model learn?](https://interlusion.dev/en/blog/how-does-a-language-model-learn/) ([German](https://interlusion.dev/blog/wie-lernt-ein-sprachmodell/)), online from 25 January 2027.
 
 | Script | What it does |
 | --- | --- |

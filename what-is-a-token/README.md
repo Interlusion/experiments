@@ -1,6 +1,6 @@
 # What is a token?
 
-Measurements behind the post [What is a token? The idea that launched The Times](https://interlusion.dev/en/blog/what-is-a-token/) ([German](https://interlusion.dev/blog/was-ist-ein-token/)), online from 12 January 2027.
+Measurements behind the post [What is a token? The idea that launched The Times](https://interlusion.dev/en/blog/what-is-a-token/) ([German](https://interlusion.dev/blog/was-ist-ein-token/)), online from 11 January 2027.
 
 | Script | What it does |
 | --- | --- |

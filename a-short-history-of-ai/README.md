@@ -1,6 +1,6 @@
 # A short history of AI
 
-Measurements behind the post [A short history of AI: two roads, two winters and a guessing game](https://interlusion.dev/en/blog/a-short-history-of-ai/) ([German](https://interlusion.dev/blog/eine-kurze-geschichte-der-ki/)), online from 22 January 2027.
+Measurements behind the post [A short history of AI: two roads, two winters and a guessing game](https://interlusion.dev/en/blog/a-short-history-of-ai/) ([German](https://interlusion.dev/blog/eine-kurze-geschichte-der-ki/)), online from 14 January 2027.
 
 What does a machine write that has read one book and knows nothing else? It takes the last few letters, finds a random place in the book where they stand in the same order and copies the letter that follows. Claude Shannon did this by hand in 1948.
 

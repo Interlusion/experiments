@@ -1,6 +1,6 @@
 # What is an AI agent?
 
-Measurements behind the post [What is an AI agent?](https://interlusion.dev/en/blog/what-is-an-ai-agent/) ([German](https://interlusion.dev/blog/was-ist-ein-ki-agent/)), online from 19 March 2027.
+Measurements behind the post [What is an AI agent?](https://interlusion.dev/en/blog/what-is-an-ai-agent/) ([German](https://interlusion.dev/blog/was-ist-ein-ki-agent/)), online from 8 February 2027.
 
 | Script | What it does |
 | --- | --- |

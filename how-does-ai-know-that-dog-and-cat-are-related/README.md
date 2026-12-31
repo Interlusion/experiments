@@ -1,6 +1,6 @@
 # How does AI know that dog and cat are related?
 
-Measurements behind the post [How does AI know that dog and cat are related?](https://interlusion.dev/en/blog/how-does-ai-know-that-dog-and-cat-are-related/) ([German](https://interlusion.dev/blog/woher-weiss-ki-dass-hund-und-katze-verwandt-sind/)), online from 12 February 2027.
+Measurements behind the post [How does AI know that dog and cat are related?](https://interlusion.dev/en/blog/how-does-ai-know-that-dog-and-cat-are-related/) ([German](https://interlusion.dev/blog/woher-weiss-ki-dass-hund-und-katze-verwandt-sind/)), online from 18 January 2027.
 
 | Script | What it does |
 | --- | --- |

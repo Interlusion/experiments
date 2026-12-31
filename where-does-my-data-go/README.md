@@ -1,6 +1,6 @@
 # Where does my data go?
 
-Measurements behind the post [Where does my data go?](https://interlusion.dev/en/blog/where-does-my-data-go/) ([German](https://interlusion.dev/blog/wohin-gehen-meine-daten/)), online from 25 March 2027.
+Measurements behind the post [Where does my data go?](https://interlusion.dev/en/blog/where-does-my-data-go/) ([German](https://interlusion.dev/blog/wohin-gehen-meine-daten/)), online from 11 February 2027.
 
 | Script | What it does |
 | --- | --- |

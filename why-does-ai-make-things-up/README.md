@@ -1,6 +1,6 @@
 # Why does AI make things up?
 
-Measurements behind the post [Why does AI make things up?](https://interlusion.dev/en/blog/why-does-ai-make-things-up/) ([German](https://interlusion.dev/blog/warum-erfindet-ki-dinge/)), online from 5 March 2027.
+Measurements behind the post [Why does AI make things up?](https://interlusion.dev/en/blog/why-does-ai-make-things-up/) ([German](https://interlusion.dev/blog/warum-erfindet-ki-dinge/)), online from 28 January 2027.
 
 | Script | What it does |
 | --- | --- |

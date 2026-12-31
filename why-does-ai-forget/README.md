@@ -1,6 +1,6 @@
 # Why does AI forget?
 
-Measurements behind the post [Why does AI forget?](https://interlusion.dev/en/blog/why-does-ai-forget/) ([German](https://interlusion.dev/blog/warum-vergisst-ki/)), online from 12 March 2027.
+Measurements behind the post [Why does AI forget?](https://interlusion.dev/en/blog/why-does-ai-forget/) ([German](https://interlusion.dev/blog/warum-vergisst-ki/)), online from 1 February 2027.
 
 | Script | What it does |
 | --- | --- |

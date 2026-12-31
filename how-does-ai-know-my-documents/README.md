@@ -1,6 +1,6 @@
 # How does AI know my documents?
 
-Measurements behind the post [How does AI know my documents?](https://interlusion.dev/en/blog/how-does-ai-know-my-documents/) ([German](https://interlusion.dev/blog/woher-kennt-ki-meine-dokumente/)), online from 16 March 2027.
+Measurements behind the post [How does AI know my documents?](https://interlusion.dev/en/blog/how-does-ai-know-my-documents/) ([German](https://interlusion.dev/blog/woher-kennt-ki-meine-dokumente/)), online from 4 February 2027.
 
 | File             | What it is                                                                                                                                                                                                |
 | ---------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

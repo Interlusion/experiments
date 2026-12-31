@@ -1,6 +1,6 @@
 # What happens when AI reads a sentence?
 
-Measurements behind the post [What happens when AI reads a sentence?](https://interlusion.dev/en/blog/what-happens-when-ai-reads-a-sentence/) ([German](https://interlusion.dev/blog/was-passiert-wenn-ki-einen-satz-liest/)), online from 19 February 2027.
+Measurements behind the post [What happens when AI reads a sentence?](https://interlusion.dev/en/blog/what-happens-when-ai-reads-a-sentence/) ([German](https://interlusion.dev/blog/was-passiert-wenn-ki-einen-satz-liest/)), online from 21 January 2027.
 
 | Script | What it does |
 | --- | --- |
